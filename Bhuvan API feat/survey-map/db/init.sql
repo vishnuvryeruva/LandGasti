@@ -1,10 +1,11 @@
--- Telangana cadastral parcels (PostGIS)
+-- India cadastral parcels (PostGIS)
 CREATE EXTENSION IF NOT EXISTS postgis;
 
 CREATE TABLE IF NOT EXISTS parcels (
   id            BIGSERIAL PRIMARY KEY,
   source        TEXT NOT NULL DEFAULT 'demo',
   state_code    TEXT NOT NULL DEFAULT 'TG',
+  state         TEXT,
   district      TEXT,
   mandal        TEXT,
   village       TEXT,
@@ -29,6 +30,7 @@ SELECT
   village,
   mandal,
   district,
+  state,
   area_sqm,
   geom
 FROM parcels;

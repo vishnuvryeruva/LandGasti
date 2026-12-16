@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LandGasti — Find Survey Number (TG demo)</title>
+    <title>LandGasti — Find Survey Number</title>
   <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <style>
@@ -41,9 +41,9 @@
   <div id="map"></div>
   <aside class="panel">
     <h1>LandGasti Survey</h1>
-    <p class="sub">Telangana demo — click a parcel. Indicative only, not legal boundaries.</p>
+    <p class="sub">India — click a parcel. Indicative only, not legal boundaries. Zoom in to see survey lines.</p>
     <div class="toggles">
-      <label><input type="checkbox" id="toggleParcels" checked /> Demo parcels</label>
+      <label><input type="checkbox" id="toggleParcels" checked /> Survey parcels</label>
       <label><input type="checkbox" id="toggleBhuvan" /> Bhuvan WMS overlay</label>
     </div>
     <div class="row">
@@ -59,7 +59,7 @@
 
   <script>
     const API = "";
-    const CENTER = [79.090, 17.933];
+    const CENTER = [78.9, 22.5];
 
     const map = new maplibregl.Map({
       container: "map",
@@ -76,7 +76,7 @@
         layers: [{ id: "osm", type: "raster", source: "osm" }]
       },
       center: CENTER,
-      zoom: 15.2
+      zoom: 4.6
     });
     map.addControl(new maplibregl.NavigationControl(), "bottom-right");
 
@@ -92,7 +92,7 @@
       resultEl.innerHTML = `
         <div>Survey number</div>
         <strong>${data.survey_number}</strong>
-        <div>${[data.village, data.mandal, data.district].filter(Boolean).join(" · ")}</div>
+        <div>${[data.village, data.mandal, data.district, data.state].filter(Boolean).join(" · ")}</div>
         <div class="muted">${data.attribution || data.disclaimer || ""}</div>
         <div class="muted">source: ${data.source || "—"} · ${lngLat.lng.toFixed(5)}, ${lngLat.lat.toFixed(5)}</div>`;
     }
@@ -111,24 +111,44 @@
 
     map.on("load", async () => {
       const meta = await fetch(`${API}/meta`).then((r) => r.json());
-      metaLine.textContent = `${meta.parcel_count} parcels · store=${meta.store} · ${meta.disclaimer}`;
+      const nStates = (meta.states || []).length;
+      metaLine.textContent = `${meta.parcel_count.toLocaleString("en-IN")} parcels · ${nStates} states · ${meta.coverage}`;
 
       map.addSource("parcels", {
         type: "geojson",
-        data: `${API}/parcels/geojson`
+        data: { type: "FeatureCollection", features: [] }
       });
       map.addLayer({
         id: "parcels-fill",
         type: "fill",
         source: "parcels",
+        minzoom: 14,
         paint: { "fill-color": "#c45c26", "fill-opacity": 0.28 }
       });
       map.addLayer({
         id: "parcels-line",
         type: "line",
         source: "parcels",
+        minzoom: 14,
         paint: { "line-color": "#5c2e14", "line-width": 1.2 }
       });
+
+      let parcelTimer = null;
+      async function refreshParcels() {
+        if (map.getZoom() < 14) {
+          map.getSource("parcels").setData({ type: "FeatureCollection", features: [] });
+          return;
+        }
+        const b = map.getBounds();
+        const bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].join(",");
+        const fc = await fetch(`${API}/parcels/geojson?bbox=${bbox}`).then((r) => r.json());
+        map.getSource("parcels").setData(fc);
+      }
+      map.on("moveend", () => {
+        clearTimeout(parcelTimer);
+        parcelTimer = setTimeout(refreshParcels, 250);
+      });
+      refreshParcels();
 
       map.addSource("highlight", {
         type: "geojson",
@@ -195,7 +215,6 @@
         resultEl.textContent = "No matches.";
         return;
       }
-      renderHit({ found: true, ...first }, { lng: 0, lat: 0 });
       if (first.geometry) {
         const g = first.geometry;
         const ring = g.type === "Polygon" ? g.coordinates[0]
@@ -205,10 +224,13 @@
             (b, c) => b.extend(c),
             new maplibregl.LngLatBounds(ring[0], ring[0])
           );
+          const mid = ring[Math.floor(ring.length / 2)];
+          renderHit({ found: true, ...first }, { lng: mid[0], lat: mid[1] });
           map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
           map.getSource("highlight").setData({ type: "Feature", geometry: g, properties: {} });
         }
       }
+      if (!first.geometry) renderHit({ found: true, ...first }, { lng: 0, lat: 0 });
     });
   </script>
 </body>

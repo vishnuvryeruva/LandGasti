@@ -5,3 +5,5 @@ __pycache__/
 *.mbtiles
 *.ingest.tmp.geojson
 .DS_Store
+data/telangana/
+data/india/

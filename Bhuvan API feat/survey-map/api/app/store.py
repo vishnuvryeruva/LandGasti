@@ -22,6 +22,7 @@ def _parcel_dict(
     village: str | None = None,
     mandal: str | None = None,
     district: str | None = None,
+    state: str | None = None,
     area_sqm: float | None = None,
     source: str = "demo",
     geom: BaseGeometry | None = None,
@@ -32,6 +33,7 @@ def _parcel_dict(
         "village": village,
         "mandal": mandal,
         "district": district,
+        "state": state,
         "area_sqm": area_sqm,
         "source": source,
         "attribution": (
@@ -70,11 +72,12 @@ class FileStore:
                     village=props.get("village") or props.get("V_Name"),
                     mandal=props.get("mandal") or props.get("M_Name"),
                     district=props.get("district") or props.get("D_Name"),
+                    state=props.get("state"),
                     area_sqm=props.get("area_sqm") or props.get("Shape_Area"),
                     source=props.get("source", "demo"),
                     geom=geom,
                     attrs={k: v for k, v in props.items() if k not in {
-                        "survey_number", "village", "mandal", "district", "area_sqm", "source"
+                        "survey_number", "village", "mandal", "district", "state", "area_sqm", "source"
                     }},
                 )
         return None
@@ -86,7 +89,7 @@ class FileStore:
             props = feat.get("properties") or {}
             hay = " ".join(
                 str(props.get(k) or "")
-                for k in ("survey_number", "village", "mandal", "district", "Parcel_num", "V_Name")
+                for k in ("survey_number", "village", "mandal", "district", "state", "Parcel_num", "V_Name")
             ).lower()
             if qn and qn in hay:
                 geom = shape(feat["geometry"])
@@ -96,6 +99,7 @@ class FileStore:
                         village=props.get("village") or props.get("V_Name"),
                         mandal=props.get("mandal") or props.get("M_Name"),
                         district=props.get("district") or props.get("D_Name"),
+                        state=props.get("state"),
                         area_sqm=props.get("area_sqm") or props.get("Shape_Area"),
                         source=props.get("source", "demo"),
                         geom=geom,
@@ -107,6 +111,9 @@ class FileStore:
 
     def count(self) -> int:
         return len(self.features)
+
+    def state_counts(self) -> list[dict[str, Any]]:
+        return []
 
     def geojson(self, bbox: tuple[float, float, float, float] | None = None) -> dict:
         feats = self.features
@@ -133,7 +140,7 @@ class PgStore:
         with self._conn.cursor() as cur:
             cur.execute(
                 """
-                SELECT survey_number, village, mandal, district, area_sqm, source,
+                SELECT survey_number, village, mandal, district, state, area_sqm, source,
                        ST_AsGeoJSON(geom)::json, attrs
                 FROM parcels
                 WHERE ST_Contains(geom, ST_SetSRID(ST_MakePoint(%s, %s), 4326))
@@ -145,13 +152,14 @@ class PgStore:
             row = cur.fetchone()
         if not row:
             return None
-        survey, village, mandal, district, area_sqm, source, geojson, attrs = row
+        survey, village, mandal, district, state, area_sqm, source, geojson, attrs = row
         geom = shape(geojson) if geojson else None
         return _parcel_dict(
             survey_number=survey,
             village=village,
             mandal=mandal,
             district=district,
+            state=state,
             area_sqm=area_sqm,
             source=source or "postgis",
             geom=geom,
@@ -160,28 +168,41 @@ class PgStore:
 
     def search(self, q: str, limit: int = 20) -> list[dict[str, Any]]:
         with self._conn.cursor() as cur:
+            like = f"%{q}%"
             cur.execute(
                 """
-                SELECT survey_number, village, mandal, district, area_sqm, source,
+                SELECT survey_number, village, mandal, district, state, area_sqm, source,
                        ST_AsGeoJSON(geom)::json, attrs
                 FROM parcels
                 WHERE survey_number ILIKE %s
                    OR village ILIKE %s
                    OR mandal ILIKE %s
                    OR district ILIKE %s
+                   OR state ILIKE %s
+                ORDER BY
+                  CASE
+                    WHEN lower(survey_number) = lower(%s) THEN 0
+                    WHEN lower(village) = lower(%s) THEN 1
+                    WHEN lower(mandal) = lower(%s) THEN 2
+                    WHEN lower(district) = lower(%s) THEN 3
+                    WHEN lower(state) = lower(%s) THEN 4
+                    ELSE 5
+                  END,
+                  state, village, survey_number
                 LIMIT %s
                 """,
-                (f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%", limit),
+                (like, like, like, like, like, q, q, q, q, q, limit),
             )
             rows = cur.fetchall()
         out = []
-        for survey, village, mandal, district, area_sqm, source, geojson, attrs in rows:
+        for survey, village, mandal, district, state, area_sqm, source, geojson, attrs in rows:
             out.append(
                 _parcel_dict(
                     survey_number=survey,
                     village=village,
                     mandal=mandal,
                     district=district,
+                    state=state,
                     area_sqm=area_sqm,
                     source=source or "postgis",
                     geom=shape(geojson) if geojson else None,
@@ -195,9 +216,21 @@ class PgStore:
             cur.execute("SELECT COUNT(*) FROM parcels")
             return int(cur.fetchone()[0])
 
+    def state_counts(self) -> list[dict[str, Any]]:
+        with self._conn.cursor() as cur:
+            cur.execute(
+                """
+                SELECT COALESCE(state, state_code), COUNT(*)
+                FROM parcels
+                GROUP BY 1
+                ORDER BY 2 DESC
+                """
+            )
+            return [{"state": name, "parcels": int(n)} for name, n in cur.fetchall()]
+
     def geojson(self, bbox: tuple[float, float, float, float] | None = None) -> dict:
         sql = """
-            SELECT survey_number, village, mandal, district, area_sqm, source,
+            SELECT survey_number, village, mandal, district, state, area_sqm, source,
                    ST_AsGeoJSON(geom)::json, attrs
             FROM parcels
         """
@@ -207,12 +240,14 @@ class PgStore:
                 WHERE geom && ST_MakeEnvelope(%s, %s, %s, %s, 4326)
             """
             params.extend(bbox)
-        sql += " LIMIT 5000"
+            sql += " LIMIT 8000"
+        else:
+            sql += " WHERE false"
         with self._conn.cursor() as cur:
             cur.execute(sql, params)
             rows = cur.fetchall()
         features = []
-        for survey, village, mandal, district, area_sqm, source, geojson, attrs in rows:
+        for survey, village, mandal, district, state, area_sqm, source, geojson, attrs in rows:
             features.append(
                 {
                     "type": "Feature",
@@ -222,6 +257,7 @@ class PgStore:
                         "village": village,
                         "mandal": mandal,
                         "district": district,
+                        "state": state,
                         "area_sqm": area_sqm,
                         "source": source,
                         **(attrs or {}),

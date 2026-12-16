@@ -18,7 +18,7 @@ log = logging.getLogger("survey-map")
 app = FastAPI(
     title="LandGasti Survey Map API",
     version="0.1.0",
-    description="Telangana survey-number identify API (indicative reference only).",
+    description="India survey-number identify API (indicative reference only).",
 )
 
 app.add_middleware(
@@ -40,15 +40,15 @@ def health():
 @app.get("/meta")
 def meta():
     return {
-        "state": "Telangana",
-        "state_code": "TG",
+        "state": "India",
         "store": store_mode,
         "parcel_count": store.count(),
-        "coverage": "Demo village grid until real cadastral GeoJSON is ingested",
+        "states": store.state_counts(),
+        "coverage": "Public cadastral extracts for Indian states and union territories that publish one. Some states are partial or absent.",
         "disclaimer": (
             "Boundaries are indicative only (±5–30m typical offset). "
             "Not for legal demarcation, registration, or construction. "
-            "Official source: Bhu Bharati / Survey & Land Records (FMB, Tippan)."
+            "Confirm with the state land-records portal."
         ),
         "basemap_note": "Use OSM/MapLibre free tiles for MVP; Mapbox/Google for production scale.",
         "bhuvan_overlay": {
