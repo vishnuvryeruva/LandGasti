@@ -1,0 +1,150 @@
+{
+  "updated_date": "2026-10-10",
+  "timezone": "America/New_York",
+  "status": "Figma UI/UX prototype complete; navigation and structural checks passed; representative screens visually reviewed",
+  "existing_file_url": "https://www.figma.com/design/4pEwnFxLW2Q0nYsAuv29st",
+  "figma_new_edits_applied": true,
+  "blocking_condition": null,
+  "figma_access": "Professional Full seat; writes available",
+  "segments": 12,
+  "original_proposed_screen_templates": 72,
+  "current_screen_templates": 109,
+  "screens_per_platform": {
+    "desktop": 109,
+    "app": 109
+  },
+  "total_customer_screen_frames": 218,
+  "newly_rendered_screen_frames": 216,
+  "existing_desktop_home_node": "4:36",
+  "cloned_app_welcome_node": "88:5884",
+  "journey_indexes": {
+    "desktop": {
+      "node_id": "90:4440",
+      "url": "https://www.figma.com/design/4pEwnFxLW2Q0nYsAuv29st?node-id=90-4440"
+    },
+    "app": {
+      "node_id": "91:5684",
+      "url": "https://www.figma.com/design/4pEwnFxLW2Q0nYsAuv29st?node-id=91-5684"
+    }
+  },
+  "feedback_component_variants": 35,
+  "feedback_component_set_node": "88:4697",
+  "full_page_system_state_screens_per_platform": 16,
+  "prototype_links": {
+    "desktop": {
+      "applied": 1471,
+      "unresolved": 0,
+      "same_screen_skipped": 17,
+      "original_saved_applied": 1454,
+      "state_review_index_new_links": 17
+    },
+    "mobile": {
+      "applied": 932,
+      "unresolved": 0,
+      "same_screen_skipped": 7,
+      "original_saved_applied": 915,
+      "state_review_index_new_links": 17
+    }
+  },
+  "segment_counts_per_platform": {
+    "01": {
+      "name": "Discover Land Gasti",
+      "screens": 11
+    },
+    "02": {
+      "name": "Account access",
+      "screens": 10
+    },
+    "03": {
+      "name": "Profile setup",
+      "screens": 2
+    },
+    "04": {
+      "name": "Add your property",
+      "screens": 7
+    },
+    "05": {
+      "name": "Quotes & billing",
+      "screens": 6
+    },
+    "06": {
+      "name": "Your portfolio",
+      "screens": 4
+    },
+    "07": {
+      "name": "Visits & reports",
+      "screens": 8
+    },
+    "08": {
+      "name": "Documents",
+      "screens": 7
+    },
+    "09": {
+      "name": "Requests",
+      "screens": 8
+    },
+    "10": {
+      "name": "Help & chat",
+      "screens": 11
+    },
+    "11": {
+      "name": "Account & lifecycle",
+      "screens": 19
+    },
+    "12": {
+      "name": "System states",
+      "screens": 16
+    }
+  },
+  "verification": {
+    "render_ledger_screen_count": 216,
+    "render_ledger_text_width_errors": 0,
+    "render_ledger_raster_image_fills": 0,
+    "all_customer_screen_bound_audit_count": 218,
+    "all_customer_screen_bound_audit_issues": 0,
+    "final_structural_audit_files": [
+      "design/e2e-desktop-final-audit.json",
+      "design/e2e-mobile-final-audit.json"
+    ],
+    "representative_visual_review": "passed",
+    "representative_visual_review_scope": [
+      "desktop post-fix dashboard/navigation",
+      "desktop journey index",
+      "desktop assistant",
+      "app Help launcher",
+      "app 404",
+      "desktop login",
+      "app registration",
+      "app report",
+      "app support form",
+      "app system-state review index",
+      "feedback component sample"
+    ],
+    "visual_review_limit": "Representative screens reviewed; not every screen visually inspected. No production runtime testing or Azure deployment.",
+    "prototype_route_audit_files": [
+      "design/e2e-desktop-route-audit.json",
+      "design/e2e-mobile-route-audit.json"
+    ],
+    "prototype_routes_verified": 2403,
+    "prototype_route_mismatches": 0
+  },
+  "inventory_file": "design/E2E-SCREEN-INVENTORY.csv",
+  "original_inventory_file": "design/SCREEN-INVENTORY.csv",
+  "shared_state_catalog": "design/STATE-CATALOG.md",
+  "implementation_notes_file": "design/E2E-IMPLEMENTATION-NOTES.md",
+  "production_status": "UI/UX prototype only. No live backend, authentication, uploads, payments, chatbot or Azure deployment.",
+  "review_index_frames_per_platform": 2,
+  "total_customer_and_review_frames": 222,
+  "state_review_indexes": {
+    "desktop": {
+      "node_id": "96:4455",
+      "url": "https://www.figma.com/design/4pEwnFxLW2Q0nYsAuv29st?node-id=96-4455"
+    },
+    "mobile": {
+      "node_id": "96:5794",
+      "url": "https://www.figma.com/design/4pEwnFxLW2Q0nYsAuv29st?node-id=96-5794"
+    }
+  },
+  "prototype_links_total": 2403,
+  "prototype_links_count_note": "Two existing journey-index links were retargeted to state review indexes and are counted once."
+}

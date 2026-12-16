@@ -1,0 +1,247 @@
+[
+  {
+    "id": "SYS-01",
+    "title": "Not found",
+    "message": "We couldn\u2019t find this page.",
+    "recovery": "Back to previous page; Home or Overview.",
+    "preserve": "Previous valid destination and signed-in state."
+  },
+  {
+    "id": "SYS-02",
+    "title": "Access unavailable",
+    "message": "This item isn\u2019t available to your account.",
+    "recovery": "Back to Overview; Get help; Switch account where appropriate.",
+    "preserve": "Intended destination for support, without exposing protected content."
+  },
+  {
+    "id": "SYS-03",
+    "title": "Server error",
+    "message": "Something went wrong. Please try again.",
+    "recovery": "Retry; Get help if repeated.",
+    "preserve": "Current property, filters, entered non-secret data, and any known submission status."
+  },
+  {
+    "id": "SYS-04",
+    "title": "Offline",
+    "message": "You\u2019re offline.",
+    "recovery": "Retry when connected; return to available content.",
+    "preserve": "Safe form draft, current location, and queued action status; never imply an action was sent."
+  },
+  {
+    "id": "SYS-05",
+    "title": "Maintenance",
+    "message": "We\u2019re making updates.",
+    "recovery": "Check again; Help or alternative contact.",
+    "preserve": "Intended route and existing safe draft."
+  },
+  {
+    "id": "SYS-06",
+    "title": "Coming soon",
+    "message": "[Feature] is coming soon.",
+    "recovery": "View available services; Contact us.",
+    "preserve": "Originating service/property context. Do not accept an order for an unavailable service."
+  },
+  {
+    "id": "SYS-07",
+    "title": "Operation in progress",
+    "message": "Saving your property\u2026",
+    "recovery": "Cancel only if supported; otherwise show progress and a safe destination for background tasks.",
+    "preserve": "Job identifier and context; prevent duplicate starts and distinguish running from completed."
+  },
+  {
+    "id": "SYS-08",
+    "title": "Notification destination",
+    "message": "Authenticate first when needed; then open the intended property/report/request.",
+    "recovery": "Sign in and continue; relevant list; Help.",
+    "preserve": "Intended target across authentication and a return path to its parent list."
+  },
+  {
+    "id": "AUTH-01",
+    "title": "Sign-in failure",
+    "message": "We couldn\u2019t sign you in with those details.",
+    "recovery": "Try again when allowed; Reset password.",
+    "preserve": "Email/phone and intended destination; never persist a password."
+  },
+  {
+    "id": "AUTH-02",
+    "title": "Existing-account registration",
+    "message": "Check your inbox for the next step.",
+    "recovery": "Sign in; Reset password; correct email.",
+    "preserve": "Non-secret registration fields and intended destination."
+  },
+  {
+    "id": "AUTH-03",
+    "title": "Verification pending",
+    "message": "Check [masked destination] to verify your account.",
+    "recovery": "Enter code/open link; Resend; Change email/phone.",
+    "preserve": "Registration progress and masked destination. Account verification does not mean property ownership is approved."
+  },
+  {
+    "id": "AUTH-04",
+    "title": "Verification code problem",
+    "message": "This code has expired. Request a new one.",
+    "recovery": "Try again; Request new code when allowed; correct destination.",
+    "preserve": "Registration progress and intended route; discard expired codes."
+  },
+  {
+    "id": "AUTH-05",
+    "title": "Reset requested",
+    "message": "If an account matches, you\u2019ll receive reset instructions.",
+    "recovery": "Return to sign in; retry after the allowed interval; correct email.",
+    "preserve": "Recovery destination only; no membership disclosure or stored password."
+  },
+  {
+    "id": "AUTH-06",
+    "title": "Reset link unavailable",
+    "message": "This reset link is no longer valid.",
+    "recovery": "Request a new reset link; Sign in.",
+    "preserve": "Email if safely available; never retain an old or new password."
+  },
+  {
+    "id": "AUTH-07",
+    "title": "Session expired",
+    "message": "Your session has ended. Sign in to continue.",
+    "recovery": "Sign in and return to the task.",
+    "preserve": "Safe draft and intended destination only where secure draft support exists; do not promise recovery otherwise."
+  },
+  {
+    "id": "AUTH-08",
+    "title": "Security action confirmation",
+    "message": "Your password has been updated.",
+    "recovery": "Sign in; Continue setup; Return to security settings.",
+    "preserve": "Relevant setup progress and destination; clear password/code fields."
+  },
+  {
+    "id": "FORM-01",
+    "title": "Validation error",
+    "message": "Add the property\u2019s district.",
+    "recovery": "Move to first invalid field; Correct and continue.",
+    "preserve": "All valid values, uploaded attachments, current step, and selected property."
+  },
+  {
+    "id": "FORM-02",
+    "title": "Unfinished draft",
+    "message": "Save your progress?",
+    "recovery": "Save draft and leave; Keep editing; Discard.",
+    "preserve": "Supported non-secret fields and attachment references; show when draft was saved."
+  },
+  {
+    "id": "FORM-03",
+    "title": "Upload in progress",
+    "message": "Per-file filename and progress; distinguish queued, uploading, and complete.",
+    "recovery": "Cancel individual file; continue only when required uploads complete.",
+    "preserve": "Form values, completed files, and selected property/request."
+  },
+  {
+    "id": "FORM-04",
+    "title": "Upload rejected",
+    "message": "[Filename] couldn\u2019t be added.",
+    "recovery": "Choose another file; Remove.",
+    "preserve": "Other accepted files and form values. Display actual implementation limits, not invented ones."
+  },
+  {
+    "id": "FORM-05",
+    "title": "Upload interrupted",
+    "message": "[Filename] didn\u2019t finish uploading.",
+    "recovery": "Retry file; reselect if necessary; Remove.",
+    "preserve": "Completed uploads and form data; clearly mark the incomplete attachment."
+  },
+  {
+    "id": "FORM-06",
+    "title": "Submission uncertain",
+    "message": "We\u2019re checking whether your request was received.",
+    "recovery": "Check request status; Retry only after failure is confirmed.",
+    "preserve": "Submission identifier, entered details, and attachments so retries can avoid duplicates."
+  },
+  {
+    "id": "SERVICE-01",
+    "title": "Review pending",
+    "message": "Your property details are under review.",
+    "recovery": "View submission; Add information if allowed; Contact support.",
+    "preserve": "Property reference, submitted version, uploaded files, and status history."
+  },
+  {
+    "id": "SERVICE-02",
+    "title": "More information needed",
+    "message": "We need a little more information.",
+    "recovery": "Provide information; Ask for help.",
+    "preserve": "Existing submission, earlier documents, request history, and current review status."
+  },
+  {
+    "id": "SERVICE-03",
+    "title": "Service unavailable",
+    "message": "This service isn\u2019t currently available for this property.",
+    "recovery": "Explore available services; Contact us; close enquiry.",
+    "preserve": "Enquiry details and outcome; do not imply an active service or accepted payment."
+  },
+  {
+    "id": "SUCCESS-01",
+    "title": "Submission confirmed",
+    "message": "[Request] received.",
+    "recovery": "View status; Back to property/Overview.",
+    "preserve": "Submission reference, timestamp, selected property, and the submitted details."
+  },
+  {
+    "id": "PAY-01",
+    "title": "Payment pending \u2014 conditional",
+    "message": "Your payment is being confirmed.",
+    "recovery": "Check status; View service request; Help.",
+    "preserve": "Quote/order and transaction identifiers. Do not charge again or activate solely from a browser redirect."
+  },
+  {
+    "id": "PAY-02",
+    "title": "Payment unsuccessful \u2014 conditional",
+    "message": "Your payment wasn\u2019t completed.",
+    "recovery": "Retry with the same order; choose another supported method; Contact support.",
+    "preserve": "Quote validity, amount/currency, property/service context, and order reference; no payment secrets."
+  },
+  {
+    "id": "PAY-03",
+    "title": "Payment confirmed \u2014 conditional",
+    "message": "Payment received.",
+    "recovery": "View receipt; View service status.",
+    "preserve": "Transaction, invoice/order, quote, and property references."
+  },
+  {
+    "id": "DATA-01",
+    "title": "Empty collection",
+    "message": "Add your first property",
+    "recovery": "Relevant first action; explain a dependency when the customer cannot create the item.",
+    "preserve": "Account and selected property context. Never fill an empty account with apparent real customer data."
+  },
+  {
+    "id": "DATA-02",
+    "title": "No search results",
+    "message": "No reports match these filters.",
+    "recovery": "Clear filters; Edit search; return to all items.",
+    "preserve": "Query, filters, selected property, and sorting until intentionally changed."
+  },
+  {
+    "id": "DATA-03",
+    "title": "Report unavailable or pending",
+    "message": "Report being prepared",
+    "recovery": "View visit status; Retry failed load; Get help.",
+    "preserve": "Visit/property identifiers and last known status; do not substitute an old report as the latest visit."
+  },
+  {
+    "id": "CHAT-01",
+    "title": "Waiting for reply",
+    "message": "Message sent. We\u2019ll reply here.",
+    "recovery": "Continue browsing; view conversation; choose another contact channel.",
+    "preserve": "Conversation, timestamp, delivery status, and explicitly selected property context."
+  },
+  {
+    "id": "CHAT-02",
+    "title": "Chat unavailable",
+    "message": "Our team is offline",
+    "recovery": "Leave a support request; Retry connection; WhatsApp/contact.",
+    "preserve": "Unsent message draft and conversation context; never mark an unsent message delivered."
+  },
+  {
+    "id": "CHAT-03",
+    "title": "Human or channel handoff",
+    "message": "Continue with our support team",
+    "recovery": "Continue to chosen channel; Keep using Help; Cancel.",
+    "preserve": "Existing support reference; share only context the customer elects to send. A launched WhatsApp link does not confirm message delivery."
+  }
+]

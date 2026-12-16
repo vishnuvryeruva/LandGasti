@@ -1,0 +1,334 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Land Gasti print tokens. The W3C token format has no CMYK colour space, so CMYK builds live in $extensions under com.landgasti.print. 'logo master' builds come from Land Gasti Logo.ai; 'FOGRA39 conversion' builds were converted from the screen colour with the FOGRA39 (ISO Coated v2) profile, relative colorimetric with black-point compensation, and must be proofed by the printer. Pantone matches are still to be confirmed.",
+  "print": {
+    "color": {
+      "$type": "color",
+      "$description": "Print colours. $value is the screen colour for previews; the CMYK build to send to the printer is in $extensions.",
+      "indigo": {
+        "$value": "{palette.indigo.950}",
+        "$description": "Midnight Indigo: logo tile, headings, bands. CMYK from the logo master; use it, not a conversion.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              100,
+              90,
+              38,
+              46
+            ],
+            "totalInk": 274,
+            "source": "logo master",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "crimson": {
+        "$value": "{palette.crimson.500}",
+        "$description": "Vivid Crimson: logo linework and G, pins, icon discs. CMYK from the logo master.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              99,
+              100,
+              0
+            ],
+            "totalInk": 199,
+            "source": "logo master",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "button-red": {
+        "$value": "{palette.crimson.600}",
+        "$description": "Red panels that carry white text (24pt and up).",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              95,
+              91,
+              6
+            ],
+            "totalInk": 192,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "indigo-tint": {
+        "$value": "{palette.indigo.50}",
+        "$description": "Light indigo background panels.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              7,
+              5,
+              4,
+              0
+            ],
+            "totalInk": 16,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "indigo-light": {
+        "$value": "{palette.indigo.100}",
+        "$description": "Light indigo fills and table stripes.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              15,
+              8,
+              2,
+              0
+            ],
+            "totalInk": 25,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "indigo-soft": {
+        "$value": "{palette.indigo.300}",
+        "$description": "Indigo on dark grounds (accents, rules).",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              42,
+              28,
+              1,
+              1
+            ],
+            "totalInk": 72,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "grey-light": {
+        "$value": "{palette.slate.100}",
+        "$description": "Light grey panels.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              5,
+              4,
+              3,
+              0
+            ],
+            "totalInk": 12,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "grey-rule": {
+        "$value": "{palette.slate.200}",
+        "$description": "Hairlines and table rules.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              16,
+              10,
+              7,
+              0
+            ],
+            "totalInk": 33,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "grey-text": {
+        "$value": "{palette.slate.500}",
+        "$description": "Secondary text (captions, footers), 9pt and up. A black-only tint, so small text stays sharp; the nearest neutral to slate 500.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              0,
+              0,
+              65
+            ],
+            "totalInk": 65,
+            "source": "black-only tint",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "grey-dark": {
+        "$value": "{palette.slate.700}",
+        "$description": "Dark grey text where pure black is too heavy. A black-only tint, the nearest neutral to slate 700.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              0,
+              0,
+              85
+            ],
+            "totalInk": 85,
+            "source": "black-only tint",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "success": {
+        "$value": "{palette.green.800}",
+        "$description": "Success marks in reports and forms.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              86,
+              27,
+              59,
+              33
+            ],
+            "totalInk": 205,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "warning": {
+        "$value": "{palette.amber.800}",
+        "$description": "Warning marks in reports.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              11,
+              76,
+              97,
+              40
+            ],
+            "totalInk": 224,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "rating": {
+        "$value": "{palette.amber.400}",
+        "$description": "Rating stars only.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              2,
+              27,
+              95,
+              0
+            ],
+            "totalInk": 124,
+            "source": "FOGRA39 conversion (proof first)",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "white": {
+        "$value": "{palette.white}",
+        "$description": "Paper white (no ink).",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "totalInk": 0,
+            "source": "no ink",
+            "pantoneCoated": null,
+            "pantoneUncoated": null
+          }
+        }
+      },
+      "text-black": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000"
+        },
+        "$description": "All body text: 100% black only (K100), never a four-colour black, so small text stays sharp.",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              0,
+              0,
+              0,
+              100
+            ],
+            "totalInk": 100,
+            "source": "standard"
+          }
+        }
+      },
+      "rich-black": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000"
+        },
+        "$description": "Large solid black areas only (not text).",
+        "$extensions": {
+          "com.landgasti.print": {
+            "cmyk": [
+              60,
+              40,
+              40,
+              100
+            ],
+            "totalInk": 240,
+            "source": "standard"
+          }
+        }
+      }
+    },
+    "type": {
+      "$type": "number",
+      "$description": "Print type sizes in points (pt). Poppins for Latin text, Noto Sans Telugu for Telugu.",
+      "display": {
+        "$value": 36,
+        "$description": "Brochure covers, standee headlines."
+      },
+      "headline": {
+        "$value": 24,
+        "$description": "Section headings; the smallest size for white text on red."
+      },
+      "title": {
+        "$value": 16,
+        "$description": "Sub-headings."
+      },
+      "body": {
+        "$value": 12,
+        "$description": "Body text (12pt minimum, 14pt preferred for public-facing material)."
+      },
+      "small": {
+        "$value": 9,
+        "$description": "Footers, legal lines and ID-card details only."
+      }
+    }
+  }
+}

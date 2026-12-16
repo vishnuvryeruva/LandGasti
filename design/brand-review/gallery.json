@@ -1,0 +1,50 @@
+[
+  {
+    "name": "gallery-desktop",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "gallery",
+        "x": 80,
+        "y": 0,
+        "width": 1280,
+        "height": 2618.0625,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "scrollHeight": 2618,
+        "clientHeight": 2618
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "gallery-mobile",
+    "viewport": 390,
+    "documentWidth": 390,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "gallery",
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 3938.03125,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 3938,
+        "clientHeight": 3938
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "createdNodeIds": [
+    "123:4504",
+    "123:4505",
+    "123:4506",
+    "123:4507",
+    "123:4508"
+  ],
+  "pageId": "123:4504",
+  "wrappers": {
+    "home": "123:4505",
+    "form": "123:4506",
+    "table": "123:4507",
+    "components": "123:4508"
+  },
+  "collectionId": "VariableCollectionId:123:4509",
+  "variables": {
+    "blue": "VariableID:123:4511",
+    "blueHover": "VariableID:123:4513",
+    "blueSoft": "VariableID:123:4515",
+    "canvas": "VariableID:123:4517",
+    "border": "VariableID:123:4519",
+    "muted": "VariableID:123:4521",
+    "ink": "VariableID:123:4523",
+    "white": "VariableID:123:4525",
+    "disabled": "VariableID:123:4527",
+    "success": "VariableID:123:4529",
+    "successSoft": "VariableID:123:4531",
+    "attention": "VariableID:123:4533",
+    "attentionSoft": "VariableID:123:4535"
+  },
+  "styles": {
+    "Display": "S:eabbf3fb31fe8ee67fa44049d7afb71013dcef01,",
+    "Title": "S:e3a0f79ae98f678a89ed800d7ee1cf68069906e8,",
+    "Section": "S:d399005992fd91a1775f5a404d8ff4a104d1b29e,",
+    "Subheading": "S:ace2833ced4a97f138c2b3110769e4b217cd2121,",
+    "Body": "S:e8141068a7db1ce90ef6d8e0beb13f97bf907d6a,",
+    "Label": "S:06008d1baeaf1f92915b9d40515a1ba4617ebd04,",
+    "Caption": "S:9e98be0b81b8d1db402ecc5a9d18150c6073bc9f,"
+  },
+  "definition": {
+    "scope": "Four review examples: homepage, property form, records table, component sheet",
+    "colorDirection": "Navy and blue, white and cool gray; original logo retained",
+    "font": "Poppins"
+  }
+}

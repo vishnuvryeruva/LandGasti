@@ -1,0 +1,21 @@
+{
+  "name": "landgasti-design",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Land Gasti design system: DESIGN.md, W3C design tokens (light and dark), web theme, Android and iOS themes, Figma import files, print colours and brand guidelines.",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/build-platforms.mjs && node scripts/build-preview.mjs && node scripts/build-templates.mjs",
+    "check:tokens": "tz check -c terrazzo.config.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "lint:design": "designmd lint DESIGN.md",
+    "validate": "npm run check:tokens && npm run build && npm run check:contrast && npm run lint:design"
+  },
+  "devDependencies": {
+    "@google/design.md": "0.4.0",
+    "@terrazzo/cli": "2.9.0"
+  }
+}

@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "QUOTE-01",
+    "segment": "05",
+    "kind": "detail",
+    "title": "Your property care proposal",
+    "subtitle": "Review the proposed scope for Plot 12 before moving ahead.",
+    "eyebrow": "PLOT 12 · GREEN MEADOWS",
+    "cards": [
+      {
+        "title": "See the condition on the ground",
+        "body": "A site visit with dated observations and a photo report for your property.",
+        "icon": "shield"
+      },
+      {
+        "title": "Understand what needs attention",
+        "body": "Boundary observations and a follow-up route for concerns or document questions.",
+        "icon": "document"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Medchal · 240 sq yd"
+      },
+      {
+        "label": "Service",
+        "value": "Property monitoring and reporting"
+      },
+      {
+        "label": "Visit cadence and term",
+        "value": "As agreed in your final scope"
+      },
+      {
+        "label": "Fee and applicable charges",
+        "value": "Provided with the final quote"
+      },
+      {
+        "label": "Not included",
+        "value": "Legal representation or a title guarantee"
+      }
+    ],
+    "notice": "Sample proposal. Final fees, cadence, term and agreement must be confirmed before a real service starts.",
+    "action": {
+      "label": "Approve scope",
+      "to": "QUOTE-02"
+    },
+    "secondary": [
+      {
+        "label": "Ask a question",
+        "to": "HELP-04"
+      },
+      {
+        "label": "Review property details",
+        "to": "PROP-05"
+      }
+    ],
+    "back": "PROP-07",
+    "side": {
+      "title": "A plan you can understand",
+      "body": "Clear scope comes before activation. Your team confirms the remaining terms with you.",
+      "bullets": [
+        "Property-specific proposal",
+        "Fees shared before commitment",
+        "Questions welcome"
+      ]
+    }
+  },
+  {
+    "id": "QUOTE-02",
+    "segment": "05",
+    "kind": "success",
+    "title": "Your scope approval is recorded",
+    "subtitle": "The next step is to confirm final terms and arrange your service.",
+    "eyebrow": "SCOPE REVIEW COMPLETE",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Selected scope",
+        "value": "Property monitoring and reporting"
+      },
+      {
+        "label": "Next step",
+        "value": "Final quote and agreement confirmation"
+      }
+    ],
+    "steps": [
+      {
+        "title": "You reviewed the scope",
+        "body": "Your preferred service scope has been recorded.",
+        "status": "Complete"
+      },
+      {
+        "title": "Confirm the final terms",
+        "body": "Your team shares the fee, service term and visit arrangements.",
+        "status": "Next"
+      },
+      {
+        "title": "Receive activation confirmation",
+        "body": "You will see the service status when the team confirms setup.",
+        "status": "Upcoming"
+      }
+    ],
+    "notice": "Sample approval only. This prototype creates no agreement, order or charge.",
+    "action": {
+      "label": "View service setup",
+      "to": "QUOTE-03"
+    },
+    "secondary": [
+      {
+        "label": "Ask about next steps",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "QUOTE-01",
+    "side": {
+      "title": "One clear next step",
+      "body": "Your property and service scope stay together throughout setup.",
+      "bullets": [
+        "Scope reviewed",
+        "Terms confirmed with you",
+        "Activation shown separately"
+      ]
+    }
+  },
+  {
+    "id": "QUOTE-03",
+    "segment": "05",
+    "kind": "success",
+    "title": "Your service is ready",
+    "subtitle": "Plot 12 is now part of your Land Gasti portfolio.",
+    "eyebrow": "SAMPLE ACTIVATION CONFIRMATION",
+    "steps": [
+      {
+        "title": "Scope approved",
+        "body": "Property monitoring and reporting selected.",
+        "status": "Complete"
+      },
+      {
+        "title": "Final terms confirmed",
+        "body": "The sample journey continues after the quote and agreement are confirmed.",
+        "status": "Complete"
+      },
+      {
+        "title": "Service activated",
+        "body": "Team confirmation recorded · 5 Oct 2026, 11:00 AM IST.",
+        "status": "Complete"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Medchal · 240 sq yd"
+      },
+      {
+        "label": "Service status",
+        "value": "Active in this sample journey",
+        "status": "Active"
+      },
+      {
+        "label": "First stop",
+        "value": "Your property overview and latest report"
+      }
+    ],
+    "notice": "Illustrative completed activation. A real service starts only after the required team confirmations.",
+    "action": {
+      "label": "Continue to dashboard",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "View service details",
+        "to": "LIFE-01"
+      }
+    ],
+    "back": "QUOTE-02",
+    "side": {
+      "title": "Your land, in view",
+      "body": "Follow visits, documents and open questions from one place.",
+      "bullets": [
+        "Property overview",
+        "Dated visit reports",
+        "A clear path to support"
+      ]
+    }
+  },
+  {
+    "id": "BILL-01",
+    "segment": "05",
+    "kind": "list",
+    "title": "Quotes and invoices",
+    "subtitle": "Keep the commercial details of your property service in one place.",
+    "eyebrow": "SERVICE & BILLING",
+    "cards": [
+      {
+        "title": "Plot 12 · Service proposal",
+        "body": "Review the scope and request any changes before the final quote is issued.",
+        "meta": "Green Meadows · Medchal",
+        "status": "Draft scope",
+        "icon": "document",
+        "to": "QUOTE-01"
+      },
+      {
+        "title": "No issued invoices in this sample",
+        "body": "Invoices will appear here when your service team issues them.",
+        "status": "No payment due",
+        "icon": "document"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Owner",
+        "value": "Ananya Rao"
+      },
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Payment amount",
+        "value": "Shown on an issued invoice"
+      }
+    ],
+    "notice": "Billing example. Prices and payment methods are confirmed with your service proposal.",
+    "action": {
+      "label": "View service proposal",
+      "to": "QUOTE-01"
+    },
+    "secondary": [
+      {
+        "label": "Payment information",
+        "to": "BILL-02"
+      },
+      {
+        "label": "Ask about billing",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "LIFE-01",
+    "side": {
+      "title": "Know what you are paying for",
+      "body": "Every issued invoice should point to an agreed service and property.",
+      "bullets": [
+        "Scope and fee together",
+        "Clear payment status",
+        "Receipt after confirmation"
+      ]
+    }
+  },
+  {
+    "id": "BILL-02",
+    "segment": "05",
+    "kind": "detail",
+    "title": "Before making a payment",
+    "subtitle": "Check your invoice and service details before continuing.",
+    "eyebrow": "PAYMENT · CONDITIONAL FEATURE",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Service",
+        "value": "Property monitoring and reporting"
+      },
+      {
+        "label": "Amount and currency",
+        "value": "Provided on the final invoice"
+      },
+      {
+        "label": "Payment method",
+        "value": "Confirmed with your service team"
+      },
+      {
+        "label": "Current status",
+        "value": "No payment requested in this sample"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Your invoice comes first",
+        "body": "Pay only against the final invoice for your agreed service.",
+        "icon": "document"
+      },
+      {
+        "title": "Need a clarification?",
+        "body": "Your support request will stay linked to this property and service.",
+        "icon": "chat",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Conditional payment-flow example. No payment details are collected and no charge is made.",
+    "action": {
+      "label": "View payment status",
+      "to": "BILL-03"
+    },
+    "secondary": [
+      {
+        "label": "Back to invoices",
+        "to": "BILL-01"
+      }
+    ],
+    "back": "BILL-01",
+    "side": {
+      "title": "Clear before you continue",
+      "body": "An online payment option can appear here when available for your invoice.",
+      "bullets": [
+        "Review the invoice",
+        "Confirm the amount",
+        "Keep the payment reference"
+      ]
+    }
+  },
+  {
+    "id": "BILL-03",
+    "segment": "05",
+    "kind": "detail",
+    "title": "Payment confirmation pending",
+    "subtitle": "Your payment status will update after confirmation is received.",
+    "eyebrow": "SAMPLE PAYMENT STATUS",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Payment reference",
+        "value": "Illustrative status only"
+      },
+      {
+        "label": "Amount",
+        "value": "As shown on your issued invoice"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting confirmation",
+        "status": "Pending"
+      },
+      {
+        "label": "Receipt",
+        "value": "Available after payment is confirmed"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Keep this reference",
+        "body": "Use the payment reference when contacting support about the transaction.",
+        "icon": "document"
+      },
+      {
+        "title": "Avoid making a second payment",
+        "body": "Check the existing payment status with support before trying again.",
+        "icon": "clock",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Pending-state illustration. No actual payment has been submitted or received.",
+    "action": {
+      "label": "Return to invoices",
+      "to": "BILL-01"
+    },
+    "secondary": [
+      {
+        "label": "Get payment help",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "BILL-02",
+    "side": {
+      "title": "Payment and service are separate",
+      "body": "A payment confirmation and a service activation each have their own status.",
+      "bullets": [
+        "Pending until confirmed",
+        "Receipt follows confirmation",
+        "Support keeps the context"
+      ]
+    }
+  },
+  {
+    "id": "HOME-01",
+    "segment": "06",
+    "kind": "list",
+    "title": "Welcome back, Ananya",
+    "subtitle": "A clear view of your properties, visits and next steps.",
+    "eyebrow": "YOUR PROPERTY OVERVIEW",
+    "cards": [
+      {
+        "title": "Plot 12 · Green Meadows",
+        "body": "A fence observation needs your attention. Your latest report is ready.",
+        "meta": "Medchal · 240 sq yd",
+        "status": "Review needed",
+        "icon": "map",
+        "to": "HOME-03"
+      },
+      {
+        "title": "Plot 24 · Hyderabad",
+        "body": "No new issue was reported in the latest sample visit.",
+        "meta": "Observation recorded · 6 Oct 2026",
+        "status": "Report available",
+        "icon": "shield",
+        "to": "REPORT-P24"
+      },
+      {
+        "title": "Latest report · Plot 12",
+        "body": "View the visit summary, supporting illustration and recommended follow-up.",
+        "meta": "8 Oct 2026 · 9:30 AM IST",
+        "status": "Published",
+        "icon": "document",
+        "to": "REPORT-02"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Properties",
+        "value": "2 sample properties",
+        "to": "HOME-02"
+      },
+      {
+        "label": "Your next step",
+        "value": "Review the Plot 12 fence observation",
+        "to": "REPORT-02"
+      },
+      {
+        "label": "Upcoming visit",
+        "value": "Next date being arranged",
+        "to": "VISIT-01"
+      }
+    ],
+    "notice": "Sample portfolio and observations. This overview does not represent continuous surveillance.",
+    "action": {
+      "label": "Review latest report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "View all properties",
+        "to": "HOME-02"
+      },
+      {
+        "label": "Get help",
+        "to": "HELP-07"
+      }
+    ],
+    "side": {
+      "title": "Close to your land",
+      "body": "Start with what changed, then choose the next action.",
+      "bullets": [
+        "Dated observations",
+        "Property-specific requests",
+        "Support across time zones"
+      ]
+    }
+  },
+  {
+    "id": "HOME-02",
+    "segment": "06",
+    "kind": "list",
+    "title": "Your properties",
+    "subtitle": "Find a property, review its status or add another location.",
+    "eyebrow": "MY PROPERTIES",
+    "fields": [
+      {
+        "label": "Search properties",
+        "value": "Name, plot number or location",
+        "type": "text"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Plot 12 · Green Meadows",
+        "body": "Your latest report includes a fence observation to review.",
+        "meta": "Medchal · 240 sq yd",
+        "status": "Review needed",
+        "icon": "map",
+        "to": "HOME-03"
+      },
+      {
+        "title": "Plot 24 · Hyderabad",
+        "body": "No new issue was reported at the last recorded visit.",
+        "meta": "Latest sample visit · 6 Oct 2026",
+        "status": "No new issue reported",
+        "icon": "shield",
+        "to": "REPORT-P24"
+      }
+    ],
+    "notice": "Sample properties. Each status describes a dated observation, not a guarantee of current conditions.",
+    "action": {
+      "label": "Open Plot 12",
+      "to": "HOME-03"
+    },
+    "secondary": [
+      {
+        "label": "Add a property",
+        "to": "PROP-01"
+      },
+      {
+        "label": "Back to overview",
+        "to": "HOME-01"
+      }
+    ],
+    "back": "HOME-01",
+    "side": {
+      "title": "Every property has its own story",
+      "body": "Keep reports, records and questions linked to the right piece of land.",
+      "bullets": [
+        "Search by reference",
+        "See the latest status",
+        "Add another property"
+      ]
+    }
+  },
+  {
+    "id": "HOME-03",
+    "segment": "06",
+    "kind": "detail",
+    "title": "Plot 12 · Green Meadows",
+    "subtitle": "Medchal · 240 sq yd · Property monitoring",
+    "eyebrow": "YOUR PROPERTY",
+    "art": "map",
+    "rows": [
+      {
+        "label": "Latest visit",
+        "value": "8 Oct 2026 · 9:30 AM IST",
+        "to": "REPORT-02"
+      },
+      {
+        "label": "Latest observation",
+        "value": "Fence opening recorded",
+        "status": "Review needed"
+      },
+      {
+        "label": "Next visit",
+        "value": "Date being arranged",
+        "to": "VISIT-01"
+      },
+      {
+        "label": "Service",
+        "value": "Active · sample service",
+        "status": "Active",
+        "to": "LIFE-01"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Visits and reports",
+        "body": "Review dated observations and compare recent visits.",
+        "icon": "document",
+        "to": "REPORT-01"
+      },
+      {
+        "title": "Property documents",
+        "body": "View your records and respond to review requests.",
+        "icon": "folder",
+        "to": "DOC-01"
+      },
+      {
+        "title": "Requests and follow-up",
+        "body": "See the next step for your property concerns.",
+        "icon": "chat",
+        "to": "REQ-01"
+      }
+    ],
+    "notice": "Sample property. Map and boundaries are illustrative and are not a survey or ownership finding.",
+    "action": {
+      "label": "View latest report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "Raise a concern",
+        "to": "REQ-02"
+      },
+      {
+        "label": "Edit property details",
+        "to": "HOME-04"
+      }
+    ],
+    "back": "HOME-02",
+    "side": {
+      "title": "Everything for Plot 12",
+      "body": "Your selected property stays with you as you move between reports and support.",
+      "bullets": [
+        "Latest visit and next step",
+        "Documents in context",
+        "One request history"
+      ]
+    }
+  },
+  {
+    "id": "HOME-04",
+    "segment": "06",
+    "kind": "form",
+    "title": "Update property details",
+    "subtitle": "Keep the details your team uses to locate and review Plot 12 up to date.",
+    "eyebrow": "PLOT 12 · PROPERTY DETAILS",
+    "fields": [
+      {
+        "label": "Property name",
+        "value": "Green Meadows",
+        "type": "text"
+      },
+      {
+        "label": "Plot or survey reference",
+        "value": "Plot 12",
+        "type": "text"
+      },
+      {
+        "label": "District / locality",
+        "value": "Medchal",
+        "type": "text"
+      },
+      {
+        "label": "Approximate area",
+        "value": "240 sq yd",
+        "type": "text",
+        "hint": "Use the area shown in your available records."
+      },
+      {
+        "label": "Location notes",
+        "value": "Please use the main entrance to Green Meadows.",
+        "type": "textarea"
+      },
+      {
+        "label": "Reason for update",
+        "value": "Clarify access information",
+        "type": "text"
+      }
+    ],
+    "notice": "Material changes may need team review. Updating these details does not verify title or boundaries.",
+    "action": {
+      "label": "Save property details",
+      "to": "HOME-03"
+    },
+    "secondary": [
+      {
+        "label": "Cancel",
+        "to": "HOME-03"
+      }
+    ],
+    "back": "HOME-03",
+    "side": {
+      "title": "Keep your references together",
+      "body": "Use known details and ask for help when a reference is missing.",
+      "bullets": [
+        "Your plot reference",
+        "Useful location notes",
+        "A reason for changes"
+      ]
+    }
+  },
+  {
+    "id": "VISIT-01",
+    "segment": "07",
+    "kind": "detail",
+    "title": "Visits for Plot 12",
+    "subtitle": "See the latest visit and what is planned next.",
+    "eyebrow": "VISITS & REPORTS",
+    "cards": [
+      {
+        "title": "Latest visit completed",
+        "body": "The sample inspection report is available for review.",
+        "meta": "8 Oct 2026 · 9:30 AM IST",
+        "status": "Report published",
+        "icon": "document",
+        "to": "REPORT-02"
+      },
+      {
+        "title": "Next visit being arranged",
+        "body": "Your team will confirm the visit date in your property timeline.",
+        "meta": "Times shown in India Standard Time",
+        "status": "Scheduling",
+        "icon": "clock"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Current next step",
+        "value": "Share a preferred visit window"
+      },
+      {
+        "label": "Appointment timezone",
+        "value": "India Standard Time · UTC+05:30"
+      }
+    ],
+    "notice": "Sample schedule. A preferred window is a request until the team confirms the visit.",
+    "action": {
+      "label": "Request a visit time",
+      "to": "VISIT-02"
+    },
+    "secondary": [
+      {
+        "label": "View latest report",
+        "to": "REPORT-02"
+      },
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "HOME-03",
+    "side": {
+      "title": "A visit you can follow",
+      "body": "Your schedule distinguishes planned visits, completed visits and reports in preparation.",
+      "bullets": [
+        "Date and timezone shown",
+        "Changes stay visible",
+        "Reports follow each visit"
+      ]
+    }
+  },
+  {
+    "id": "VISIT-02",
+    "segment": "07",
+    "kind": "form",
+    "title": "Request a different visit time",
+    "subtitle": "Share a window that works for you. Your team will confirm availability.",
+    "eyebrow": "PLOT 12 · VISIT PREFERENCE",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows",
+        "type": "select"
+      },
+      {
+        "label": "Preferred date",
+        "value": "16 Oct 2026",
+        "type": "text"
+      },
+      {
+        "label": "Preferred time window",
+        "value": "10:00 AM–12:00 PM",
+        "type": "select"
+      },
+      {
+        "label": "Timezone for this visit",
+        "value": "India Standard Time · UTC+05:30",
+        "type": "select"
+      },
+      {
+        "label": "Reason or access notes",
+        "value": "Please contact me before the visit to discuss the fence observation.",
+        "type": "textarea"
+      }
+    ],
+    "notice": "Sample preference. The visit time changes only after your team confirms it.",
+    "action": {
+      "label": "Send time preference",
+      "to": "VISIT-SENT"
+    },
+    "secondary": [
+      {
+        "label": "Keep current arrangement",
+        "to": "VISIT-01"
+      }
+    ],
+    "back": "VISIT-01",
+    "side": {
+      "title": "Time zones, made clear",
+      "body": "Visit windows are shown in IST. Your contact preferences can use your local time.",
+      "bullets": [
+        "Choose a practical window",
+        "Add access instructions",
+        "Wait for confirmation"
+      ]
+    }
+  },
+  {
+    "id": "VISIT-SENT",
+    "segment": "07",
+    "kind": "success",
+    "title": "Your visit preference is received",
+    "subtitle": "Your team will review the requested window and confirm the arrangement.",
+    "eyebrow": "PLOT 12 · SCHEDULING REQUEST",
+    "rows": [
+      {
+        "label": "Preferred date",
+        "value": "16 Oct 2026"
+      },
+      {
+        "label": "Requested window",
+        "value": "10:00 AM–12:00 PM IST"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting team confirmation",
+        "status": "Requested"
+      }
+    ],
+    "notice": "Sample request confirmation. The requested window is not a confirmed appointment.",
+    "action": {
+      "label": "Back to visit schedule",
+      "to": "VISIT-01"
+    },
+    "secondary": [
+      {
+        "label": "View property",
+        "to": "HOME-03"
+      }
+    ],
+    "back": "VISIT-02",
+    "side": {
+      "title": "The next step is clear",
+      "body": "A confirmed appointment will appear in your visit schedule.",
+      "bullets": [
+        "Preference recorded",
+        "Team checks availability",
+        "Confirmation follows"
+      ]
+    }
+  },
+  {
+    "id": "REPORT-01",
+    "segment": "07",
+    "kind": "list",
+    "title": "Your visit reports",
+    "subtitle": "Browse dated observations for the properties in your portfolio.",
+    "eyebrow": "VISITS & REPORTS",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "All properties",
+        "type": "select"
+      },
+      {
+        "label": "Date range",
+        "value": "September–October 2026",
+        "type": "select"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Plot 12 · Fence observation",
+        "body": "A fence opening was recorded. Review the supporting illustration and suggested follow-up.",
+        "meta": "8 Oct 2026 · 9:30 AM IST",
+        "status": "Review needed",
+        "icon": "document",
+        "to": "REPORT-02"
+      },
+      {
+        "title": "Plot 24 · Visit summary",
+        "body": "No new issue was reported in the sample visit.",
+        "meta": "6 Oct 2026 · Hyderabad",
+        "status": "No new issue reported",
+        "icon": "document",
+        "to": "REPORT-P24"
+      },
+      {
+        "title": "Plot 12 · Previous visit",
+        "body": "Use this sample visit as the comparison reference.",
+        "meta": "10 Sep 2026 · Green Meadows",
+        "status": "Previous report",
+        "icon": "document",
+        "to": "REPORT-04"
+      }
+    ],
+    "notice": "All reports in this prototype use illustrative sample information.",
+    "action": {
+      "label": "Open latest Plot 12 report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "View visit schedule",
+        "to": "VISIT-01"
+      }
+    ],
+    "back": "HOME-03",
+    "side": {
+      "title": "Evidence with a date",
+      "body": "A report describes what was observed during a visit.",
+      "bullets": [
+        "Choose your property",
+        "Check the visit date",
+        "Compare where available"
+      ]
+    }
+  },
+  {
+    "id": "REPORT-02",
+    "segment": "07",
+    "kind": "report",
+    "title": "A closer look at Plot 12",
+    "subtitle": "Visit report · 8 Oct 2026 · 9:30 AM IST",
+    "eyebrow": "REPORT LG-R012-1008 · SAMPLE",
+    "art": "photo",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows · Medchal"
+      },
+      {
+        "label": "Key observation",
+        "value": "Opening visible in a fence section",
+        "status": "Review needed"
+      },
+      {
+        "label": "Access",
+        "value": "Approach to the plot recorded"
+      },
+      {
+        "label": "Boundary observation",
+        "value": "Fence condition needs follow-up"
+      },
+      {
+        "label": "Next step",
+        "value": "Request a review of the fence observation",
+        "to": "REQ-02"
+      }
+    ],
+    "cards": [
+      {
+        "title": "View the supporting illustration",
+        "body": "Open the labeled sample scene with its observation notes.",
+        "meta": "Illustration · not property evidence",
+        "icon": "image",
+        "to": "REPORT-03"
+      },
+      {
+        "title": "Compare with the previous visit",
+        "body": "See how the current sample observation differs from the previous report.",
+        "meta": "10 Sep → 8 Oct 2026",
+        "icon": "compare",
+        "to": "REPORT-04"
+      }
+    ],
+    "notice": "Illustrative report and scene. These are not actual site photographs, measurements or legal findings.",
+    "action": {
+      "label": "Request a fence review",
+      "to": "REQ-02"
+    },
+    "secondary": [
+      {
+        "label": "View illustration",
+        "to": "REPORT-03"
+      },
+      {
+        "label": "Compare visits",
+        "to": "REPORT-04"
+      }
+    ],
+    "back": "REPORT-01",
+    "side": {
+      "title": "From observation to next step",
+      "body": "The report keeps the property, visit date and follow-up together.",
+      "bullets": [
+        "What was observed",
+        "What supports it",
+        "What you can do next"
+      ]
+    }
+  },
+  {
+    "id": "REPORT-03",
+    "segment": "07",
+    "kind": "report",
+    "title": "Fence observation · view 1",
+    "subtitle": "Plot 12 · Sample scene for the 8 Oct 2026 report",
+    "eyebrow": "ILLUSTRATIVE MEDIA VIEWER",
+    "art": "photo",
+    "rows": [
+      {
+        "label": "Media type",
+        "value": "Native illustration · not a site photograph"
+      },
+      {
+        "label": "Related visit",
+        "value": "8 Oct 2026 · 9:30 AM IST"
+      },
+      {
+        "label": "Observation",
+        "value": "Opening shown in a fence section"
+      },
+      {
+        "label": "Location note",
+        "value": "Sample boundary section · Plot 12"
+      }
+    ],
+    "notice": "Sample illustration only. No actual image capture, survey boundary or ownership finding is represented.",
+    "action": {
+      "label": "Read the visit report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "Compare visits",
+        "to": "REPORT-04"
+      },
+      {
+        "label": "Request a review",
+        "to": "REQ-02"
+      }
+    ],
+    "back": "REPORT-02",
+    "side": {
+      "title": "Keep the context in view",
+      "body": "Supporting media belongs to a specific property and visit.",
+      "bullets": [
+        "Property reference",
+        "Visit date and timezone",
+        "Observation notes"
+      ]
+    }
+  },
+  {
+    "id": "REPORT-04",
+    "segment": "07",
+    "kind": "report",
+    "title": "What changed between visits",
+    "subtitle": "Plot 12 · 10 Sep and 8 Oct 2026",
+    "eyebrow": "VISIT COMPARISON · SAMPLE",
+    "cards": [
+      {
+        "title": "Previous · 10 Sep 2026",
+        "body": "The sample report did not record an opening in the observed fence section.",
+        "meta": "Previous sample observation",
+        "status": "Reference visit",
+        "icon": "image"
+      },
+      {
+        "title": "Current · 8 Oct 2026",
+        "body": "An opening is shown in the same illustrative fence section.",
+        "meta": "Latest sample observation",
+        "status": "Review needed",
+        "icon": "image"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Changed observation",
+        "value": "Fence opening recorded in the latest sample"
+      },
+      {
+        "label": "Interpretation",
+        "value": "Further review needed; cause not determined"
+      },
+      {
+        "label": "Recommended follow-up",
+        "value": "Ask the team to review the fence condition"
+      }
+    ],
+    "notice": "Comparison of sample reports. A visual change alone does not establish when, why or by whom it occurred.",
+    "action": {
+      "label": "Request a fence review",
+      "to": "REQ-02"
+    },
+    "secondary": [
+      {
+        "label": "Back to latest report",
+        "to": "REPORT-02"
+      }
+    ],
+    "back": "REPORT-02",
+    "side": {
+      "title": "Compare before you conclude",
+      "body": "Separate recorded changes from questions that still need review.",
+      "bullets": [
+        "Two dated observations",
+        "A clear change summary",
+        "A practical follow-up"
+      ]
+    }
+  },
+  {
+    "id": "REPORT-P24",
+    "segment": "07",
+    "kind": "report",
+    "title": "Plot 24 · Visit summary",
+    "subtitle": "Hyderabad · Sample visit recorded 6 Oct 2026",
+    "eyebrow": "PLOT 24 · SAMPLE REPORT",
+    "art": "map",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 24 · Hyderabad"
+      },
+      {
+        "label": "Observation",
+        "value": "No new issue reported during the sample visit"
+      },
+      {
+        "label": "Report status",
+        "value": "Available",
+        "status": "Published"
+      },
+      {
+        "label": "Next step",
+        "value": "Continue monitoring under the agreed service"
+      }
+    ],
+    "notice": "Illustrative observation for a separate sample property. It does not describe Plot 12 or guarantee current conditions.",
+    "action": {
+      "label": "Back to all reports",
+      "to": "REPORT-01"
+    },
+    "secondary": [
+      {
+        "label": "View portfolio",
+        "to": "HOME-01"
+      }
+    ],
+    "back": "REPORT-01",
+    "side": {
+      "title": "A separate property record",
+      "body": "Each report stays with the property and visit it describes.",
+      "bullets": [
+        "Plot 24 context",
+        "Dated observation",
+        "No cross-property assumptions"
+      ]
+    }
+  },
+  {
+    "id": "DOC-01",
+    "segment": "08",
+    "kind": "list",
+    "title": "Documents for Plot 12",
+    "subtitle": "Keep relevant records close to your property and service requests.",
+    "eyebrow": "PROPERTY DOCUMENTS",
+    "cards": [
+      {
+        "title": "Property schedule excerpt",
+        "body": "Uploaded record for the sample property review.",
+        "meta": "Added 5 Oct 2026 · PDF",
+        "status": "Received",
+        "icon": "document",
+        "to": "DOC-02"
+      },
+      {
+        "title": "Document support",
+        "body": "Ask for help understanding which records are needed for the next step.",
+        "meta": "Linked to Plot 12",
+        "icon": "chat",
+        "to": "REQ-DOC"
+      }
+    ],
+    "notice": "Sample document entries. “Received” confirms receipt only and does not mean title or ownership is verified.",
+    "action": {
+      "label": "Upload a record",
+      "to": "DOC-03"
+    },
+    "secondary": [
+      {
+        "label": "Request document support",
+        "to": "REQ-DOC"
+      },
+      {
+        "label": "View coordination case",
+        "to": "DOC-04"
+      }
+    ],
+    "back": "HOME-03",
+    "side": {
+      "title": "Share the relevant record",
+      "body": "Your team can explain why a document is requested before you upload it.",
+      "bullets": [
+        "Property context stays visible",
+        "Review status is separate",
+        "Ask when a record is missing"
+      ]
+    }
+  },
+  {
+    "id": "DOC-02",
+    "segment": "08",
+    "kind": "detail",
+    "title": "Property schedule excerpt",
+    "subtitle": "A record associated with Plot 12 · Green Meadows",
+    "eyebrow": "DOCUMENT DETAIL · SAMPLE",
+    "rows": [
+      {
+        "label": "File",
+        "value": "Plot-12-schedule-sample.pdf"
+      },
+      {
+        "label": "Added",
+        "value": "5 Oct 2026"
+      },
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Receipt status",
+        "value": "Received",
+        "status": "Received"
+      },
+      {
+        "label": "Review status",
+        "value": "Awaiting document review",
+        "status": "Pending"
+      },
+      {
+        "label": "Next step",
+        "value": "Your team will request clarification if needed"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Need to replace this record?",
+        "body": "Upload a clearer or more relevant copy and explain what changed.",
+        "icon": "upload",
+        "to": "DOC-03"
+      },
+      {
+        "title": "Have a question about this document?",
+        "body": "Open a document-support request with this record already in context.",
+        "icon": "chat",
+        "to": "REQ-DOC"
+      }
+    ],
+    "notice": "Sample metadata only. The prototype contains no real ownership document or verified title finding.",
+    "action": {
+      "label": "Request document support",
+      "to": "REQ-DOC"
+    },
+    "secondary": [
+      {
+        "label": "Replace record",
+        "to": "DOC-03"
+      },
+      {
+        "label": "Back to documents",
+        "to": "DOC-01"
+      }
+    ],
+    "back": "DOC-01",
+    "side": {
+      "title": "Receipt is not a legal finding",
+      "body": "A document can be received before its purpose and contents have been reviewed.",
+      "bullets": [
+        "Receipt status",
+        "Review status",
+        "Next requested action"
+      ]
+    }
+  },
+  {
+    "id": "DOC-03",
+    "segment": "08",
+    "kind": "form",
+    "title": "Add a property record",
+    "subtitle": "Upload the relevant record and tell your team what it helps explain.",
+    "eyebrow": "PLOT 12 · DOCUMENT UPLOAD",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows",
+        "type": "select"
+      },
+      {
+        "label": "Document category",
+        "value": "Property schedule excerpt",
+        "type": "select"
+      },
+      {
+        "label": "Selected file",
+        "value": "Plot-12-schedule-sample.pdf",
+        "type": "text",
+        "hint": "Sample attachment shown for this design."
+      },
+      {
+        "label": "Upload purpose",
+        "value": "Provide a clearer copy for the document review.",
+        "type": "textarea"
+      },
+      {
+        "label": "Replace an existing record?",
+        "value": "Property schedule excerpt · added 5 Oct 2026",
+        "type": "select"
+      }
+    ],
+    "notice": "Use the relevant requested record. Supported formats and size limits will be shown before an actual upload.",
+    "action": {
+      "label": "Submit record for review",
+      "to": "DOC-UPLOADED"
+    },
+    "secondary": [
+      {
+        "label": "Cancel",
+        "to": "DOC-01"
+      }
+    ],
+    "back": "DOC-01",
+    "side": {
+      "title": "A little context helps",
+      "body": "Your notes help the team understand why this record was added or replaced.",
+      "bullets": [
+        "Choose the right property",
+        "Explain the purpose",
+        "Follow the review status"
+      ]
+    }
+  },
+  {
+    "id": "DOC-UPLOADED",
+    "segment": "08",
+    "kind": "success",
+    "title": "Your record is received",
+    "subtitle": "The document is now part of the sample review for Plot 12.",
+    "eyebrow": "DOCUMENT RECEIPT · SAMPLE",
+    "rows": [
+      {
+        "label": "Record",
+        "value": "Property schedule excerpt"
+      },
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Receipt status",
+        "value": "Received",
+        "status": "Received"
+      },
+      {
+        "label": "Review status",
+        "value": "Awaiting review",
+        "status": "Pending"
+      }
+    ],
+    "notice": "Sample upload confirmation. No file was transferred, and receipt does not verify ownership or title.",
+    "action": {
+      "label": "View document status",
+      "to": "DOC-02"
+    },
+    "secondary": [
+      {
+        "label": "Back to documents",
+        "to": "DOC-01"
+      },
+      {
+        "label": "Return to coordination case",
+        "to": "DOC-04"
+      }
+    ],
+    "back": "DOC-03",
+    "side": {
+      "title": "Follow the next step",
+      "body": "The team can request clarification through your document-support case.",
+      "bullets": [
+        "Record received",
+        "Review remains separate",
+        "Further requests stay visible"
+      ]
+    }
+  },
+  {
+    "id": "DOC-04",
+    "segment": "08",
+    "kind": "detail",
+    "title": "Document support for Plot 12",
+    "subtitle": "Case LG-DOC-021 · Property records and coordination",
+    "eyebrow": "DOCUMENT SUPPORT CASE",
+    "steps": [
+      {
+        "title": "Support request received",
+        "body": "You asked which records can help review the fence observation.",
+        "status": "Complete"
+      },
+      {
+        "title": "Schedule excerpt linked",
+        "body": "Your sample property schedule is available for the team’s review.",
+        "status": "Complete"
+      },
+      {
+        "title": "Coordination review",
+        "body": "The team will clarify the requested records and any professional referral.",
+        "status": "In progress"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Related record",
+        "value": "Property schedule excerpt",
+        "to": "DOC-02"
+      },
+      {
+        "label": "Current status",
+        "value": "Awaiting coordination review",
+        "status": "In review"
+      },
+      {
+        "label": "Your next action",
+        "value": "Add any requested clarification when available"
+      }
+    ],
+    "notice": "Document support and legal coordination are distinct from legal advice, representation or a title guarantee.",
+    "action": {
+      "label": "Add a supporting record",
+      "to": "DOC-03"
+    },
+    "secondary": [
+      {
+        "label": "Ask about this case",
+        "to": "HELP-04"
+      },
+      {
+        "label": "View documents",
+        "to": "DOC-01"
+      }
+    ],
+    "back": "DOC-01",
+    "side": {
+      "title": "The right next conversation",
+      "body": "Your case keeps documents, questions and coordination steps together.",
+      "bullets": [
+        "A named case reference",
+        "Requested records in context",
+        "Clear professional scope"
+      ]
+    }
+  },
+  {
+    "id": "REQ-01",
+    "segment": "09",
+    "kind": "list",
+    "title": "Your requests",
+    "subtitle": "Follow each concern from the first question to the next action.",
+    "eyebrow": "REQUESTS & FOLLOW-UP",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "All properties",
+        "type": "select"
+      },
+      {
+        "label": "Status",
+        "value": "All requests",
+        "type": "select"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Fence observation · Plot 12",
+        "body": "Review the team’s response and the proposed next step for the fence condition.",
+        "meta": "LG-REQ-012 · Green Meadows",
+        "status": "In review",
+        "icon": "chat",
+        "to": "REQ-04"
+      },
+      {
+        "title": "Document support · Plot 12",
+        "body": "A separate coordination case for relevant property records.",
+        "meta": "LG-DOC-021 · Green Meadows",
+        "status": "Awaiting review",
+        "icon": "document",
+        "to": "DOC-04"
+      }
+    ],
+    "notice": "Sample requests. Each case retains its own category, evidence and property reference.",
+    "action": {
+      "label": "Create a request",
+      "to": "REQ-02"
+    },
+    "secondary": [
+      {
+        "label": "Request document support",
+        "to": "REQ-DOC"
+      },
+      {
+        "label": "Back to overview",
+        "to": "HOME-01"
+      }
+    ],
+    "back": "HOME-01",
+    "side": {
+      "title": "Every question has a place",
+      "body": "See what is open, what needs your input and what has been resolved.",
+      "bullets": [
+        "Property-linked requests",
+        "A visible next step",
+        "One conversation history"
+      ]
+    }
+  },
+  {
+    "id": "REQ-02",
+    "segment": "09",
+    "kind": "form",
+    "title": "Ask us to review the fence",
+    "subtitle": "This request will stay linked to the latest report for Plot 12.",
+    "eyebrow": "NEW CONCERN · PLOT 12",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows",
+        "type": "select"
+      },
+      {
+        "label": "Request category",
+        "value": "Fence or boundary observation",
+        "type": "select"
+      },
+      {
+        "label": "Related report",
+        "value": "8 Oct 2026 · LG-R012-1008",
+        "type": "select"
+      },
+      {
+        "label": "What would you like reviewed?",
+        "value": "Please review the opening shown in the latest fence observation and advise on the next practical step.",
+        "type": "textarea"
+      },
+      {
+        "label": "Supporting item",
+        "value": "Latest report illustration · already linked",
+        "type": "text"
+      },
+      {
+        "label": "Preferred reply channel",
+        "value": "Email and request timeline",
+        "type": "select"
+      }
+    ],
+    "notice": "Sample concern. A field observation does not establish encroachment, cause or a legal boundary.",
+    "action": {
+      "label": "Submit fence review request",
+      "to": "REQ-03"
+    },
+    "secondary": [
+      {
+        "label": "Back to report",
+        "to": "REPORT-02"
+      }
+    ],
+    "back": "REPORT-02",
+    "side": {
+      "title": "Your report comes with the request",
+      "body": "The team can start from the same observation you are looking at.",
+      "bullets": [
+        "Plot 12 selected",
+        "Latest report linked",
+        "Your question in your words"
+      ]
+    }
+  },
+  {
+    "id": "REQ-03",
+    "segment": "09",
+    "kind": "success",
+    "title": "Your fence review request is received",
+    "subtitle": "Follow the response and next steps in your request timeline.",
+    "eyebrow": "REQUEST LG-REQ-012",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Category",
+        "value": "Fence or boundary observation"
+      },
+      {
+        "label": "Related report",
+        "value": "8 Oct 2026 · LG-R012-1008"
+      },
+      {
+        "label": "Status",
+        "value": "Submitted for review",
+        "status": "Received"
+      }
+    ],
+    "notice": "Sample submission. No message or request is sent by this prototype.",
+    "action": {
+      "label": "Follow request timeline",
+      "to": "REQ-04"
+    },
+    "secondary": [
+      {
+        "label": "Back to property",
+        "to": "HOME-03"
+      }
+    ],
+    "back": "REQ-02",
+    "side": {
+      "title": "You have a clear reference",
+      "body": "Keep LG-REQ-012 when discussing this concern with support.",
+      "bullets": [
+        "Request received",
+        "Report linked",
+        "Team review comes next"
+      ]
+    }
+  },
+  {
+    "id": "REQ-04",
+    "segment": "09",
+    "kind": "detail",
+    "title": "Fence review · Plot 12",
+    "subtitle": "Request LG-REQ-012 · Green Meadows",
+    "eyebrow": "REQUEST TIMELINE",
+    "steps": [
+      {
+        "title": "Request received",
+        "body": "8 Oct · Your question and the latest sample report were linked.",
+        "status": "Complete"
+      },
+      {
+        "title": "Team reviewing the observation",
+        "body": "The fence opening and supporting visit notes were reviewed.",
+        "status": "Complete"
+      },
+      {
+        "title": "Response ready to review",
+        "body": "The sample response explains what was observed and the proposed follow-up.",
+        "status": "Action needed"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Your original question",
+        "body": "Please review the fence opening and advise on the next practical step.",
+        "meta": "Ananya Rao · 8 Oct 2026",
+        "icon": "chat"
+      },
+      {
+        "title": "Team response",
+        "body": "We have recorded the observation and prepared a follow-up recommendation for your review.",
+        "meta": "Sample service team · 9 Oct 2026",
+        "icon": "chat",
+        "to": "REQ-05"
+      }
+    ],
+    "notice": "Sample conversation. No repair, recovery or legal action is implied by this review status.",
+    "action": {
+      "label": "Review proposed resolution",
+      "to": "REQ-05"
+    },
+    "secondary": [
+      {
+        "label": "View related report",
+        "to": "REPORT-02"
+      },
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "REQ-01",
+    "side": {
+      "title": "The history stays together",
+      "body": "Your request, report reference and team response remain in one thread.",
+      "bullets": [
+        "Submitted concern",
+        "Review progress",
+        "A response you can assess"
+      ]
+    }
+  },
+  {
+    "id": "REQ-05",
+    "segment": "09",
+    "kind": "detail",
+    "title": "Review the team’s response",
+    "subtitle": "Request LG-REQ-012 · Fence observation",
+    "eyebrow": "PROPOSED RESOLUTION",
+    "cards": [
+      {
+        "title": "What the review established",
+        "body": "The sample report records a fence opening. Its cause has not been determined.",
+        "icon": "document"
+      },
+      {
+        "title": "Recommended next step",
+        "body": "Discuss a targeted follow-up visit and any requested supporting records with your team.",
+        "icon": "clock"
+      },
+      {
+        "title": "What remains open",
+        "body": "No repair, boundary determination or legal outcome is confirmed in this sample.",
+        "icon": "shield"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Response date",
+        "value": "9 Oct 2026 · sample response"
+      },
+      {
+        "label": "Decision",
+        "value": "Accept the response or reopen with a question"
+      }
+    ],
+    "notice": "Accepting the response closes this support question only. It does not confirm that a physical issue was repaired.",
+    "action": {
+      "label": "Accept response",
+      "to": "REQ-ACCEPTED"
+    },
+    "secondary": [
+      {
+        "label": "Reopen with a question",
+        "to": "REQ-REOPEN"
+      },
+      {
+        "label": "View request history",
+        "to": "REQ-04"
+      }
+    ],
+    "back": "REQ-04",
+    "side": {
+      "title": "You decide whether it answers you",
+      "body": "Keep the distinction between a response, a planned action and completed work clear.",
+      "bullets": [
+        "Review the findings",
+        "Check the remaining questions",
+        "Accept or reopen"
+      ]
+    }
+  },
+  {
+    "id": "REQ-ACCEPTED",
+    "segment": "09",
+    "kind": "success",
+    "title": "The response is acknowledged",
+    "subtitle": "This sample support question is closed. Your request history remains available.",
+    "eyebrow": "REQUEST LG-REQ-012 · CLOSED",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Acknowledged response",
+        "value": "Fence observation review"
+      },
+      {
+        "label": "Request status",
+        "value": "Closed after acknowledgement",
+        "status": "Closed"
+      },
+      {
+        "label": "Physical work status",
+        "value": "No repair or other work confirmed"
+      }
+    ],
+    "notice": "Sample acknowledgement. A closed support request is not confirmation that a physical issue was resolved.",
+    "action": {
+      "label": "Return to property",
+      "to": "HOME-03"
+    },
+    "secondary": [
+      {
+        "label": "Reopen this request",
+        "to": "REQ-REOPEN"
+      },
+      {
+        "label": "View response",
+        "to": "REQ-05"
+      }
+    ],
+    "back": "REQ-05",
+    "side": {
+      "title": "A clear close, with a way back",
+      "body": "You can revisit the response or reopen with further information.",
+      "bullets": [
+        "Response acknowledged",
+        "History retained",
+        "Further questions welcome"
+      ]
+    }
+  },
+  {
+    "id": "REQ-REOPEN",
+    "segment": "09",
+    "kind": "form",
+    "title": "What still needs an answer?",
+    "subtitle": "Reopen LG-REQ-012 with the detail you would like the team to revisit.",
+    "eyebrow": "REOPEN FENCE REVIEW · PLOT 12",
+    "fields": [
+      {
+        "label": "Request",
+        "value": "LG-REQ-012 · Fence observation",
+        "type": "text"
+      },
+      {
+        "label": "Reason for reopening",
+        "value": "I need clarification on the next step",
+        "type": "select"
+      },
+      {
+        "label": "Your question",
+        "value": "Please explain what a follow-up visit would cover before I decide how to proceed.",
+        "type": "textarea"
+      },
+      {
+        "label": "Additional evidence",
+        "value": "No additional attachment",
+        "type": "text"
+      }
+    ],
+    "notice": "Your original request, report and response remain linked when you reopen this question.",
+    "action": {
+      "label": "Reopen this request",
+      "to": "REQ-REOPEN-SENT"
+    },
+    "secondary": [
+      {
+        "label": "Keep response unchanged",
+        "to": "REQ-05"
+      }
+    ],
+    "back": "REQ-05",
+    "side": {
+      "title": "Continue the same conversation",
+      "body": "A focused follow-up helps the team understand what is still unresolved.",
+      "bullets": [
+        "Keep the same reference",
+        "Explain the missing answer",
+        "Add context if useful"
+      ]
+    }
+  },
+  {
+    "id": "REQ-REOPEN-SENT",
+    "segment": "09",
+    "kind": "success",
+    "title": "Your request has been reopened",
+    "subtitle": "Your follow-up question is attached to the original fence review.",
+    "eyebrow": "REQUEST LG-REQ-012 · REOPENED",
+    "steps": [
+      {
+        "title": "Original response retained",
+        "body": "The earlier report, question and response remain in the request history.",
+        "status": "Complete"
+      },
+      {
+        "title": "Your follow-up added",
+        "body": "You asked what a targeted follow-up visit would cover.",
+        "status": "Complete"
+      },
+      {
+        "title": "Awaiting another response",
+        "body": "The team can now review your clarification request.",
+        "status": "Pending"
+      }
+    ],
+    "notice": "Sample reopened state. No request or message has been sent outside this prototype.",
+    "action": {
+      "label": "Return to property",
+      "to": "HOME-03"
+    },
+    "secondary": [
+      {
+        "label": "View earlier response",
+        "to": "REQ-05"
+      },
+      {
+        "label": "Get help",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "REQ-REOPEN",
+    "side": {
+      "title": "The question is still in context",
+      "body": "You do not need to repeat the property details or start a separate fence case.",
+      "bullets": [
+        "Same request reference",
+        "History preserved",
+        "New question visible"
+      ]
+    }
+  },
+  {
+    "id": "REQ-DOC",
+    "segment": "08",
+    "kind": "form",
+    "title": "Request document support",
+    "subtitle": "Ask about property records while keeping the document and Plot 12 in context.",
+    "eyebrow": "DOCUMENT SUPPORT · PLOT 12",
+    "fields": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows",
+        "type": "select"
+      },
+      {
+        "label": "Request category",
+        "value": "Document support and coordination",
+        "type": "select"
+      },
+      {
+        "label": "Related record",
+        "value": "Property schedule excerpt",
+        "type": "select"
+      },
+      {
+        "label": "How can we help?",
+        "value": "Please explain which records can help review the latest fence observation and what coordination is available.",
+        "type": "textarea"
+      },
+      {
+        "label": "Preferred reply channel",
+        "value": "Email and case timeline",
+        "type": "select"
+      }
+    ],
+    "notice": "Document support request. Advice or representation, if needed, requires a separately confirmed professional scope.",
+    "action": {
+      "label": "Submit document support request",
+      "to": "REQ-DOC-SENT"
+    },
+    "secondary": [
+      {
+        "label": "Back to document",
+        "to": "DOC-02"
+      }
+    ],
+    "back": "DOC-02",
+    "side": {
+      "title": "The right record, the right question",
+      "body": "This creates a document-support case linked to your selected record.",
+      "bullets": [
+        "Plot 12 selected",
+        "Schedule excerpt linked",
+        "Document-specific category"
+      ]
+    }
+  },
+  {
+    "id": "REQ-DOC-SENT",
+    "segment": "08",
+    "kind": "success",
+    "title": "Your document support request is received",
+    "subtitle": "Follow the coordination steps in case LG-DOC-021.",
+    "eyebrow": "DOCUMENT CASE LG-DOC-021",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Plot 12 · Green Meadows"
+      },
+      {
+        "label": "Category",
+        "value": "Document support and coordination"
+      },
+      {
+        "label": "Related record",
+        "value": "Property schedule excerpt"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting coordination review",
+        "status": "Received"
+      }
+    ],
+    "notice": "Sample document-support receipt. This is separate from the fence concern LG-REQ-012.",
+    "action": {
+      "label": "View document support case",
+      "to": "DOC-04"
+    },
+    "secondary": [
+      {
+        "label": "Back to documents",
+        "to": "DOC-01"
+      }
+    ],
+    "back": "REQ-DOC",
+    "side": {
+      "title": "Your records stay with the case",
+      "body": "The team can see the document question without confusing it with a field-service request.",
+      "bullets": [
+        "A separate case reference",
+        "Correct document context",
+        "A visible coordination step"
+      ]
+    }
+  }
+]

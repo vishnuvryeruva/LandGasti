@@ -1,0 +1,247 @@
+{
+  "status": "Proposal pending owner confirmation; browser files are RGB proofs",
+  "colors": [
+    {
+      "token": "print.color.indigo",
+      "preview": "#112148",
+      "cmyk": [
+        100,
+        90,
+        38,
+        46
+      ],
+      "totalInk": 274,
+      "source": "logo master",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.crimson",
+      "preview": "#ED2224",
+      "cmyk": [
+        0,
+        99,
+        100,
+        0
+      ],
+      "totalInk": 199,
+      "source": "logo master",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.button-red",
+      "preview": "#DC1E21",
+      "cmyk": [
+        0,
+        95,
+        91,
+        6
+      ],
+      "totalInk": 192,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.indigo-tint",
+      "preview": "#EEF3FA",
+      "cmyk": [
+        7,
+        5,
+        4,
+        0
+      ],
+      "totalInk": 16,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.indigo-light",
+      "preview": "#DCE9FF",
+      "cmyk": [
+        15,
+        8,
+        2,
+        0
+      ],
+      "totalInk": 25,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.indigo-soft",
+      "preview": "#9FB1E6",
+      "cmyk": [
+        42,
+        28,
+        1,
+        1
+      ],
+      "totalInk": 72,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.grey-light",
+      "preview": "#F3F5F8",
+      "cmyk": [
+        5,
+        4,
+        3,
+        0
+      ],
+      "totalInk": 12,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.grey-rule",
+      "preview": "#DCE2EB",
+      "cmyk": [
+        16,
+        10,
+        7,
+        0
+      ],
+      "totalInk": 33,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.grey-text",
+      "preview": "#59677B",
+      "cmyk": [
+        0,
+        0,
+        0,
+        65
+      ],
+      "totalInk": 65,
+      "source": "black-only tint",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.grey-dark",
+      "preview": "#3B4559",
+      "cmyk": [
+        0,
+        0,
+        0,
+        85
+      ],
+      "totalInk": 85,
+      "source": "black-only tint",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.success",
+      "preview": "#006A5D",
+      "cmyk": [
+        86,
+        27,
+        59,
+        33
+      ],
+      "totalInk": 205,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.warning",
+      "preview": "#953D00",
+      "cmyk": [
+        11,
+        76,
+        97,
+        40
+      ],
+      "totalInk": 224,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.rating",
+      "preview": "#FFC107",
+      "cmyk": [
+        2,
+        27,
+        95,
+        0
+      ],
+      "totalInk": 124,
+      "source": "FOGRA39 conversion (proof first)",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.white",
+      "preview": "#FFFFFF",
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "totalInk": 0,
+      "source": "no ink",
+      "pantoneCoated": null,
+      "pantoneUncoated": null
+    },
+    {
+      "token": "print.color.text-black",
+      "preview": "#000000",
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ],
+      "totalInk": 100,
+      "source": "standard"
+    },
+    {
+      "token": "print.color.rich-black",
+      "preview": "#000000",
+      "cmyk": [
+        60,
+        40,
+        40,
+        100
+      ],
+      "totalInk": 240,
+      "source": "standard"
+    }
+  ],
+  "type": [
+    {
+      "token": "print.type.display",
+      "points": 36
+    },
+    {
+      "token": "print.type.headline",
+      "points": 24
+    },
+    {
+      "token": "print.type.title",
+      "points": 16
+    },
+    {
+      "token": "print.type.body",
+      "points": 12
+    },
+    {
+      "token": "print.type.small",
+      "points": 9
+    }
+  ]
+}

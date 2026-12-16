@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LandGasti — Find Survey Number (TG demo)</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
+    :root {
+      --ink: #1a2e1f;
+      --panel: rgba(250, 248, 242, 0.94);
+      --accent: #c45c26;
+      --line: #d9d2c5;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--ink); }
+    #map { position: absolute; inset: 0; }
+    .panel {
+      position: absolute; z-index: 2; top: 16px; left: 16px; width: min(360px, calc(100vw - 32px));
+      background: var(--panel); border: 1px solid var(--line); padding: 16px 18px; backdrop-filter: blur(8px);
+    }
+    h1 { margin: 0 0 4px; font-size: 1.35rem; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 12px; font-size: 0.9rem; opacity: 0.8; line-height: 1.35; }
+    .row { display: flex; gap: 8px; margin-bottom: 10px; }
+    input[type=search] {
+      flex: 1; border: 1px solid var(--line); background: #fff; padding: 8px 10px; font: inherit;
+    }
+    button {
+      border: 1px solid var(--ink); background: var(--ink); color: #f7f3ea; padding: 8px 12px; font: inherit; cursor: pointer;
+    }
+    button.ghost { background: transparent; color: var(--ink); }
+    .result { font-size: 0.92rem; line-height: 1.45; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; }
+    .result strong { color: var(--accent); font-size: 1.15rem; }
+    .muted { opacity: 0.7; font-size: 0.8rem; margin-top: 8px; }
+    .toggles { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.85rem; margin-bottom: 8px; }
+    label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <aside class="panel">
+    <h1>LandGasti Survey</h1>
+    <p class="sub">Telangana demo — click a parcel. Indicative only, not legal boundaries.</p>
+    <div class="toggles">
+      <label><input type="checkbox" id="toggleParcels" checked /> Demo parcels</label>
+      <label><input type="checkbox" id="toggleBhuvan" /> Bhuvan WMS overlay</label>
+    </div>
+    <div class="row">
+      <input id="q" type="search" placeholder="Search survey / village" />
+      <button id="searchBtn" type="button">Search</button>
+    </div>
+    <div class="row">
+      <button class="ghost" id="locateBtn" type="button">Use my location</button>
+    </div>
+    <div class="result" id="result">Click the map to identify a survey number.</div>
+    <p class="muted" id="metaLine">Loading…</p>
+  </aside>
+
+  <script>
+    const API = "";
+    const CENTER = [79.090, 17.933];
+
+    const map = new maplibregl.Map({
+      container: "map",
+      style: {
+        version: 8,
+        sources: {
+          osm: {
+            type: "raster",
+            tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
+            tileSize: 256,
+            attribution: "© OpenStreetMap"
+          }
+        },
+        layers: [{ id: "osm", type: "raster", source: "osm" }]
+      },
+      center: CENTER,
+      zoom: 15.2
+    });
+    map.addControl(new maplibregl.NavigationControl(), "bottom-right");
+
+    const resultEl = document.getElementById("result");
+    const metaLine = document.getElementById("metaLine");
+
+    function renderHit(data, lngLat) {
+      if (!data.found) {
+        resultEl.innerHTML = `<div>No local parcel here.</div>
+          <div class="muted">${data.message || ""} @ ${lngLat.lng.toFixed(5)}, ${lngLat.lat.toFixed(5)}</div>`;
+        return;
+      }
+      resultEl.innerHTML = `
+        <div>Survey number</div>
+        <strong>${data.survey_number}</strong>
+        <div>${[data.village, data.mandal, data.district].filter(Boolean).join(" · ")}</div>
+        <div class="muted">${data.attribution || data.disclaimer || ""}</div>
+        <div class="muted">source: ${data.source || "—"} · ${lngLat.lng.toFixed(5)}, ${lngLat.lat.toFixed(5)}</div>`;
+    }
+
+    async function identify(lng, lat) {
+      resultEl.textContent = "Looking up…";
+      const r = await fetch(`${API}/parcels/identify?lng=${lng}&lat=${lat}`);
+      const data = await r.json();
+      renderHit(data, { lng, lat });
+      if (data.found && data.geometry) {
+        if (map.getSource("highlight")) {
+          map.getSource("highlight").setData({ type: "Feature", geometry: data.geometry, properties: {} });
+        }
+      }
+    }
+
+    map.on("load", async () => {
+      const meta = await fetch(`${API}/meta`).then((r) => r.json());
+      metaLine.textContent = `${meta.parcel_count} parcels · store=${meta.store} · ${meta.disclaimer}`;
+
+      map.addSource("parcels", {
+        type: "geojson",
+        data: `${API}/parcels/geojson`
+      });
+      map.addLayer({
+        id: "parcels-fill",
+        type: "fill",
+        source: "parcels",
+        paint: { "fill-color": "#c45c26", "fill-opacity": 0.28 }
+      });
+      map.addLayer({
+        id: "parcels-line",
+        type: "line",
+        source: "parcels",
+        paint: { "line-color": "#5c2e14", "line-width": 1.2 }
+      });
+
+      map.addSource("highlight", {
+        type: "geojson",
+        data: { type: "FeatureCollection", features: [] }
+      });
+      map.addLayer({
+        id: "highlight-line",
+        type: "line",
+        source: "highlight",
+        paint: { "line-color": "#1a2e1f", "line-width": 3 }
+      });
+
+      // Bhuvan WMS overlay (proxied) — visual only
+      const bhuvanTiles = [
+        `${API}/proxy/bhuvan-wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=cadastral:TG_Cad&STYLES=&FORMAT=image/png&TRANSPARENT=true&SRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}`
+      ];
+      map.addSource("bhuvan", {
+        type: "raster",
+        tiles: bhuvanTiles,
+        tileSize: 256
+      });
+      map.addLayer({
+        id: "bhuvan-cad",
+        type: "raster",
+        source: "bhuvan",
+        layout: { visibility: "none" },
+        paint: { "raster-opacity": 0.65 }
+      });
+
+      document.getElementById("toggleParcels").addEventListener("change", (e) => {
+        const v = e.target.checked ? "visible" : "none";
+        map.setLayoutProperty("parcels-fill", "visibility", v);
+        map.setLayoutProperty("parcels-line", "visibility", v);
+      });
+      document.getElementById("toggleBhuvan").addEventListener("change", (e) => {
+        map.setLayoutProperty("bhuvan-cad", "visibility", e.target.checked ? "visible" : "none");
+      });
+    });
+
+    map.on("click", (e) => identify(e.lngLat.lng, e.lngLat.lat));
+
+    document.getElementById("locateBtn").addEventListener("click", () => {
+      if (!navigator.geolocation) {
+        resultEl.textContent = "Geolocation not available.";
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const { longitude: lng, latitude: lat } = pos.coords;
+          map.flyTo({ center: [lng, lat], zoom: 16 });
+          identify(lng, lat);
+        },
+        () => { resultEl.textContent = "Could not get location."; },
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    });
+
+    document.getElementById("searchBtn").addEventListener("click", async () => {
+      const q = document.getElementById("q").value.trim();
+      if (!q) return;
+      const data = await fetch(`${API}/parcels/search?q=${encodeURIComponent(q)}`).then((r) => r.json());
+      const first = (data.results || [])[0];
+      if (!first) {
+        resultEl.textContent = "No matches.";
+        return;
+      }
+      renderHit({ found: true, ...first }, { lng: 0, lat: 0 });
+      if (first.geometry) {
+        const g = first.geometry;
+        const ring = g.type === "Polygon" ? g.coordinates[0]
+          : g.type === "MultiPolygon" ? g.coordinates[0][0] : null;
+        if (ring) {
+          const bounds = ring.reduce(
+            (b, c) => b.extend(c),
+            new maplibregl.LngLatBounds(ring[0], ring[0])
+          );
+          map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
+          map.getSource("highlight").setData({ type: "Feature", geometry: g, properties: {} });
+        }
+      }
+    });
+  </script>
+</body>
+</html>

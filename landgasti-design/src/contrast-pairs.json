@@ -1,0 +1,255 @@
+{
+  "$comment": "Colour pairs checked by scripts/check-contrast.mjs in both themes. min: 4.5 = WCAG 1.4.3 text; 3 = WCAG 1.4.11 control edges, focus indicators and large text (24px+).",
+  "grounds": [
+    "background",
+    "background-alt",
+    "surface",
+    "surface-2",
+    "surface-raised"
+  ],
+  "pairs": [
+    {
+      "fg": "heading",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "text",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "text",
+      "on": "hover",
+      "min": 4.5
+    },
+    {
+      "fg": "text-muted",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "text-muted",
+      "on": "field",
+      "min": 4.5,
+      "note": "placeholder"
+    },
+    {
+      "fg": "heading",
+      "on": "field",
+      "min": 4.5,
+      "note": "typed text"
+    },
+    {
+      "fg": "primary",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "cta-text",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "error",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "text",
+      "on": "error-container",
+      "min": 4.5
+    },
+    {
+      "fg": "error",
+      "on": "error-container",
+      "min": 4.5
+    },
+    {
+      "fg": "success",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "success",
+      "on": "success-container",
+      "min": 4.5
+    },
+    {
+      "fg": "primary",
+      "on": "tint",
+      "min": 4.5
+    },
+    {
+      "fg": "neutral",
+      "on": "neutral-container",
+      "min": 4.5
+    },
+    {
+      "fg": "disabled",
+      "on": "disabled-container",
+      "min": 4.5,
+      "note": "WCAG exempts disabled controls; kept readable anyway"
+    },
+    {
+      "fg": "on-primary",
+      "on": "primary",
+      "min": 4.5
+    },
+    {
+      "fg": "on-cta",
+      "on": "cta",
+      "min": 4.5
+    },
+    {
+      "fg": "on-cta",
+      "on": "cta-hover",
+      "min": 4.5
+    },
+    {
+      "fg": "on-band-strong",
+      "on": "band",
+      "min": 4.5
+    },
+    {
+      "fg": "on-band",
+      "on": "band",
+      "min": 4.5
+    },
+    {
+      "fg": "on-band-muted",
+      "on": "band",
+      "min": 4.5
+    },
+    {
+      "fg": "on-cta",
+      "on": "logo-crimson",
+      "min": 3,
+      "note": "icons and 24px+ text only"
+    },
+    {
+      "fg": "border-control",
+      "on": "@grounds",
+      "min": 3
+    },
+    {
+      "fg": "border-control",
+      "on": "field",
+      "min": 3
+    },
+    {
+      "fg": "border-strong",
+      "on": "@grounds",
+      "min": 3
+    },
+    {
+      "fg": "primary",
+      "on": "field",
+      "min": 3,
+      "note": "field focus border"
+    },
+    {
+      "fg": "focus",
+      "on": "@grounds",
+      "min": 3
+    },
+    {
+      "fg": "focus-on-band",
+      "on": "band",
+      "min": 3
+    },
+    {
+      "fg": "cta",
+      "on": "@grounds",
+      "min": 3,
+      "note": "button edge against the page"
+    },
+    {
+      "fg": "logo-crimson",
+      "on": "@grounds",
+      "min": 3,
+      "note": "icon disc against the page"
+    },
+    {
+      "fg": "logo-wordmark",
+      "on": "@grounds",
+      "min": 4.5,
+      "note": "logos are exempt from WCAG contrast; checked anyway"
+    },
+    {
+      "fg": "on-inverse-surface",
+      "on": "inverse-surface",
+      "min": 4.5,
+      "note": "toast text"
+    },
+    {
+      "fg": "inverse-primary",
+      "on": "inverse-surface",
+      "min": 4.5,
+      "note": "toast action"
+    },
+    {
+      "fg": "inverse-surface",
+      "on": "@grounds",
+      "min": 3,
+      "note": "toast edge against the page"
+    },
+    {
+      "fg": "text",
+      "on": "pressed",
+      "min": 4.5
+    },
+    {
+      "fg": "heading",
+      "on": "hover",
+      "min": 4.5,
+      "note": "shadcn accent-foreground on accent"
+    },
+    {
+      "fg": "heading",
+      "on": "selected",
+      "min": 4.5
+    },
+    {
+      "fg": "primary",
+      "on": "selected",
+      "min": 4.5
+    },
+    {
+      "fg": "warning",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "warning",
+      "on": "warning-container",
+      "min": 4.5
+    },
+    {
+      "fg": "text",
+      "on": "warning-container",
+      "min": 4.5
+    },
+    {
+      "fg": "info",
+      "on": "@grounds",
+      "min": 4.5
+    },
+    {
+      "fg": "info",
+      "on": "info-container",
+      "min": 4.5
+    },
+    {
+      "fg": "text",
+      "on": "info-container",
+      "min": 4.5
+    },
+    {
+      "fg": "text-muted",
+      "on": "pressed",
+      "min": 4.5,
+      "note": "secondary line in a pressed row"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "SYS-404",
+    "segment": "12",
+    "kind": "error",
+    "code": "404",
+    "title": "We couldn\u2019t find this page",
+    "subtitle": "The link may have changed. Your property overview is a good place to start.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Back to overview",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-403",
+    "segment": "12",
+    "kind": "error",
+    "code": "403",
+    "title": "This item isn\u2019t available",
+    "subtitle": "Your account does not have access to this item. Contact support if you need help.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Go to overview",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-500",
+    "segment": "12",
+    "kind": "error",
+    "code": "500",
+    "title": "Something went wrong",
+    "subtitle": "We couldn\u2019t load this page. Try again or contact us if the problem continues.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Try again",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-OFFLINE",
+    "segment": "12",
+    "kind": "error",
+    "code": "Offline",
+    "title": "You\u2019re offline",
+    "subtitle": "Reconnect before sending changes. This message does not confirm that a request was received.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Try connection again",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-MAINTENANCE",
+    "segment": "12",
+    "kind": "error",
+    "code": "Updates",
+    "title": "We\u2019re making updates",
+    "subtitle": "This service is temporarily unavailable. You can still contact Land Gasti for help.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Get help",
+      "to": "HELP-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-SOON",
+    "segment": "12",
+    "kind": "error",
+    "code": "Coming soon",
+    "title": "More ways to care for your land",
+    "subtitle": "This feature is being prepared. Explore the services currently available for your property.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "View available services",
+      "to": "PUB-02"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-PROGRESS",
+    "segment": "12",
+    "kind": "error",
+    "code": "In progress",
+    "title": "Preparing your report",
+    "subtitle": "Your export is being prepared. You can return to the report while this operation completes.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Back to report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-EMPTY",
+    "segment": "12",
+    "kind": "error",
+    "code": "Welcome",
+    "title": "Your property story starts here",
+    "subtitle": "Add the location and details you know. We\u2019ll guide you through the next step.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Add your first property",
+      "to": "PROP-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-RESET",
+    "segment": "12",
+    "kind": "error",
+    "code": "Link expired",
+    "title": "Request a new reset link",
+    "subtitle": "This recovery link has expired or has already been used. Request fresh instructions to continue.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Request reset instructions",
+      "to": "AUTH-05"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-VERIFY",
+    "segment": "12",
+    "kind": "error",
+    "code": "Code expired",
+    "title": "Let\u2019s send a fresh code",
+    "subtitle": "This verification code has expired. Request a new code and use the most recent one.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Request a new code",
+      "to": "AUTH-03"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-SESSION",
+    "segment": "12",
+    "kind": "error",
+    "code": "Signed out",
+    "title": "Sign in to continue",
+    "subtitle": "Your session has ended. Sign in again to return to your account.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Sign in",
+      "to": "AUTH-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-PAYMENT",
+    "segment": "12",
+    "kind": "error",
+    "code": "Not completed",
+    "title": "Payment wasn\u2019t completed",
+    "subtitle": "This conditional payment flow represents a confirmed failure. Check the invoice before retrying.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Review invoice",
+      "to": "BILL-02"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-QUOTE",
+    "segment": "12",
+    "kind": "error",
+    "code": "Quote expired",
+    "title": "Request an updated scope",
+    "subtitle": "This quote is no longer available for acceptance. Ask the team to review the scope and issue an update.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Contact the team",
+      "to": "HELP-04"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-NORESULT",
+    "segment": "12",
+    "kind": "error",
+    "code": "No matches",
+    "title": "No reports match these filters",
+    "subtitle": "Try a different date range or clear your filters to see all available reports.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Clear filters",
+      "to": "REPORT-01"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-VALIDATION",
+    "segment": "12",
+    "kind": "error",
+    "code": "Check details",
+    "title": "A little more information",
+    "subtitle": "Add the property\u2019s district before continuing. Your other entered details remain on the form.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Return to property details",
+      "to": "PROP-02"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  },
+  {
+    "id": "SYS-UPLOAD",
+    "segment": "12",
+    "kind": "error",
+    "code": "Upload interrupted",
+    "title": "Your file didn\u2019t finish uploading",
+    "subtitle": "The incomplete file has not been received. Return to the upload and choose or retry the file.",
+    "eyebrow": "A CLEAR NEXT STEP",
+    "action": {
+      "label": "Return to documents",
+      "to": "DOC-03"
+    },
+    "secondary": [
+      {
+        "label": "Open Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HOME-01"
+  }
+]

@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "PUB-02",
+    "segment": "01",
+    "kind": "public",
+    "title": "Care for the land you value",
+    "subtitle": "Explore monitoring, boundary support and document coordination for owners living away.",
+    "eyebrow": "OUR SERVICES",
+    "cards": [
+      {
+        "title": "Property monitoring",
+        "body": "On-ground visits, dated photos and observations that help you understand changes at your property.",
+        "icon": "camera",
+        "to": "PUB-03"
+      },
+      {
+        "title": "Land & boundary support",
+        "body": "Help identifying a property, observing boundaries and coordinating relevant measurement or maintenance requests.",
+        "icon": "land",
+        "to": "PUB-03"
+      },
+      {
+        "title": "Document coordination",
+        "body": "Support with requested records and property-document questions, with legal coordination where appropriate.",
+        "icon": "doc",
+        "to": "PUB-03"
+      }
+    ],
+    "action": {
+      "label": "Explore property monitoring",
+      "to": "PUB-03"
+    },
+    "secondary": [
+      {
+        "label": "Check your location",
+        "to": "PUB-08"
+      },
+      {
+        "label": "See a sample report",
+        "to": "PUB-07"
+      }
+    ],
+    "notice": "Available services, visit frequency and fees are confirmed for each property through a scope review.",
+    "back": "PUB-01",
+    "side": {
+      "title": "Start with your property",
+      "body": "Tell us where it is and what you need. We can then discuss the relevant next step.",
+      "bullets": [
+        "Residential and individual plots",
+        "Monitoring with visual reports",
+        "Property-specific scope and quote"
+      ]
+    }
+  },
+  {
+    "id": "PUB-03",
+    "segment": "01",
+    "kind": "public",
+    "title": "Know what changed",
+    "subtitle": "Property monitoring combines local visits, visual reports and a clear route to follow-up.",
+    "eyebrow": "PROPERTY MONITORING",
+    "cards": [
+      {
+        "title": "See your property",
+        "body": "Review dated photographs and observations from an on-ground visit.",
+        "icon": "camera",
+        "to": "PUB-07"
+      },
+      {
+        "title": "Understand the observations",
+        "body": "Check visible boundary condition, vegetation, water stagnation and other agreed inspection items.",
+        "icon": "land",
+        "to": "PUB-07"
+      },
+      {
+        "title": "Request the next step",
+        "body": "Ask for clarification, another observation or coordination around a property concern.",
+        "icon": "chat",
+        "to": "PUB-08"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Visit frequency",
+        "value": "Agreed in your service scope"
+      },
+      {
+        "label": "Property records",
+        "value": "Relevant checks and support as agreed"
+      },
+      {
+        "label": "Optional work",
+        "value": "Identification or maintenance coordination, subject to review"
+      }
+    ],
+    "action": {
+      "label": "Request a property review",
+      "to": "PUB-08"
+    },
+    "secondary": [
+      {
+        "label": "View sample report",
+        "to": "PUB-07"
+      },
+      {
+        "label": "How it works",
+        "to": "PUB-04"
+      }
+    ],
+    "notice": "Monitoring reports record observations. They do not establish legal title or guarantee a particular outcome.",
+    "art": "map",
+    "back": "PUB-02",
+    "side": {
+      "title": "Evidence you can return to",
+      "body": "A property history brings reports, records and follow-up requests together.",
+      "bullets": [
+        "Dated visit records",
+        "Changes across available reports",
+        "Context for your next question"
+      ]
+    }
+  },
+  {
+    "id": "PUB-04",
+    "segment": "01",
+    "kind": "public",
+    "title": "A clear path to property care",
+    "subtitle": "Start with the details you know. Your service begins only after the scope and activation steps are confirmed.",
+    "eyebrow": "HOW IT WORKS",
+    "steps": [
+      {
+        "title": "Tell us about your land",
+        "body": "Share the location, property type and concern. Check availability before gathering more records."
+      },
+      {
+        "title": "Review your proposed scope",
+        "body": "Provide relevant information, review the quote and clarify the services before accepting."
+      },
+      {
+        "title": "Stay connected through updates",
+        "body": "Once activated, view visits and reports, organize records and ask for follow-up."
+      }
+    ],
+    "action": {
+      "label": "Create your account",
+      "to": "AUTH-02"
+    },
+    "secondary": [
+      {
+        "label": "Enquire without an account",
+        "to": "PUB-08"
+      },
+      {
+        "label": "See a sample report",
+        "to": "PUB-07"
+      }
+    ],
+    "back": "PUB-01",
+    "side": {
+      "title": "Know the next step",
+      "body": "Account verification, property review and service activation have separate, visible statuses.",
+      "bullets": [
+        "Save an unfinished intake",
+        "Respond to information requests",
+        "Review the scope before activation"
+      ]
+    }
+  },
+  {
+    "id": "PUB-05",
+    "segment": "01",
+    "kind": "public",
+    "title": "Closer to home, from abroad",
+    "subtitle": "Keep property updates and local coordination within reach, wherever you live.",
+    "eyebrow": "FOR NRIs",
+    "cards": [
+      {
+        "title": "See the latest visit",
+        "body": "Know when your property was visited and review the evidence behind each observation.",
+        "icon": "camera",
+        "to": "PUB-07"
+      },
+      {
+        "title": "Coordinate across time zones",
+        "body": "Share your contact channel and timezone when requesting a callback or setting up your profile.",
+        "icon": "clock",
+        "to": "HELP-05"
+      },
+      {
+        "title": "Keep questions in context",
+        "body": "Link records and requests to the right property so the next conversation starts with the relevant details.",
+        "icon": "doc",
+        "to": "PUB-04"
+      }
+    ],
+    "action": {
+      "label": "Get started",
+      "to": "AUTH-02"
+    },
+    "secondary": [
+      {
+        "label": "Discuss your property",
+        "to": "PUB-08"
+      },
+      {
+        "label": "Request a callback",
+        "to": "HELP-05"
+      }
+    ],
+    "back": "PUB-01",
+    "side": {
+      "title": "Built around distance",
+      "body": "Use email to create an account. Add an international number if you choose phone or WhatsApp contact.",
+      "bullets": [
+        "Email-based account access",
+        "Your preferred timezone",
+        "A visible history of updates"
+      ]
+    }
+  },
+  {
+    "id": "PUB-06",
+    "segment": "01",
+    "kind": "public",
+    "title": "A local view of your land",
+    "subtitle": "Land Gasti helps owners stay informed through property monitoring and coordination.",
+    "eyebrow": "ABOUT LAND GASTI",
+    "cards": [
+      {
+        "title": "On-ground observations",
+        "body": "Field visits bring together photographs, condition observations and the agreed inspection record.",
+        "icon": "land",
+        "to": "PUB-03"
+      },
+      {
+        "title": "Clear communication",
+        "body": "Reports and follow-up requests help property owners understand the information available and the next step.",
+        "icon": "chat",
+        "to": "PUB-04"
+      },
+      {
+        "title": "Property support",
+        "body": "Document and specialist coordination are discussed against the property's needs and the agreed service scope.",
+        "icon": "doc",
+        "to": "PUB-08"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Office",
+        "value": "Madhapur, Hyderabad, Telangana 500084"
+      },
+      {
+        "label": "Enquiries",
+        "value": "enquiry@landgasti.com"
+      }
+    ],
+    "action": {
+      "label": "Talk to Land Gasti",
+      "to": "PUB-08"
+    },
+    "secondary": [
+      {
+        "label": "Explore services",
+        "to": "PUB-02"
+      }
+    ],
+    "back": "PUB-01",
+    "side": {
+      "title": "Know who you are working with",
+      "body": "Use the public contact details to discuss your property and understand the relevant services.",
+      "bullets": [
+        "+91 89777 82303",
+        "enquiry@landgasti.com",
+        "Madhapur, Hyderabad"
+      ]
+    }
+  },
+  {
+    "id": "PUB-07",
+    "segment": "01",
+    "kind": "detail",
+    "title": "A visit, made visible",
+    "subtitle": "Explore how an inspection report connects a dated observation with evidence and a next action.",
+    "eyebrow": "SAMPLE REPORT",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows \u00b7 Plot 12"
+      },
+      {
+        "label": "Sample visit",
+        "value": "08 Oct 2026 \u00b7 India Standard Time"
+      },
+      {
+        "label": "Observation",
+        "value": "Fence photo needs clarification",
+        "status": "Review needed"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Fence condition",
+        "body": "The sample image needs a closer look. Request clarification before drawing a conclusion.",
+        "status": "Review needed",
+        "icon": "land"
+      },
+      {
+        "title": "Next action",
+        "body": "Ask the team to confirm the fence condition and attach the relevant visit reference.",
+        "icon": "chat",
+        "to": "PUB-08"
+      }
+    ],
+    "action": {
+      "label": "Discuss monitoring for your land",
+      "to": "PUB-08"
+    },
+    "secondary": [
+      {
+        "label": "Back to services",
+        "to": "PUB-02"
+      }
+    ],
+    "notice": "Illustrative sample only. The property, visit and media are demonstration content, not an actual inspection or legal finding.",
+    "art": "photo",
+    "back": "PUB-03",
+    "side": {
+      "title": "Look for the evidence",
+      "body": "A useful report explains when the visit happened, what was observed and what needs attention.",
+      "bullets": [
+        "Visit and capture dates",
+        "Readable observations",
+        "A clear follow-up action"
+      ]
+    }
+  },
+  {
+    "id": "PUB-08",
+    "segment": "01",
+    "kind": "form",
+    "title": "Tell us about your land",
+    "subtitle": "Check service availability or start a conversation. You can enquire without creating an account.",
+    "eyebrow": "COVERAGE & CONTACT",
+    "fields": [
+      {
+        "label": "Your name",
+        "value": "Enter your name",
+        "type": "text"
+      },
+      {
+        "label": "Email",
+        "value": "you@example.com",
+        "type": "text"
+      },
+      {
+        "label": "Property location",
+        "value": "City or village, district and state",
+        "type": "text",
+        "hint": "Share an approximate location if you do not know the complete address."
+      },
+      {
+        "label": "Property type",
+        "value": "Choose a property type",
+        "type": "select"
+      },
+      {
+        "label": "What do you need help with?",
+        "value": "Describe your property or question",
+        "type": "textarea"
+      }
+    ],
+    "action": {
+      "label": "Send enquiry",
+      "to": "PUB-09"
+    },
+    "secondary": [
+      {
+        "label": "Request a callback instead",
+        "to": "HELP-05"
+      },
+      {
+        "label": "Chat on WhatsApp",
+        "to": "HELP-08"
+      }
+    ],
+    "notice": "Prototype form. No enquiry is delivered and service availability is not confirmed by submitting it.",
+    "back": "PUB-01",
+    "side": {
+      "title": "Reach Land Gasti",
+      "body": "Use the contact route that works for you.",
+      "bullets": [
+        "+91 89777 82303",
+        "enquiry@landgasti.com",
+        "Madhapur, Hyderabad, Telangana 500084"
+      ]
+    }
+  },
+  {
+    "id": "PUB-09",
+    "segment": "01",
+    "kind": "success",
+    "title": "Enquiry received",
+    "subtitle": "Your question has a clear next step: a discussion about the location, requirements and available services.",
+    "eyebrow": "SAMPLE CONFIRMATION",
+    "rows": [
+      {
+        "label": "Enquiry reference",
+        "value": "LG-E1026 \u00b7 Sample"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting a response",
+        "status": "Submitted"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Enquiry recorded",
+        "body": "Your location and question remain together in the enquiry.",
+        "status": "Sample completed"
+      },
+      {
+        "title": "Review the details",
+        "body": "The team checks the information and discusses any missing details.",
+        "status": "Next step"
+      },
+      {
+        "title": "Agree how to proceed",
+        "body": "Availability and a suitable service scope are confirmed separately.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to home",
+      "to": "PUB-01"
+    },
+    "secondary": [
+      {
+        "label": "Create an account",
+        "to": "AUTH-02"
+      },
+      {
+        "label": "Explore services",
+        "to": "PUB-02"
+      }
+    ],
+    "notice": "Sample confirmation only. No live enquiry or response deadline has been created.",
+    "back": "PUB-08"
+  },
+  {
+    "id": "PUB-10",
+    "segment": "01",
+    "kind": "public",
+    "title": "Policies & notices",
+    "subtitle": "Draft content template for business and legal review. These sections are not approved customer terms.",
+    "eyebrow": "DRAFT \u00b7 REVIEW REQUIRED",
+    "cards": [
+      {
+        "title": "Privacy notice",
+        "body": "Approved copy required: describe actual data use, sharing, retention and customer choices.",
+        "status": "Draft"
+      },
+      {
+        "title": "Terms of service",
+        "body": "Approved copy required: define the agreed service, responsibilities and applicable terms.",
+        "status": "Draft"
+      },
+      {
+        "title": "Service disclaimer",
+        "body": "Approved copy required: explain the limits of observations, document support and specialist coordination.",
+        "status": "Draft"
+      },
+      {
+        "title": "Cancellation & refunds",
+        "body": "Approved copy required: confirm the process, applicable charges, dates and any refund conditions.",
+        "status": "Draft"
+      }
+    ],
+    "action": {
+      "label": "Return to home",
+      "to": "PUB-01"
+    },
+    "secondary": [
+      {
+        "label": "Contact Land Gasti",
+        "to": "PUB-08"
+      },
+      {
+        "label": "Back to registration",
+        "to": "AUTH-02"
+      }
+    ],
+    "notice": "DO NOT PUBLISH AS TERMS. No approved legal text, retention period, entitlement or cancellation rule is provided in this prototype.",
+    "back": "PUB-01",
+    "side": {
+      "title": "Content approval needed",
+      "body": "Replace these draft sections with reviewed business policies before enabling real acceptance.",
+      "bullets": [
+        "Confirm the actual operating process",
+        "Review legal and privacy wording",
+        "Add the approved version and effective date"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-01",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Welcome back",
+    "subtitle": "Sign in to see your properties, reports and requests.",
+    "fields": [
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com",
+        "type": "text"
+      },
+      {
+        "label": "Password",
+        "value": "Enter your password",
+        "type": "password",
+        "hint": "Use the password for your Land Gasti account."
+      }
+    ],
+    "action": {
+      "label": "Sign in",
+      "to": "HOME-01"
+    },
+    "secondary": [
+      {
+        "label": "Forgot password?",
+        "to": "AUTH-05"
+      },
+      {
+        "label": "Create an account",
+        "to": "AUTH-02"
+      },
+      {
+        "label": "Already a Land Gasti customer?",
+        "to": "AUTH-08"
+      }
+    ],
+    "notice": "Prototype sign-in opens a sample account. It does not authenticate a real customer.",
+    "back": "PUB-01",
+    "side": {
+      "title": "Your property story, together",
+      "body": "Return to the latest visit, a document question or a conversation that needs your attention.",
+      "bullets": [
+        "Property updates",
+        "Reports and records",
+        "Requests with a visible next step"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-02",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Create your account",
+    "subtitle": "Start with your email. Add your property after verification and a few contact preferences.",
+    "fields": [
+      {
+        "label": "Full name",
+        "value": "Your full name",
+        "type": "text"
+      },
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com",
+        "type": "text"
+      },
+      {
+        "label": "Password",
+        "value": "Create a password",
+        "type": "password",
+        "hint": "Use a long, unique password."
+      }
+    ],
+    "action": {
+      "label": "Create account",
+      "to": "AUTH-03"
+    },
+    "secondary": [
+      {
+        "label": "Already have an account? Sign in",
+        "to": "AUTH-01"
+      },
+      {
+        "label": "Review policy draft",
+        "to": "PUB-10"
+      }
+    ],
+    "notice": "Demonstration only. No account is created and the policy acknowledgement is not a real acceptance.",
+    "back": "PUB-01",
+    "side": {
+      "title": "One step at a time",
+      "body": "Creating an account is the start of your journey. Property review and service activation happen separately.",
+      "bullets": [
+        "Verify your email",
+        "Choose contact preferences",
+        "Add the property details you know"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-03",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Verify your email",
+    "subtitle": "This sample verification flow uses ananya.rao@example.com. No email has been sent.",
+    "eyebrow": "EMAIL VERIFICATION",
+    "fields": [
+      {
+        "label": "Verification code",
+        "value": "Enter the demo code",
+        "type": "text",
+        "hint": "For this prototype, the sample code is 123456."
+      }
+    ],
+    "action": {
+      "label": "Verify demo email",
+      "to": "AUTH-04"
+    },
+    "secondary": [
+      {
+        "label": "Resend demo code",
+        "to": "AUTH-03"
+      },
+      {
+        "label": "Use a different email",
+        "to": "AUTH-02"
+      },
+      {
+        "label": "Get help",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo code only. Resend does not deliver email. Use sample code 123456 to explore verification.",
+    "back": "AUTH-02",
+    "side": {
+      "title": "Verify account access",
+      "body": "Email verification confirms the account contact. It does not verify ownership of a property.",
+      "bullets": [
+        "Return to setup after verification",
+        "Change an incorrect email",
+        "Request help if verification fails"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-04",
+    "segment": "02",
+    "kind": "success",
+    "title": "Email verified",
+    "subtitle": "Your next step is to set contact preferences before adding a property.",
+    "eyebrow": "SAMPLE VERIFICATION SUCCESS",
+    "rows": [
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com"
+      },
+      {
+        "label": "Account contact",
+        "value": "Verified in this demonstration",
+        "status": "Verified"
+      },
+      {
+        "label": "Property review",
+        "value": "Not started"
+      }
+    ],
+    "action": {
+      "label": "Set up your profile",
+      "to": "SETUP-01"
+    },
+    "secondary": [
+      {
+        "label": "Get help with setup",
+        "to": "HELP-01"
+      }
+    ],
+    "notice": "Sample state only. No real email or property ownership has been verified.",
+    "back": "AUTH-03"
+  },
+  {
+    "id": "AUTH-05",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Reset your password",
+    "subtitle": "Enter the email you use for Land Gasti to request recovery instructions.",
+    "fields": [
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com",
+        "type": "text"
+      }
+    ],
+    "action": {
+      "label": "Request reset instructions",
+      "to": "AUTH-09"
+    },
+    "secondary": [
+      {
+        "label": "Back to sign in",
+        "to": "AUTH-01"
+      },
+      {
+        "label": "Get account help",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "The next message is the same whether or not an account matches the email. This prototype sends no email.",
+    "back": "AUTH-01",
+    "side": {
+      "title": "A way back to your account",
+      "body": "Use a recovery link to choose a new password, then sign in again.",
+      "bullets": [
+        "Request instructions",
+        "Set a new password",
+        "Return to your account"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-06",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Choose a new password",
+    "subtitle": "This demonstration represents a valid recovery link. An expired link should return to recovery.",
+    "fields": [
+      {
+        "label": "New password",
+        "value": "Enter a new password",
+        "type": "password",
+        "hint": "Use a long, unique password."
+      },
+      {
+        "label": "Confirm password",
+        "value": "Enter the password again",
+        "type": "password"
+      }
+    ],
+    "action": {
+      "label": "Update password",
+      "to": "AUTH-07"
+    },
+    "secondary": [
+      {
+        "label": "Request a new reset link",
+        "to": "AUTH-05"
+      }
+    ],
+    "notice": "Prototype form. No password is stored or changed.",
+    "back": "AUTH-05"
+  },
+  {
+    "id": "AUTH-07",
+    "segment": "02",
+    "kind": "success",
+    "title": "Password updated",
+    "subtitle": "Sign in with your new password to return to your account.",
+    "eyebrow": "SAMPLE RECOVERY SUCCESS",
+    "action": {
+      "label": "Return to sign in",
+      "to": "AUTH-01"
+    },
+    "secondary": [
+      {
+        "label": "Get account help",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demonstration only. No real account password was changed.",
+    "back": "AUTH-06"
+  },
+  {
+    "id": "AUTH-08",
+    "segment": "02",
+    "kind": "auth",
+    "title": "Connect your existing service",
+    "subtitle": "Already a customer? Ask the team to help verify the link between your account and existing records.",
+    "fields": [
+      {
+        "label": "Full name",
+        "value": "Your full name",
+        "type": "text"
+      },
+      {
+        "label": "Contact email",
+        "value": "ananya.rao@example.com",
+        "type": "text"
+      },
+      {
+        "label": "Contact number",
+        "value": "Include your country code",
+        "type": "text"
+      },
+      {
+        "label": "Customer reference, if known",
+        "value": "Enter a reference or leave blank",
+        "type": "text",
+        "hint": "You can ask for help if you do not have a reference."
+      },
+      {
+        "label": "Anything else to help the review?",
+        "value": "Optional context about your existing service",
+        "type": "textarea"
+      }
+    ],
+    "action": {
+      "label": "Request account connection",
+      "to": "AUTH-10"
+    },
+    "secondary": [
+      {
+        "label": "Back to sign in",
+        "to": "AUTH-01"
+      }
+    ],
+    "notice": "Matching contact details does not grant access. Existing records are linked only after the required verification.",
+    "back": "AUTH-01",
+    "side": {
+      "title": "Protect existing records",
+      "body": "The review must confirm that the correct person receives access to the correct property records.",
+      "bullets": [
+        "Submit the details you know",
+        "Respond to a verification request",
+        "Receive a separate access confirmation"
+      ]
+    }
+  },
+  {
+    "id": "AUTH-09",
+    "segment": "02",
+    "kind": "success",
+    "title": "Check your email",
+    "subtitle": "If an account matches the email provided, recovery instructions will be sent to it.",
+    "eyebrow": "RECOVERY REQUEST",
+    "cards": [
+      {
+        "title": "Do not see the message?",
+        "body": "Check your spam folder and the address you entered. You can return to recovery to request another link.",
+        "icon": "doc",
+        "to": "AUTH-05"
+      }
+    ],
+    "action": {
+      "label": "Open demo reset link",
+      "to": "AUTH-06"
+    },
+    "secondary": [
+      {
+        "label": "Try another email",
+        "to": "AUTH-05"
+      },
+      {
+        "label": "Back to sign in",
+        "to": "AUTH-01"
+      }
+    ],
+    "notice": "Prototype confirmation. It does not reveal whether an account exists, and no recovery email was delivered.",
+    "back": "AUTH-05"
+  },
+  {
+    "id": "AUTH-10",
+    "segment": "02",
+    "kind": "success",
+    "title": "Connection request received",
+    "subtitle": "The team needs to verify your account connection before existing property records can be shown.",
+    "eyebrow": "SAMPLE ACCOUNT CLAIM",
+    "rows": [
+      {
+        "label": "Reference",
+        "value": "LG-A1024 \u00b7 Sample"
+      },
+      {
+        "label": "Status",
+        "value": "Verification pending",
+        "status": "Awaiting review"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Request received",
+        "body": "The contact details are ready for review.",
+        "status": "Sample completed"
+      },
+      {
+        "title": "Verify the connection",
+        "body": "The team may ask for relevant information through the agreed process.",
+        "status": "Pending"
+      },
+      {
+        "title": "Confirm record access",
+        "body": "Property records become available only after the connection is approved.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to sign in",
+      "to": "AUTH-01"
+    },
+    "secondary": [
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Sample status only. No claim was delivered and no existing property access was granted.",
+    "back": "AUTH-08"
+  },
+  {
+    "id": "SETUP-01",
+    "segment": "03",
+    "kind": "form",
+    "title": "Make this work around you",
+    "subtitle": "Choose how and when you prefer to hear from Land Gasti.",
+    "eyebrow": "YOUR CONTACT PREFERENCES",
+    "fields": [
+      {
+        "label": "Country of residence",
+        "value": "United States",
+        "type": "select"
+      },
+      {
+        "label": "International phone number",
+        "value": "Enter a number with country code",
+        "type": "text",
+        "hint": "Needed if you request phone or WhatsApp contact."
+      },
+      {
+        "label": "Timezone",
+        "value": "America/New_York",
+        "type": "select",
+        "hint": "Appointment times should show the relevant timezone."
+      },
+      {
+        "label": "Preferred language",
+        "value": "English",
+        "type": "select"
+      },
+      {
+        "label": "Preferred contact channel",
+        "value": "Email",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Save and continue",
+      "to": "SETUP-02"
+    },
+    "secondary": [
+      {
+        "label": "Get setup help",
+        "to": "HELP-01"
+      }
+    ],
+    "notice": "Sample preferences. A preferred channel does not set a response-time commitment.",
+    "back": "AUTH-04",
+    "side": {
+      "title": "Stay connected from anywhere",
+      "body": "Your profile helps the team use the right contact channel and discuss suitable callback times.",
+      "bullets": [
+        "International numbers supported",
+        "Timezone shown with appointments",
+        "Preferences can be updated later"
+      ]
+    }
+  },
+  {
+    "id": "SETUP-02",
+    "segment": "03",
+    "kind": "success",
+    "title": "Let's add your first property",
+    "subtitle": "Start with what you know. You can save a draft and ask for help with missing details.",
+    "eyebrow": "YOUR ACCOUNT IS READY",
+    "steps": [
+      {
+        "title": "Location and property type",
+        "body": "Share a city or village and an address. A map is optional."
+      },
+      {
+        "title": "References you already have",
+        "body": "Add plot or survey details where known. Missing information can be identified for review."
+      },
+      {
+        "title": "Relevant records",
+        "body": "See what is requested and why, then review the intake before submitting."
+      }
+    ],
+    "action": {
+      "label": "Add your property",
+      "to": "PROP-01"
+    },
+    "secondary": [
+      {
+        "label": "Review contact preferences",
+        "to": "SETUP-01"
+      },
+      {
+        "label": "Get help adding a property",
+        "to": "HELP-03"
+      }
+    ],
+    "notice": "This sample account has no active property service. Submission, scope approval and activation are separate steps.",
+    "back": "SETUP-01"
+  },
+  {
+    "id": "PROP-01",
+    "segment": "04",
+    "kind": "form",
+    "title": "Where is your property?",
+    "subtitle": "Start with the location and property type so availability can be checked before more records are requested.",
+    "eyebrow": "ADD PROPERTY \u00b7 LOCATION",
+    "fields": [
+      {
+        "label": "Property name",
+        "value": "Green Meadows",
+        "type": "text",
+        "hint": "Choose a name you will recognize in your account."
+      },
+      {
+        "label": "Property type",
+        "value": "Residential plot",
+        "type": "select"
+      },
+      {
+        "label": "State",
+        "value": "Telangana",
+        "type": "select"
+      },
+      {
+        "label": "District or city",
+        "value": "Hyderabad",
+        "type": "text"
+      },
+      {
+        "label": "Address or village",
+        "value": "Medchal, Hyderabad",
+        "type": "text",
+        "hint": "Text entry works even if a map or location permission is unavailable."
+      },
+      {
+        "label": "What support are you looking for?",
+        "value": "Monitoring & boundary observations",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Check location",
+      "to": "PROP-02"
+    },
+    "secondary": [
+      {
+        "label": "Save draft and leave",
+        "to": "HOME-02"
+      },
+      {
+        "label": "Ask about a location",
+        "to": "PUB-08"
+      }
+    ],
+    "notice": "Sample property details. The illustrative map is not a survey or proof of service coverage.",
+    "art": "map",
+    "back": "SETUP-02",
+    "side": {
+      "title": "Start with the location",
+      "body": "A useful address is enough to begin. Exact boundaries and references can be reviewed in the following steps.",
+      "bullets": [
+        "Use the details you know",
+        "Keep the map optional",
+        "Confirm scope before activation"
+      ]
+    }
+  },
+  {
+    "id": "PROP-02",
+    "segment": "04",
+    "kind": "detail",
+    "title": "Ready for the next step",
+    "subtitle": "Sample result: this location can proceed to intake. Final service scope still needs a property review.",
+    "eyebrow": "INITIAL LOCATION CHECK",
+    "rows": [
+      {
+        "label": "Location",
+        "value": "Medchal, Hyderabad, Telangana"
+      },
+      {
+        "label": "Property type",
+        "value": "Residential plot"
+      },
+      {
+        "label": "Initial check",
+        "value": "Proceed to property intake",
+        "status": "Sample result"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Add the references you know",
+        "body": "Plot or survey details help the team connect your enquiry to the right property.",
+        "icon": "land",
+        "to": "PROP-03"
+      },
+      {
+        "title": "Need a manual location check?",
+        "body": "An uncertain or unsupported location can be discussed through a coverage enquiry.",
+        "icon": "chat",
+        "to": "PUB-08"
+      }
+    ],
+    "action": {
+      "label": "Continue property details",
+      "to": "PROP-03"
+    },
+    "secondary": [
+      {
+        "label": "Change location",
+        "to": "PROP-01"
+      },
+      {
+        "label": "Ask about availability",
+        "to": "PUB-08"
+      }
+    ],
+    "notice": "Illustrative availability result only. No coverage commitment or active service is created.",
+    "back": "PROP-01"
+  },
+  {
+    "id": "PROP-03",
+    "segment": "04",
+    "kind": "form",
+    "title": "Add your property references",
+    "subtitle": "Provide the details you know. Missing references can be identified for follow-up.",
+    "eyebrow": "ADD PROPERTY \u00b7 REFERENCES",
+    "fields": [
+      {
+        "label": "Plot number",
+        "value": "24",
+        "type": "text"
+      },
+      {
+        "label": "Survey number",
+        "value": "I don't have this yet",
+        "type": "text",
+        "hint": "Unknown in this sample. You can continue and ask for help."
+      },
+      {
+        "label": "Approximate area",
+        "value": "240",
+        "type": "text"
+      },
+      {
+        "label": "Area unit",
+        "value": "Square yards",
+        "type": "select"
+      },
+      {
+        "label": "Your relationship to the property",
+        "value": "Owner",
+        "type": "select",
+        "hint": "This selection is a declaration, not proof of ownership."
+      },
+      {
+        "label": "Document reference, if known",
+        "value": "I don't have this yet",
+        "type": "text"
+      }
+    ],
+    "action": {
+      "label": "Continue to records",
+      "to": "PROP-04"
+    },
+    "secondary": [
+      {
+        "label": "Save draft and leave",
+        "to": "HOME-02"
+      },
+      {
+        "label": "Get reference help",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Sample intake. Approximate area and owner-entered references still need the appropriate review.",
+    "back": "PROP-02",
+    "side": {
+      "title": "Missing a detail is okay",
+      "body": "The review can identify what is needed next. Do not substitute a guess for an unknown reference.",
+      "bullets": [
+        "Use known plot references",
+        "Mark unknown details clearly",
+        "Review your entries before submission"
+      ]
+    }
+  },
+  {
+    "id": "PROP-04",
+    "segment": "04",
+    "kind": "form",
+    "title": "Add relevant records",
+    "subtitle": "Provide the records requested for this intake, or continue with a note about what is missing.",
+    "eyebrow": "ADD PROPERTY \u00b7 RECORDS",
+    "fields": [
+      {
+        "label": "Schedule copy",
+        "value": "schedule-copy-demo.pdf",
+        "type": "text",
+        "hint": "Demonstration attachment only. No file has been uploaded."
+      }
+    ],
+    "cards": [
+      {
+        "title": "Why a schedule copy?",
+        "body": "It can help the reviewer understand the property's recorded description and location references.",
+        "icon": "doc",
+        "status": "Sample attached"
+      },
+      {
+        "title": "Do not have it yet?",
+        "body": "Continue with the information available or ask which record is relevant to your property review.",
+        "icon": "chat",
+        "to": "HELP-04"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Sample file",
+        "value": "schedule-copy-demo.pdf",
+        "status": "Ready for demo review"
+      }
+    ],
+    "action": {
+      "label": "Review property intake",
+      "to": "PROP-05"
+    },
+    "secondary": [
+      {
+        "label": "Save draft and leave",
+        "to": "HOME-02"
+      },
+      {
+        "label": "Ask about requested records",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Prototype attachment only. No record has been uploaded or verified.",
+    "back": "PROP-03",
+    "side": {
+      "title": "Only relevant records",
+      "body": "Requested documents depend on the property and service review. Receipt of a file does not verify its legal status.",
+      "bullets": [
+        "Understand why a record is requested",
+        "Keep missing information visible",
+        "Review the attachment before submitting"
+      ]
+    }
+  },
+  {
+    "id": "PROP-05",
+    "segment": "04",
+    "kind": "detail",
+    "title": "Review your property intake",
+    "subtitle": "Check the sample details and edit any section before sending the property for review.",
+    "eyebrow": "ADD PROPERTY \u00b7 REVIEW",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows \u00b7 Residential plot",
+        "to": "PROP-01"
+      },
+      {
+        "label": "Location",
+        "value": "Medchal, Hyderabad, Telangana",
+        "to": "PROP-01"
+      },
+      {
+        "label": "References",
+        "value": "Plot 12 \u00b7 Survey number not yet provided",
+        "to": "PROP-03"
+      },
+      {
+        "label": "Approximate area",
+        "value": "240 square yards",
+        "to": "PROP-03"
+      },
+      {
+        "label": "Relationship",
+        "value": "Owner \u00b7 customer declaration",
+        "to": "PROP-03"
+      },
+      {
+        "label": "Record",
+        "value": "schedule-copy-demo.pdf \u00b7 sample attachment",
+        "to": "PROP-04"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Requested support",
+        "body": "Property monitoring and boundary observations. Final inclusions and frequency will be set out in the proposed scope.",
+        "icon": "land"
+      }
+    ],
+    "action": {
+      "label": "Submit for property review",
+      "to": "PROP-06"
+    },
+    "secondary": [
+      {
+        "label": "Edit location",
+        "to": "PROP-01"
+      },
+      {
+        "label": "Edit references",
+        "to": "PROP-03"
+      },
+      {
+        "label": "Edit records",
+        "to": "PROP-04"
+      },
+      {
+        "label": "Save draft and leave",
+        "to": "HOME-02"
+      }
+    ],
+    "notice": "Submission starts an intake review. It does not verify legal title or activate a paid service.",
+    "back": "PROP-04"
+  },
+  {
+    "id": "PROP-06",
+    "segment": "04",
+    "kind": "success",
+    "title": "Property sent for review",
+    "subtitle": "Follow the review status and any requests for information from your property's timeline.",
+    "eyebrow": "SAMPLE SUBMISSION",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows \u00b7 Plot 12"
+      },
+      {
+        "label": "Intake reference",
+        "value": "LG-P1012 \u00b7 Sample"
+      },
+      {
+        "label": "Review status",
+        "value": "Submitted for intake review",
+        "status": "Submitted"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Intake submitted",
+        "body": "Property details and the sample record are together in the review.",
+        "status": "Sample completed"
+      },
+      {
+        "title": "Check the information",
+        "body": "The team may request missing details before preparing a service scope.",
+        "status": "Next step"
+      },
+      {
+        "title": "Review the proposed scope",
+        "body": "You can review and discuss a quote before accepting the service.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "View review timeline",
+      "to": "PROP-07"
+    },
+    "secondary": [
+      {
+        "label": "Return to overview",
+        "to": "HOME-01"
+      },
+      {
+        "label": "Add another property",
+        "to": "PROP-01"
+      }
+    ],
+    "notice": "Sample confirmation. No real property review or service has been initiated.",
+    "back": "PROP-05"
+  },
+  {
+    "id": "PROP-07",
+    "segment": "04",
+    "kind": "detail",
+    "title": "Your property review",
+    "subtitle": "Sample timeline: intake checks are complete and a proposed service scope is ready to review.",
+    "eyebrow": "GREEN MEADOWS \u00b7 LG-P1012",
+    "steps": [
+      {
+        "title": "Property submitted",
+        "body": "The location, references and available record were received.",
+        "status": "Sample completed"
+      },
+      {
+        "title": "Intake checked",
+        "body": "The available information was checked for preparing the proposed service scope.",
+        "status": "Sample completed"
+      },
+      {
+        "title": "Proposed scope ready",
+        "body": "Review the included services and outstanding details before deciding how to proceed.",
+        "status": "Your action"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Document state",
+        "value": "Received for intake; legal status not determined"
+      },
+      {
+        "label": "Service state",
+        "value": "Awaiting scope review and acceptance",
+        "status": "Not active"
+      }
+    ],
+    "action": {
+      "label": "Review scope and quote",
+      "to": "QUOTE-01"
+    },
+    "secondary": [
+      {
+        "label": "Provide another record",
+        "to": "PROP-04"
+      },
+      {
+        "label": "Ask about this review",
+        "to": "HELP-04"
+      },
+      {
+        "label": "Return to overview",
+        "to": "HOME-01"
+      }
+    ],
+    "notice": "Demonstration timeline only. Intake completion is not verification of title, boundaries or legal clearance.",
+    "back": "PROP-06",
+    "side": {
+      "title": "Know who acts next",
+      "body": "A review can ask you for more information or present a proposed scope. Activation is a later, separate state.",
+      "bullets": [
+        "Respond to information requests",
+        "Clarify the proposed service",
+        "Accept only the scope you understand"
+      ]
+    }
+  }
+]

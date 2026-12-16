@@ -1,0 +1,21 @@
+Subject: Your property update is ready | Land Gasti
+
+Hello {{recipient_name}},
+
+The visit update for {{property_name}} is available in your Land Gasti account.
+
+Visit: {{visit_date}} ({{visit_time_zone}})
+Location: {{property_location}}
+Reference: {{document_reference}}
+
+View the visit notes and supporting photographs:
+{{report_url}}
+
+Need help with this update? Reply to this email or contact {{company_email}}.
+
+Land Gasti
+{{office_location}}
+{{company_phone}}
+
+You received this service update because you have a property associated with this account.
+{{review_status}}

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Land Gasti Website Prototype (Month 1)</title>
+<style>
+
+:root{--ink:#0F172A;--mut:#475569;--line:#E2E8F0;--soft:#F1F5F9;--g:#047857;--g2:#10B981;--gbg:#ECFDF5;--amb:#D97706;--ambbg:#FEF3C7;--ambtx:#92400E;--red:#B91C1C;--redbg:#FEE2E2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}input,select,textarea{font:inherit;color:inherit}
+.ic{flex:none;vertical-align:middle}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip-flag{background:var(--ambbg);color:var(--ambtx)}.chip-none{background:var(--gbg);color:#065F46}.chip-na{background:var(--soft);color:#334155}
+.chip-q-High{background:var(--gbg);color:#065F46}.chip-q-Medium{background:var(--ambbg);color:var(--ambtx)}.chip-q-Low{background:var(--redbg);color:var(--red)}
+.map{display:block;width:100%;height:100%}.parcel.tap{cursor:pointer}.parcel.tap:hover{stroke:#fff;stroke-width:2.5}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#0F172A;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+:focus-visible{outline:3px solid #34D399;outline-offset:2px}
+
+body{background:#F8FAFC;line-height:1.5;font-size:16px}
+a{color:var(--g)}
+.gb{position:sticky;top:0;z-index:100;background:#0F172A;color:#E2E8F0;font-size:13px}
+.gb .r1{display:flex;gap:6px;align-items:center;padding:8px 14px;overflow-x:auto;white-space:nowrap}
+.gb .tagp{background:#F59E0B;color:#0F172A;font-weight:800;font-size:11px;padding:2px 8px;border-radius:99px;letter-spacing:.04em;flex:none}
+.gb button{background:#1E293B;border:1px solid #334155;color:#E2E8F0;border-radius:8px;padding:5px 10px;font-size:12px;flex:none}
+.gb button:hover{background:#334155}.gb button.cur{background:#10B981;border-color:#10B981;color:#04281C;font-weight:700}.gb button.later{border-style:dashed;color:#94A3B8}
+.gb .sepb{width:1px;height:20px;background:#334155;flex:none}
+.gb .r2{background:#ECFDF5;color:#064E3B;padding:8px 14px;font-size:13px;border-bottom:1px solid #A7F3D0}
+.gb .r2 b{color:#065F46}.gb .r2 .tg{font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;background:#fff;border:1px solid #A7F3D0;margin-left:6px}
+.gb .r2 .tg.later{background:#E2E8F0;border-color:#CBD5E1;color:#475569}
+.gb .r2 .more{display:inline}.gb .r2 .tog{background:none;border:0;color:#065F46;text-decoration:underline;padding:0 0 0 6px;font-size:12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.site{background:#fff;border-bottom:1px solid var(--line)}
+.site .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;background:none;border:0;padding:0}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--g);display:grid;place-items:center;color:#fff}
+.nav{display:flex;gap:4px;flex:1}.nav button{background:none;border:0;padding:8px 12px;border-radius:8px;color:#334155;font-weight:600;font-size:15px}.nav button:hover{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;border:0;background:var(--g);color:#fff;font-weight:700;font-size:16px}
+.btn:hover{background:#065F46}.btn[disabled]{background:#CBD5E1;color:#64748B;cursor:not-allowed}
+.btn.sec{background:#fff;color:var(--g);border:1.5px solid var(--g)}.btn.sec:hover{background:var(--gbg)}.btn.sm{min-height:38px;font-size:14px;padding:0 14px}.btn.block{width:100%}
+.btn.ghost{background:transparent;color:var(--g)}.btn.danger{background:#fff;color:var(--red);border:1.5px solid var(--red)}
+.lbl{font-size:13px;font-weight:700;color:#334155;display:block;margin:12px 0 4px}
+.in,.sel{width:100%;min-height:46px;border:1.5px solid #CBD5E1;border-radius:10px;padding:0 12px;background:#fff}.in:focus,.sel:focus{border-color:var(--g);outline:0}.in.bad{border-color:var(--red)}
+.err{color:var(--red);font-size:13px;margin-top:4px}.hint{font-size:13px;color:var(--mut)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.card+.card{margin-top:14px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:48px 0 36px}
+.hero h1{font-size:44px;line-height:1.08;margin:0 0 14px;letter-spacing:-.02em}.hero .lead{font-size:18px;color:var(--mut);margin:0 0 22px}
+.search{box-shadow:0 10px 30px rgba(15,23,42,.1);border-radius:18px;padding:20px}
+.tabsx{display:flex;gap:4px;background:var(--soft);padding:4px;border-radius:12px;margin-bottom:6px}.tabsx button{flex:1;border:0;background:none;border-radius:9px;padding:9px;font-weight:700;color:var(--mut);font-size:14px}.tabsx button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.mapcard{border-radius:20px;overflow:hidden;position:relative;background:#26362d;box-shadow:0 14px 40px rgba(15,23,42,.18)}
+.indic{position:absolute;left:12px;bottom:12px;background:rgba(15,23,42,.84);color:#fff;font-size:12px;padding:5px 11px;border-radius:99px;display:flex;gap:6px;align-items:center}
+.mapbtn{position:absolute;top:12px;right:12px;display:flex;background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.3);overflow:hidden}.mapbtn button{border:0;background:#fff;padding:8px 14px;font-weight:700;font-size:13px;color:#475569}.mapbtn button.on{background:var(--g);color:#fff}
+.sec3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{display:flex;gap:14px}.step .n{width:36px;height:36px;border-radius:50%;background:var(--gbg);color:var(--g);display:grid;place-items:center;font-weight:800;flex:none}
+h2.h{font-size:26px;margin:0 0 6px;letter-spacing:-.01em}.sub{color:var(--mut);margin:0 0 20px}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.sc{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff;text-align:left}
+.sc .ico{width:42px;height:42px;border-radius:12px;background:var(--gbg);color:var(--g);display:grid;place-items:center;margin-bottom:10px}.sc h3{margin:0 0 4px;font-size:16px}.sc p{margin:0;font-size:13px;color:var(--mut)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.trust .card{display:flex;gap:12px}.trust .ico{color:var(--g);flex:none}
+.foot{background:#0F172A;color:#CBD5E1;margin-top:60px;padding:32px 0;font-size:14px}.foot a{color:#6EE7B7}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chips button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font-size:13px;color:#334155}.chips button:hover{border-color:var(--g)}
+.crumbs{font-size:13px;color:var(--mut);padding:18px 0 10px;display:flex;gap:6px;flex-wrap:wrap}.crumbs button{background:none;border:0;color:var(--g);padding:0;font-size:13px}
+.pg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
+.pg.open{margin-right:0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tile{background:var(--soft);border-radius:12px;padding:12px}.tile small{display:block;font-size:12px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.03em}.tile b{font-size:20px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}.kv small{display:block;color:var(--mut);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.rk{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.rk:first-of-type{border:0}.rk .sp{flex:1}
+.acc button{width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:14px 0;font-weight:700;font-size:15px;display:flex;justify-content:space-between}.acc p{margin:0 0 14px;color:var(--mut);font-size:14px}
+.side{position:sticky;top:var(--rb,0px);margin-top:0}
+.sv{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1.5px solid var(--line);border-radius:14px;margin-bottom:10px;background:#fff}
+.sv.on{border-color:var(--g);background:var(--gbg)}.sv .t{flex:1;min-width:0}.sv h3{margin:0;font-size:15px}.sv p{margin:3px 0;font-size:13px;color:var(--mut)}.sv .m{font-size:12px;font-weight:600;color:#334155}
+.sv .ico{width:40px;height:40px;border-radius:10px;background:var(--gbg);color:var(--g);display:grid;place-items:center;flex:none}.sv.on .ico{background:#fff}
+.sv input[type=checkbox],.sv input[type=radio]{width:24px;height:24px;accent-color:var(--g);flex:none;margin-top:2px}
+.lk{background:none;border:0;color:var(--g);font-weight:700;padding:4px 0;font-size:13px;text-decoration:underline}
+.mini{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:14px}.mini:first-of-type{border:0}.mini .ico{color:var(--g)}
+/* drawer */
+.back{position:fixed;inset:var(--rb,0px) 0 0 0;background:rgba(15,23,42,.45);z-index:70}
+.drawer{position:fixed;top:var(--rb,0px);right:0;bottom:0;width:520px;max-width:100%;background:#fff;z-index:75;box-shadow:-12px 0 40px rgba(15,23,42,.18);display:flex;flex-direction:column}
+.drawer .dh{display:flex;align-items:center;gap:8px;padding:16px 18px;border-bottom:1px solid var(--line)}.drawer .dh h2{margin:0;font-size:18px;flex:1;line-height:1.2}.drawer .db{flex:1;overflow:auto;padding:16px 18px}.drawer .df{border-top:1px solid var(--line);padding:12px 18px 16px;box-shadow:0 -6px 16px rgba(15,23,42,.06)}
+.ib{width:38px;height:38px;border-radius:10px;border:0;background:transparent;display:grid;place-items:center}.ib:hover{background:var(--soft)}
+.modal{position:fixed;inset:var(--rb,0px) 0 0 0;background:rgba(15,23,42,.55);z-index:90;display:grid;place-items:center;padding:16px;overflow:auto}
+.mbox{background:#fff;border-radius:20px;width:100%;max-width:580px;max-height:calc(100vh - var(--rb,0px) - 32px);display:flex;flex-direction:column;overflow:hidden}
+.mbox .mh{display:flex;align-items:center;gap:8px;padding:16px 20px;border-bottom:1px solid var(--line)}.mbox .mh h2{margin:0;flex:1;font-size:19px}.mbox .mb{padding:16px 20px;overflow:auto}.mbox .mf{padding:14px 20px;border-top:1px solid var(--line);display:flex;gap:10px;justify-content:flex-end}
+.steps{display:flex;gap:6px;margin-bottom:10px}.steps i{flex:1;height:4px;border-radius:3px;background:#E2E8F0}.steps i.on{background:var(--g)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{flex:1 1 40%;border:1.5px solid #CBD5E1;border-radius:10px;padding:11px;font-size:14px;display:flex;gap:8px;align-items:center;cursor:pointer}.seg label.on{border-color:var(--g);background:var(--gbg)}.seg input{accent-color:var(--g)}
+.otp{display:flex;gap:8px;margin:6px 0}.otp input{width:100%;min-height:52px;text-align:center;font-size:20px;border:1.5px solid #CBD5E1;border-radius:10px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:14px}.check input{width:22px;height:22px;margin:0;accent-color:var(--g);flex:none}
+.tick{width:72px;height:72px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;margin:0 auto 14px}
+h4.s{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:18px 0 6px}
+ul.tl{margin:6px 0;padding-left:20px}ul.tl li{margin:4px 0;font-size:14px}
+.dot{width:26px;height:26px;border-radius:50%;border:2px solid #CBD5E1;background:#fff;flex:none;display:grid;place-items:center;color:#fff;z-index:1}
+.stp{display:flex;gap:12px;position:relative;padding-bottom:16px}.stp:before{content:"";position:absolute;left:12px;top:26px;bottom:0;width:2px;background:#E2E8F0}.stp:last-child:before{display:none}.stp.done .dot{background:var(--g);border-color:var(--g)}.stp.cur .dot{border-color:var(--g);box-shadow:0 0 0 4px #D1FAE5}.stp.done:before{background:var(--g)}.stp b{display:block;font-size:14px}.stp span{font-size:13px;color:var(--mut)}.stp.todo b,.stp.todo span{color:#94A3B8}
+.prev{border:2px dashed #94A3B8;border-radius:18px;padding:0;position:relative;background:#fff}.prevtag{position:absolute;top:-12px;left:18px;background:#475569;color:#fff;font-size:11px;font-weight:800;letter-spacing:.05em;padding:3px 10px;border-radius:99px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.photos div{aspect-ratio:4/3;border-radius:10px;background:linear-gradient(135deg,#34493c,#26362d)}
+.empty{height:260px;border:2px dashed #CBD5E1;border-radius:18px;display:grid;place-items:center;color:#64748B;background:#F8FAFC}
+@media(max-width:1040px){.strip{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:28px;gap:24px}.hero h1{font-size:34px}.pg{grid-template-columns:1fr}.side{position:static}.sec3,.trust{grid-template-columns:1fr}.nav{display:none}.site .wrap{justify-content:space-between}
+ .drawer{top:auto;height:min(86vh,calc(100vh - var(--rb,0px) - 10px));border-radius:20px 20px 0 0;width:100%}.strip{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.g2{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr 1fr}.tile b{font-size:16px}.wrap{padding:0 14px}.hero h1{font-size:30px}.mbox{border-radius:16px}.mbox .mf{flex-direction:column-reverse}.mbox .mf .btn{width:100%}}
+@media(min-width:1101px){.opened .site .wrap{max-width:none;margin:0;padding-right:540px}.pg.open{padding-right:520px}.pg.open .side{display:none}.pg.open{grid-template-columns:1fr}.opened .wrap.pagew{max-width:none;padding-right:0}}
+</style></head><body>
+<div class="gb" id="gb"></div>
+<div id="app"></div>
+<script>
+/* ---------- shared data and helpers (sample data only) ---------- */
+const ESC=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GEO={
+ 'Rangareddy':{'Serilingampally':{'Gopanpally':{mapped:true},'Kollur':{mapped:false}},'Shamshabad':{'Mamidipally':{mapped:true}}},
+ 'Medchal-Malkajgiri':{'Shamirpet':{'Shamirpet':{mapped:true}}},
+ 'Sangareddy':{'Patancheru':{'Ramachandrapuram':{mapped:true}}}
+};
+const SURVEYS_MAPPED=['35','36','36/A','36/AA','37','38','39','40'];
+const SURVEYS_UNMAPPED=['112','113','114'];
+const PARCELS={
+ '35':{poly:[10,20,120,15,128,140,14,142],ac:1,gt:32,q:'High'},
+ '36/A':{poly:[120,15,250,20,252,140,128,140],ac:2,gt:18,q:'High'},
+ '36/AA':{poly:[250,20,300,22,302,140,252,140],ac:1,gt:5,q:'Low'},
+ '38':{poly:[300,22,392,18,390,140,302,140],ac:2,gt:0,q:'Medium'},
+ '37':{poly:[14,142,128,140,126,282,10,280],ac:3,gt:10,q:'High'},
+ '36':{poly:[128,140,252,140,254,284,126,282],ac:4,gt:2,q:'Medium'},
+ '39':{poly:[252,140,302,140,304,286,254,284],ac:5,gt:12,q:'High'},
+ '40':{poly:[302,140,390,140,392,284,304,286],ac:1,gt:20,q:'Medium'}
+};
+function extent(k){const p=PARCELS[k];const ac=p.ac+p.gt/40;return{ac:p.ac,gt:p.gt,acres:ac.toFixed(2),sqyd:Math.round(ac*4840).toLocaleString('en-IN'),ha:(ac*0.404686).toFixed(2),label:p.ac+' Ac '+String(p.gt).padStart(2,'0')+' Gts'}}
+const CHECK_DATE='28 Nov 2026';
+function risks(k){
+ return [
+  k==='39'?{name:'Section 22-A prohibited list',st:'flag',txt:'Flagged: survey number appears in the list',src:'Registration and Stamps, list dated '+CHECK_DATE+' (sample)'}
+          :{name:'Section 22-A prohibited list',st:'none',txt:'No match in our data (checked '+CHECK_DATE+')',src:'Registration and Stamps, list dated '+CHECK_DATE+' (sample)'},
+  k==='36/A'?{name:'Lake and nala buffer',st:'flag',txt:'Flagged: a notified lake buffer lies within 140 m',src:'HMDA lake notification, 2024 (sample)'}
+            :{name:'Lake and nala buffer',st:'none',txt:'No match in our data (checked '+CHECK_DATE+')',src:'HMDA lake notification, 2024 (sample)'},
+  {name:'Zoning and master plan',st:'na',txt:'Data unavailable',src:'We have no dated zoning layer for this village yet'}
+ ];
+}
+const CHIP={flag:['Flagged','chip-flag'],none:['No match in our data','chip-none'],na:['Data unavailable','chip-na']};
+const SERVICES=[
+ {k:'identification',n:'Property Identification',ic:'pin',blurb:'We find your plot on the ground and send geo-tagged photos and video.',time:'48 hours',price:'From Rs [price]',mode:'instant',
+  get:['The plot located on the ground, with a pin you can navigate to','Access road, boundary stones and signs of encroachment checked','Geo-tagged photos and a short video with time, latitude, longitude and direction','A one-page findings note from your named manager'],
+  how:['Request a callback and confirm the plot with your manager','Pay the link sent on WhatsApp','A field executive visits within 48 hours','Quality check, then your files appear in Orders'],
+  need:['Layout or venture name and plot number, if you have them','Any boundary stones or landmarks you know','An on-site contact who can meet the executive (optional)'],
+  faq:[['What if the plot cannot be found?','We cover one repeat visit and tell you why it could not be found.'],['Who sees my name?','Only your manager. Field staff see the order number, survey number, coordinates and the on-site contact.']]},
+ {k:'survey',n:'Survey',ic:'ruler',blurb:'A licensed surveyor marks the boundary against the Tippon and village map.',time:'3 to 5 days',price:'Get quote',mode:'quote',
+  get:['Boundary survey against the village map and Tippon','Corner pegs placed on the ground','Drawing as PDF and CAD','Notes on any difference from the record'],
+  how:['Request a callback; your manager agrees the scope and a quote','Pay the link sent on WhatsApp','A licensed surveyor visits and marks the boundary','Quality check, then the drawing appears in Orders'],
+  need:['Sale deed or passbook (optional upload)','Layout and plot number, if any','An on-site contact on survey day'],
+  faq:[['Is this a legal survey?','The surveyor is licensed. Land Gasti map outlines stay indicative; the field survey is what fixes the boundary on the ground.'],['How is the price set?','By acreage, terrain and number of stones, agreed on the call before you pay.']]},
+ {k:'documents',n:'Retrieve Documents',ic:'doc',blurb:'Encumbrance certificate, Record of Rights, certified deeds and village maps.',time:'Same day to 15 working days',price:'From Rs [price]',mode:'instant',
+  get:['The documents you tick, as signed or certified files','Government fee and our fee shown as separate lines','Files delivered in Orders with 15-minute download links'],
+  how:['Tick the documents you need','Request a callback; your manager confirms the list','Pay the link sent on WhatsApp','We file with the government offices on your behalf'],
+  need:['Survey number (already known)','Your authorisation to apply on your behalf, taken on the call'],
+  faq:[['How long do certified copies take?','Portal copies can arrive the same day; certified copies take 3 to 15 working days.'],['Is the government fee included?','It is a separate line so you can see exactly what is government fee and what is ours.']]},
+ {k:'monitoring',n:'Monitoring',ic:'eye',blurb:'Digital Watch alerts on record changes. Ground Patrol visits on a schedule.',time:'Alerts within 24 hours',price:'From Rs [price] a month',mode:'instant',
+  get:['Digital Watch: alerts on 22-A listing, record changes and new registrations','Ground Patrol: scheduled geo-tagged visits','A sample alert so you know what to expect'],
+  how:['Request a callback and pick a plan','Pay the link sent on WhatsApp','In month 1 your manager sends alerts by hand','Cancel any time'],
+  need:['Survey number (already known)','Preferred WhatsApp number for alerts'],
+  faq:[['What do alerts cover?','Only sources we can name, each with its date.'],['Can I cancel?','Yes, at any time.']]},
+ {k:'diligence',n:'Pre-Purchase Due Diligence',ic:'shield',blurb:'30-year title search and legal risk review signed by an independent High Court advocate.',time:'7 business days',price:'Get quote',mode:'quote',
+  get:['30-year title search and chain of documents','Checks on 22-A, lakes, zoning and disputes','A ground check of the plot','A report signed by an independent High Court advocate'],
+  how:['Request a callback; your manager explains the engagement','You engage the advocate under their own engagement letter','We coordinate documents, ground check and the report','Quality check, then the signed report appears in Orders'],
+  need:['Seller papers: sale deed, link documents, patta or passbook (optional upload)','Seller and buyer names (taken on the call)'],
+  faq:[['Who gives the legal advice?','An independent advocate you engage. Land Gasti coordinates and does not give legal advice.'],['Can I upload seller papers now?','Yes, on the request form. Files are used only for this request.']]}
+];
+const SV=Object.fromEntries(SERVICES.map(s=>[s.k,s]));
+const DOCS=[['ec','Encumbrance Certificate (30+ years)','Portal copy, same day'],['ror','ROR and Pahani','Same day'],['deed','Certified deed copy','3 to 15 working days'],['map','Village map and Tippon','3 to 7 working days'],['mv','Market value certificate','3 to 7 working days'],['other','Other document','Tell us on the call']];
+const STAGES=[['New inquiry','Request received. WhatsApp receipt sent.'],['Callback due','Your manager will call you within 30 minutes.'],['Quote sent','Scope agreed on the call. Quote and payment link sent on WhatsApp.'],['Paid','Payment confirmed. GST invoice sent.'],['Dispatched','A partner is assigned. Date to be confirmed.'],['In progress','Field work or filing is under way.'],['Quality check','Our reviewer is checking the work against the checklist.'],['Delivered','Your files are ready to download.'],['Closed','Order closed. Thank you.']];
+const IC={
+ back:'<path d="M15 18l-6-6 6-6"/>',chev:'<path d="M9 18l6-6-6-6"/>',check:'<path d="M5 12l5 5L20 7"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',
+ chat:'<path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-5.4A8 8 0 1121 12z"/>',download:'<path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/>',
+ doc:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>',share:'<path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>',
+ pin:'<path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',layers:'<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/>',
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+ ruler:'<path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/>',list:'<path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
+ gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/>',
+ x:'<path d="M6 6l12 12M18 6L6 18"/>',locate:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',plus:'<path d="M12 5v14M5 12h14"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>',bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',folder:'<path d="M3 6h6l2 2h10v11H3z"/>'
+};
+const ic=(n,s=20)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]||''}</svg>`;
+function centroid(p){let x=0,y=0;for(let i=0;i<p.length;i+=2){x+=p[i];y+=p[i+1]}const n=p.length/2;return[x/n,y/n]}
+/* satellite-style SVG map. opts: sel (survey key), mode 'sat'|'street', only (array of keys to make tappable/visible), dim (bool) */
+function mapSVG(o={}){
+ const sat=(o.mode||'sat')==='sat';const sel=o.sel;const only=o.only;
+ const greens=['#33493b','#2b4033','#3a4f3f','#2f4538'];
+ let s=`<svg class="map" viewBox="${o.vb||'0 0 400 300'}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of survey parcels (sample)"><defs><filter id="nz"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/></filter></defs>`;
+ s+=`<rect x="-600" y="-600" width="1600" height="1500" fill="${sat?'#26362d':'#EDF2F0'}"/>`;
+ if(!sat){s+=`<path d="M0 141 H400" stroke="#FDE68A" stroke-width="7"/><path d="M127 0 V300" stroke="#fff" stroke-width="5"/>`}
+ let i=0;
+ for(const k of Object.keys(PARCELS)){
+  const p=PARCELS[k];const vis=!only||only.includes(k);const pts=p.poly.join(' ');const isSel=sel===k;
+  const fill=isSel?(sat?'rgba(16,185,129,.38)':'rgba(16,185,129,.35)'):(sat?greens[i%4]:'#F8FAFC');
+  const stroke=isSel?(sat?'#34D399':'#059669'):(sat?'#D97706':'#94A3B8');
+  const sw=isSel?3:1.4;const op=vis?1:.35;
+  s+=`<polygon class="parcel${vis&&o.tap?' tap':''}" data-parcel="${ESC(k)}" points="${pts}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round" opacity="${op}"/>`;
+  i++;
+ }
+ if(sat)s+=`<rect width="400" height="300" filter="url(#nz)" pointer-events="none"/>`;
+ for(const k of Object.keys(PARCELS)){
+  const p=PARCELS[k];const[c1,c2]=centroid(p.poly);const isSel=sel===k;const fs=isSel?15:12;
+  s+=`<text x="${c1}" y="${c2+4}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="${sat?'#fff':'#334155'}" stroke="${sat?'rgba(0,0,0,.55)':'#fff'}" stroke-width="3" paint-order="stroke" pointer-events="none">${ESC(k)}</text>`;
+ }
+ if(o.pin&&sel){const[c1,c2]=centroid(PARCELS[sel].poly);s+=`<g transform="translate(${c1-9},${c2-34})" pointer-events="none"><path d="M9 28s9-8 9-14a9 9 0 10-18 0c0 6 9 14 9 14z" fill="#047857" stroke="#fff" stroke-width="2"/><circle cx="9" cy="14" r="3.5" fill="#fff"/></g>`}
+ return s+'</svg>';
+}
+function toast(msg){const host=document.getElementById('stage')||document.body;let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');host.appendChild(t)}t.textContent=msg;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2600)}
+
+const NOTES={
+ home:['W01','Landing and search','Header, a two-column hero with the district, mandal, village and survey-number form on the left and a map preview on the right, a five-service strip, how it works and the independence notice.','Find parcel opens the parcel page, the pick-a-parcel list or the not-available page. Nothing needs a login.','The front door, and the page search engines index. English only in month 1; the language switcher is added when Telugu is. Try Rangareddy, Serilingampally, Gopanpally, survey 36.',1],
+ pick:['W01','Pick the right parcel','Shown when a number such as 36 matches several parcels (36, 36/A, 36/AA). Map on the left, list on the right.','Selecting one opens the parcel page.','Stops the wrong plot being chosen. We never pick for the customer.',1],
+ na:['W01','Parcel not available','Shown when the village has no map in our data. Nothing is guessed or scraped.','Request Property Identification opens the request form with that service ticked.','An honest answer that turns a dead end into a service request. In Mode B (no parcel outlines yet) every survey number lands here.',1],
+ parcel:['W02','Public parcel page','Breadcrumbs, map with Satellite and Street, facts, a map-quality level, the three-state What we checked panel, FAQ, and a services panel on the right. Each page is server-rendered at /p/{slug} for search engines.','Choose services opens the drawer (W03).','Free and shareable. Every check shows Flagged, No match in our data with a date, or Data unavailable. The words pass and clear are never used.',1],
+ drawer:['W03','Parcel with service drawer','The map stays on the left while a 520 px drawer on the right holds parcel facts, risk flags and the five service cards. The sticky bar shows how many are ticked and says no payment is due before the call. On narrow screens it is a bottom sheet.','Request callback opens the request form. Details opens a service.','Where free searches turn into requests. Customers can tick more than one service.',1],
+ request:['Form','Request a callback','Three short steps: plot details and papers, call window and language, then mobile number with a six-digit code and three separate unticked consents.','Submit sends the request and opens the confirmation page.','The most important form. In this prototype any six digits are accepted as the code. The call-language choice (Telugu, English, Hindi) stays on the form even though the site is English only.',1],
+ confirm:['Confirm','Request confirmed','Inquiry number, the 30-minute call promise, and what the call will cover.','Add another service returns to the parcel. Tracking is in the app and on WhatsApp in month 1.','Sets the promise. After 6 pm or on Sunday it says we call at 9 am the next working day and sends a WhatsApp message now.',1],
+ dash:['W04','Account dashboard (months 3 to 4)','Two columns: the properties list on the left; on the right the selected order with status, manager, five-stage tracker and vault downloads.','Preview only.','Waits until there are repeat customers. In month 1 the web has no account area; orders are tracked in the app (Orders) and by WhatsApp from the manager.',0]
+};
+const JUMP=[['home','W01 Landing'],['pick','Pick parcel'],['na','Not available'],['parcel','W02 Parcel page'],['drawer','W03 Service drawer'],['request','Request form'],['confirm','Confirmation'],['dash','W04 Dashboard (months 3 to 4)']];
+const fresh=()=>({view:'home',tab:'rec',district:'',mandal:'',village:'',survey:'',addr:'',parcel:null,list:[],mapMode:'sat',sel:{},docs:{},tier:'watch',drawer:false,dview:'list',acc:-1,modal:null,note:innerWidth>760,err:'',notify:false,
+ form:{step:1,layout:'',plot:'',stones:'',cname:'',file:false,win:'30',lang:'te',name:'',mobile:'',otpSent:false,verified:false,otp:'',c1:false,c2:false,c3:false,err:{}},order:null,signedIn:false,q:''});
+let S=fresh();let cd=null;
+const $=s=>document.querySelector(s);
+const vName=()=>S.village||'Gopanpally';const pk=()=>S.parcel||'36/A';
+const selCount=()=>Object.keys(S.sel).filter(k=>S.sel[k]).length;const selNames=()=>SERVICES.filter(s=>S.sel[s.k]).map(s=>s.n);
+const winTxt={30:'Within 30 minutes','9':'9 am to 12 pm','12':'12 pm to 3 pm','3':'3 pm to 6 pm'};const langTxt={te:'Telugu',en:'English',hi:'Hindi'};
+const mapBox=(h,o)=>`<div class="mapcard" style="height:${h}">${mapSVG(o)}<div class="indic">${ic('info',14)}Indicative boundary, not a legal survey</div>${o.extra||''}</div>`;
+/* ---------- views ---------- */
+function header(){return `<header class="site"><div class="wrap"><button class="logo" data-go="home"><i>${ic('pin',20)}</i>Land Gasti</button><nav class="nav" aria-label="Main"><button data-scroll="svcs">Services</button><button data-scroll="how">How it works</button><button data-act="villages">Villages covered</button><button data-act="help">Help</button></nav><button class="btn sec sm" data-act="signin">Sign in</button></div></header>`}
+function footer(){return `<footer class="foot"><div class="wrap"><b style="color:#fff">Land Gasti (OPC) Private Limited</b>, Madhapur, Hyderabad<p style="margin:8px 0">Land Gasti is an independent service, not a government site. Maps are an indicative reference and are not a legal survey. A "no match" result means nothing was found in the data we hold on the date shown; it is not a clearance.</p><div><a href="#" data-act="terms">Terms</a> · <a href="#" data-act="terms">Privacy notice</a> · <a href="#" data-act="terms">Data sources</a> · <a href="#" data-act="griev">Grievance officer</a> · Customer Care Mon to Sat, 9 am to 6 pm</div></div></footer>`}
+function searchCard(){const f=S;const dists=Object.keys(GEO);const mands=f.district?Object.keys(GEO[f.district]):[];const vills=(f.district&&f.mandal)?Object.keys(GEO[f.district][f.mandal]):[];
+ const mapped=(f.village)?GEO[f.district][f.mandal][f.village].mapped:true;const surveys=!f.village?[]:(mapped?SURVEYS_MAPPED:SURVEYS_UNMAPPED);
+ const opt=(a,v,ph)=>`<option value="">${ph}</option>`+a.map(x=>`<option ${x===v?'selected':''}>${ESC(x)}</option>`).join('');
+ return `<div class="card search"><div class="tabsx" role="tablist"><button class="${S.tab==='rec'?'on':''}" data-tabx="rec" role="tab">Revenue record</button><button class="${S.tab==='addr'?'on':''}" data-tabx="addr" role="tab">Address or map link</button></div>
+ ${S.tab==='rec'?`<div class="g2"><div><label class="lbl" for="d">District</label><select class="sel" id="d" data-bind="district">${opt(dists,f.district,'Select district')}</select></div><div><label class="lbl" for="m">Mandal</label><select class="sel" id="m" data-bind="mandal" ${f.district?'':'disabled'}>${opt(mands,f.mandal,'Select mandal')}</select></div><div><label class="lbl" for="v">Village</label><select class="sel" id="v" data-bind="village" ${f.mandal?'':'disabled'}>${opt(vills,f.village,'Select village')}</select></div><div><label class="lbl" for="s">Survey number</label><select class="sel" id="s" data-bind="survey" ${f.village?'':'disabled'}>${opt(surveys,f.survey,'Select survey number')}</select></div></div>
+ ${S.err?`<div class="err">${S.err}</div>`:''}<button class="btn block" style="margin-top:16px" data-act="find">${ic('search',18)} Find parcel</button>`
+ :`<label class="lbl" for="ad">Address, colony name or a pasted Google Maps link</label><form data-form="addr"><input class="in" id="ad" value="${ESC(S.addr)}" placeholder="e.g. Gopanpally, Gachibowli"><button class="btn block" style="margin-top:16px">${ic('search',18)} Find parcel</button></form>`}
+ <div class="hint" style="margin-top:12px">Free. No login needed. Boundaries are indicative.</div>
+ <div class="chips"><span class="hint" style="padding:6px 0">Try:</span><button data-try="gop">Gopanpally, survey 36</button><button data-try="gopA">Gopanpally, 36/A</button><button data-try="kol">Kollur (no map in our data)</button></div></div>`}
+const V={};
+V.home=()=>`${header()}<div class="wrap"><section class="hero"><div><h1>Find your survey number. Get it verified on the ground.</h1><p class="lead">Search any Telangana survey number for free. See the extent, a map and risk flags with their sources. Then ask our team to identify, survey or check the plot on site.</p>${searchCard()}</div>
+ <div class="mapcard" style="height:460px">${mapSVG({sel:'36/A',pin:true})}<div class="indic">${ic('info',14)}Indicative boundary, not a legal survey</div></div></section>
+ <section id="how" style="padding:20px 0 10px"><h2 class="h">How it works</h2><p class="sub">From a survey number to a named manager in three steps.</p><div class="sec3">
+ ${[['Search','Pick district, mandal, village and survey number. No login.'],['See the plot','A map, the extent and what we checked, each with its source and date.'],['Ask for help','Choose services. A named manager calls within 30 minutes, Monday to Saturday, 9 am to 6 pm.']].map(([a,b],i)=>`<div class="step"><div class="n">${i+1}</div><div><b>${a}</b><div class="hint" style="font-size:15px">${b}</div></div></div>`).join('')}</div></section>
+ <section id="svcs" style="padding:40px 0 10px"><h2 class="h">Five services after your search</h2><p class="sub">Choose one or more once you have found your parcel.</p><div class="strip">${SERVICES.map(s=>`<div class="sc"><div class="ico">${ic(s.ic,22)}</div><h3>${s.n}</h3><p>${s.blurb}</p></div>`).join('')}</div></section>
+ <section style="padding:40px 0 0"><div class="trust">${[['shield','Independent','Not a government site. Every map says Indicative boundary, not a legal survey.'],['clock','A named manager','Callback within 30 minutes, Monday to Saturday, 9 am to 6 pm.'],['lock','Your data stays yours','Field staff never see your name or price. You can delete your account any time.']].map(([i,a,b])=>`<div class="card"><span class="ico">${ic(i,26)}</span><div><b>${a}</b><div class="hint">${b}</div></div></div>`).join('')}</div></section></div>${footer()}`;
+V.pick=()=>{const l=S.list;return `${header()}<div class="wrap">${crumbs(false)}<h1 style="margin:6px 0 4px;font-size:30px">Which parcel is yours?</h1><p class="sub">${l.length} parcels match Survey ${ESC(S.survey)} in ${ESC(vName())}. Pick the one that fits your papers, or click it on the map.</p>
+ <div class="pg" style="grid-template-columns:1.4fr 1fr"><div>${mapBox('420px',{sel:S.parcel,only:l,tap:true})}</div><div>${l.map(k=>{const e=extent(k);return `<div class="card" style="display:flex;align-items:center;gap:12px;${S.parcel===k?'border-color:var(--g);background:var(--gbg)':''}"><div style="flex:1"><b style="font-size:18px">${ESC(k)}</b><div class="hint">${e.label} · ${ESC(vName())} · map quality ${PARCELS[k].q}</div></div><button class="btn sm" data-pick="${ESC(k)}">Select</button></div>`}).join('')}<button class="lk" style="margin-top:12px" data-act="identify">None of these? Ask Land Gasti to identify it</button></div></div></div>${footer()}`};
+V.na=()=>`${header()}<div class="wrap">${crumbs(false)}<div class="pg" style="margin-top:8px"><div><div class="empty">No map in our data yet</div></div><div><h1 style="margin:0 0 8px;font-size:30px;line-height:1.15">We can't show Survey ${ESC(S.survey||'112')} in ${ESC(S.village||'this village')} yet</h1><p class="sub" style="margin-bottom:14px">The state map for this village is not in our data yet. Some villages are still being surveyed or have not been released to us. We do not guess.</p>
+ <div class="card" style="background:var(--gbg);border-color:#A7F3D0"><b>Get it identified on the ground</b><p style="margin:6px 0 12px" class="hint">A Land Gasti field executive finds the plot, checks the boundary stones and sends geo-tagged photos within 48 hours.</p><button class="btn block" data-act="identify">Request Property Identification</button></div>
+ <label class="check"><input type="checkbox" data-bind="notify" ${S.notify?'checked':''}><span>Tell me by WhatsApp when this village is added. I agree to be contacted about it.</span></label><button class="btn sec" data-go="home" data-reset="1">Search another village</button></div></div></div>${footer()}`;
+function crumbs(full){const p=['Telangana',S.district||'Rangareddy',S.mandal||'Serilingampally',vName()];return `<nav class="crumbs" aria-label="Breadcrumb"><button data-go="home">Telangana</button> › ${ESC(p[1])} › ${ESC(p[2])} › ${ESC(p[3])}${full?' › <b style="color:#0F172A">Survey '+ESC(pk())+'</b>':''}</nav>`}
+function checks(k){return risks(k).map(r=>`<div class="rk"><div class="sp"><b style="font-size:15px">${r.name}</b><div style="font-size:14px">${r.txt}</div><div class="hint">${r.src}</div></div><div><span class="chip ${CHIP[r.st][1]}">${CHIP[r.st][0]}</span></div></div>`).join('')}
+V.parcel=()=>{const k=pk();const e=extent(k);const open=S.drawer&&innerWidth>1100;
+ return `${header()}<div class="wrap pagew">${crumbs(true)}
+ <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 14px"><h1 style="margin:0;font-size:32px;flex:1;min-width:240px">Survey ${ESC(k)}, ${ESC(vName())}</h1><button class="btn sec sm" data-act="share">${ic('share',16)} Share</button><button class="btn sec sm" data-act="pdf">${ic('download',16)} Download PDF</button></div>
+ <div class="pg ${open?'open':''}"><div>${mapBox(open?'460px':'440px',{sel:k,mode:S.mapMode,tap:true,pin:true,extra:`<div class="mapbtn"><button class="${S.mapMode==='sat'?'on':''}" data-mm="sat">Satellite</button><button class="${S.mapMode==='street'?'on':''}" data-mm="street">Street</button></div>`})}
+ <div class="card" style="margin-top:16px"><div class="tiles"><div class="tile"><small>Extent</small><b>${e.label}</b></div><div class="tile"><small>Acres</small><b>${e.acres}</b></div><div class="tile"><small>Square yards</small><b>${e.sqyd}</b></div></div>
+ <div class="kv" style="margin-top:14px"><div><small>Village</small><b>${ESC(vName())}</b></div><div><small>Mandal and district</small><b>Serilingampally, Rangareddy</b></div><div><small>Hectares</small><b>${e.ha}</b></div><div><small>Map quality</small><span class="chip chip-q-${PARCELS[k].q}">${PARCELS[k].q}</span></div></div></div>
+ <div class="card"><h3 style="margin:0 0 4px;font-size:18px">What we checked</h3><div class="hint">Sample data, checked ${CHECK_DATE}</div>${checks(k)}<p class="hint" style="margin:10px 0 0">A "no match" means we found nothing in the data we hold on that date. It is not a clearance. <button class="lk" data-act="bhu">Check the Record of Rights on Bhu Bharati</button></p></div>
+ <div class="card"><h3 style="margin:0 0 4px;font-size:18px">Questions</h3><div class="acc">${[['Is this a legal survey?','No. The outline is an indicative reference from state map data. Only a licensed surveyor on the ground can fix a boundary.'],['Where does the data come from?','Village maps and records released by the state, plus lists such as Section 22-A and lake notifications, each with its date. Every flag shows its source.'],['Why can a map be marked Low quality?','Some village maps were digitised from old sheets and may not line up with satellite imagery. We say so instead of hiding it.']].map((q,i)=>`<button data-acc="${i}" aria-expanded="${S.acc===i}">${q[0]}<span>${S.acc===i?'−':'+'}</span></button>${S.acc===i?`<p>${q[1]}</p>`:''}`).join('')}</div></div></div>
+ <aside class="side"><div class="card"><h3 style="margin:0 0 4px;font-size:19px">Need this plot checked on the ground?</h3><p class="hint" style="margin:0 0 10px">A named manager calls within 30 minutes. No payment is due before the call.</p>
+ ${SERVICES.map(s=>`<div class="mini"><span class="ico">${ic(s.ic,20)}</span><div style="flex:1"><b>${s.n}</b><div class="hint">${s.price} · ${s.time}</div></div></div>`).join('')}
+ <button class="btn block" style="margin-top:14px" data-act="opendrawer">Choose services</button></div></aside></div></div>${footer()}${S.drawer?drawer():''}`};
+function drawer(){const s=SV[S.dview];const sheet=innerWidth<=1100;return `${sheet?'<div class="back" data-act="closedrawer"></div>':''}<aside class="drawer" role="dialog" aria-label="Land Gasti services">${S.dview==='list'?drawerList():drawerDetail(s)}</aside>`}
+function drawerList(){const k=pk();const n=selCount();return `<div class="dh"><h2>Services for Survey ${ESC(k)}<div class="hint" style="font-weight:400">${ESC(vName())} · ${extent(k).label}</div></h2><button class="ib" data-act="closedrawer" aria-label="Close">${ic('x',22)}</button></div>
+<div class="db"><div class="card" style="padding:14px"><div class="kv"><div><small>Extent</small><b>${extent(k).label}</b></div><div><small>Map quality</small><span class="chip chip-q-${PARCELS[k].q}">${PARCELS[k].q}</span></div></div>
+${risks(k).map(r=>`<div class="rk" style="padding:8px 0"><div class="sp" style="font-size:13px"><b>${r.name}</b></div><span class="chip ${CHIP[r.st][1]}">${CHIP[r.st][0]}</span></div>`).join('')}</div>
+<h4 class="s">Choose one or more</h4>${SERVICES.map(s=>`<div class="sv ${S.sel[s.k]?'on':''}"><div class="ico">${ic(s.ic,20)}</div><div class="t"><h3>${s.n}</h3><p>${s.blurb}</p><div class="m">${s.price} · ${s.time}</div><button class="lk" data-dv="${s.k}">Details ${ic('chev',12)}</button></div><input type="checkbox" aria-label="Select ${s.n}" data-sel="${s.k}" ${S.sel[s.k]?'checked':''}></div>`).join('')}</div>
+<div class="df"><div style="display:flex;align-items:center;gap:10px;margin-bottom:8px"><b>${n} selected</b><span class="hint">${n?selNames().join(', '):'Tick one or more services'}</span></div><button class="btn block" ${n?'':'disabled'} data-act="req">Request callback</button><div class="hint" style="text-align:center;margin-top:6px">No payment is due before the call. Price and scope are agreed in writing first.</div></div>`}
+function drawerDetail(s){const on=!!S.sel[s.k];const nd=Object.keys(S.docs).filter(x=>S.docs[x]).length;let extra='';
+ if(s.k==='documents')extra=`<h4 class="s">Tick the documents you need</h4>${DOCS.map(([k,n,t])=>`<label class="sv ${S.docs[k]?'on':''}" style="align-items:center;cursor:pointer"><div class="t"><h3 style="font-size:14px">${n}</h3><div class="m" style="font-weight:400">${t} · Rs [price]</div></div><input type="checkbox" data-doc="${k}" ${S.docs[k]?'checked':''}></label>`).join('')}<div class="hint">Government fee and our fee show as separate lines on your quote.</div>`;
+ if(s.k==='monitoring')extra=`<h4 class="s">Choose a plan</h4>${[['watch','Digital Watch','Alerts on 22-A listing, record changes and new registrations','From Rs [price] a month'],['patrol','Ground Patrol','Scheduled geo-tagged visits, monthly or quarterly','Quote by visit schedule']].map(([k,n,d,p])=>`<label class="sv ${S.tier===k?'on':''}" style="align-items:center;cursor:pointer"><div class="t"><h3>${n}</h3><p>${d}</p><div class="m">${p}</div></div><input type="radio" name="tier" data-tier="${k}" ${S.tier===k?'checked':''}></label>`).join('')}<div class="sv" style="border-left:4px solid var(--amb)"><div class="t"><b style="font-size:13px">A sample alert · Flagged</b><p style="margin:2px 0">A new entry was found on the public record for Survey ${ESC(pk())}.</p><div class="hint">Source: Bhu Bharati record view · dated on every alert (sample)</div></div></div>`;
+ if(s.k==='diligence')extra=`<div class="sv" style="background:#FEF3C7;border-color:#FDE68A"><div class="t"><b style="font-size:13px">An independent advocate does the legal work</b><p style="color:#92400E;margin:2px 0">You engage the advocate under their own engagement letter. Land Gasti coordinates and does not give legal advice.</p></div></div>`;
+ return `<div class="dh"><button class="ib" data-act="dback" aria-label="Back to services">${ic('back',22)}</button><h2>${s.n}<div class="hint" style="font-weight:400">Survey ${ESC(pk())}, ${ESC(vName())}</div></h2><button class="ib" data-act="closedrawer" aria-label="Close">${ic('x',22)}</button></div>
+ <div class="db"><div class="card" style="background:var(--gbg);border-color:#A7F3D0;padding:14px;display:flex;gap:12px;align-items:center"><span style="color:var(--g)">${ic(s.ic,26)}</span><div><b>${s.price}</b><div class="hint">${s.time}${s.mode==='quote'?' · quote agreed on the call':''}</div></div></div>
+ <h4 class="s">What you get</h4><ul class="tl">${s.get.map(x=>`<li>${x}</li>`).join('')}</ul>${extra}
+ <h4 class="s">How it works</h4>${s.how.map((x,i)=>`<div style="display:flex;gap:10px;margin:8px 0;font-size:14px"><span class="dot" style="background:var(--g);border-color:var(--g);font-size:12px;font-weight:700">${i+1}</span><span>${x}</span></div>`).join('')}
+ <h4 class="s">What we need from you</h4><ul class="tl">${s.need.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h4 class="s">Questions</h4><div class="acc">${s.faq.map((q,i)=>`<button data-acc="${i}" aria-expanded="${S.acc===i}">${q[0]}<span>${S.acc===i?'−':'+'}</span></button>${S.acc===i?`<p>${q[1]}</p>`:''}`).join('')}</div></div>
+ <div class="df" style="display:flex;gap:10px"><button class="btn sec" style="flex:1" data-dadd="${s.k}">${on?'Added':'Add to request'}</button><button class="btn" style="flex:1.2" data-dreq="${s.k}" ${s.k==='documents'&&!nd?'disabled':''}>Request callback</button></div>`}
+function requestModal(){const f=S.form,e=f.err;const names=selNames().join(', ')||'Property Identification';
+ const s1=`<div class="card" style="background:var(--gbg);border-color:#A7F3D0;padding:12px"><b>Survey ${ESC(pk())}, ${ESC(vName())}</b><div class="hint">${names}</div></div>
+ <h4 class="s">About the plot (optional)</h4><div class="g2"><div><label class="lbl" for="lay">Layout or venture</label><input class="in" id="lay" data-f="layout" value="${ESC(f.layout)}" placeholder="Silver Oak Layout"></div><div><label class="lbl" for="pl">Plot number</label><input class="in" id="pl" data-f="plot" value="${ESC(f.plot)}" placeholder="Plot 42"></div></div>
+ <label class="lbl">Boundary stones</label><div class="seg">${[['present','Present'],['missing','Missing or unsure'],['broken','Broken']].map(([v,t])=>`<label class="${f.stones===v?'on':''}"><input type="radio" name="st" data-f="stones" value="${v}" ${f.stones===v?'checked':''}>${t}</label>`).join('')}</div>
+ <label class="lbl" for="cn">On-site contact (landmark or neighbour)</label><input class="in" id="cn" data-f="cname" value="${ESC(f.cname)}" placeholder="Name and phone"><div class="hint" style="margin-top:4px">Only this contact is shared with field staff.</div>
+ <h4 class="s">Documents (optional)</h4>${f.file?`<div class="card" style="display:flex;gap:10px;align-items:center;padding:12px"><span style="color:var(--g)">${ic('doc',20)}</span><div style="flex:1"><b style="font-size:14px">sale_deed_plot42.pdf</b><div class="hint">PDF · 4.2 MB</div></div><button class="lk" data-act="rmfile">Remove</button></div>`:`<button class="btn sec block" data-act="addfile">${ic('plus',18)} Add sale deed, layout map or passbook</button><div class="hint" style="margin-top:4px">PDF or photo, up to 25 MB.</div>`}`;
+ const s2=`<h4 class="s" style="margin-top:0">When should we call?</h4><div class="seg">${Object.entries(winTxt).map(([v,t])=>`<label class="${f.win===v?'on':''}"><input type="radio" name="win" data-f="win" value="${v}" ${f.win===v?'checked':''}>${t}</label>`).join('')}</div><div class="hint" style="margin-top:6px">Monday to Saturday, 9 am to 6 pm. Later requests are called at 9 am the next working day.</div>
+ <h4 class="s">Language for the call</h4><div class="seg">${Object.entries(langTxt).map(([v,t])=>`<label class="${f.lang===v?'on':''}"><input type="radio" name="lang" data-f="lang" value="${v}" ${f.lang===v?'checked':''}>${t}</label>`).join('')}</div>
+ <label class="lbl" for="fn">Your full name</label><input class="in ${e.name?'bad':''}" id="fn" data-f="name" value="${ESC(f.name)}" placeholder="As on your ID" autocomplete="name">${e.name?`<div class="err">${e.name}</div>`:''}<div class="hint" style="margin-top:4px">Kept private from field staff.</div>`;
+ const s3=`<label class="lbl" for="mb">Mobile number</label><div style="display:flex;gap:8px"><input class="in ${e.mobile?'bad':''}" id="mb" data-f="mobile" value="${ESC(f.mobile)}" placeholder="+91 98490 12345" inputmode="tel" ${f.verified?'disabled':''}><button class="btn sec sm" style="flex:none;min-height:46px" data-act="sendotp" ${f.verified?'disabled':''}>${f.otpSent?'Resend':'Send OTP'}</button></div>${e.mobile?`<div class="err">${e.mobile}</div>`:''}
+ ${f.otpSent&&!f.verified?`<label class="lbl">6-digit code sent by SMS</label><div class="otp" id="otp">${[0,1,2,3,4,5].map(i=>`<input inputmode="numeric" maxlength="1" aria-label="Digit ${i+1}">`).join('')}</div><div class="hint">Prototype: type any six digits.</div><button class="btn sm" style="margin-top:8px" data-act="verify">Verify</button>${e.otp?`<div class="err">${e.otp}</div>`:''}`:''}
+ ${f.verified?`<div class="chip chip-none" style="margin:10px 0">${ic('check',14)} Number verified</div>`:''}
+ <h4 class="s">Before we call</h4>
+ <label class="check"><input type="checkbox" data-c="c1" ${f.c1?'checked':''}><span>I understand the map is an indicative reference and that only a physical survey can establish a legal boundary.</span></label>
+ <label class="check"><input type="checkbox" data-c="c2" ${f.c2?'checked':''}><span>I agree to be called about this request and to receive WhatsApp updates on this number. See the privacy notice.</span></label>
+ ${f.file?`<label class="check"><input type="checkbox" data-c="c3" ${f.c3?'checked':''}><span>I agree that Land Gasti may handle the documents I attach for this request only.</span></label>`:''}${e.cons?`<div class="err">${e.cons}</div>`:''}`;
+ return `<div class="modal" role="dialog" aria-modal="true" aria-label="Request a callback"><div class="mbox"><div class="mh"><h2>Request a callback</h2><span class="hint">Step ${f.step} of 3</span><button class="ib" data-act="closemodal" aria-label="Close">${ic('x',22)}</button></div><div class="mb"><div class="steps">${[1,2,3].map(i=>`<i class="${i<=f.step?'on':''}"></i>`).join('')}</div>${f.step===1?s1:f.step===2?s2:s3}</div>
+ <div class="mf">${f.step>1?'<button class="btn sec" data-act="fprev">Back</button>':''}<button class="btn" data-act="${f.step<3?'fnext':'submit'}">${f.step<3?'Continue':'Submit and get a callback'}</button></div></div></div>`}
+function signinModal(){return `<div class="modal" role="dialog" aria-modal="true" aria-label="Sign in"><div class="mbox" style="max-width:440px"><div class="mh"><h2>Sign in</h2><button class="ib" data-act="closemodal" aria-label="Close">${ic('x',22)}</button></div><div class="mb"><p class="hint" style="margin:0">Use the mobile number you gave us. No passwords.</p>
+ <label class="lbl" for="sm">Mobile number</label><div style="display:flex;gap:8px"><input class="in" id="sm" data-f="mobile" value="${ESC(S.form.mobile)}" placeholder="+91 98490 12345" inputmode="tel"><button class="btn sec sm" style="flex:none;min-height:46px" data-act="signsend">${S.signOtp?'Resend':'Send OTP'}</button></div>
+ ${S.signOtp?`<label class="lbl">6-digit code</label><div class="otp" id="otp">${[0,1,2,3,4,5].map(i=>`<input inputmode="numeric" maxlength="1" aria-label="Digit ${i+1}">`).join('')}</div><div class="hint">Prototype: type any six digits.</div><button class="btn block" style="margin-top:12px" data-act="signverify">Verify and continue</button>`:''}
+ <p class="hint" style="margin-top:14px">In month 1 the website has no account area. After you sign in, the account dashboard shown here is a preview of months 3 to 4; orders are tracked in the app and on WhatsApp.</p></div></div></div>`}
+V.confirm=()=>{const o=S.order||{num:'LG-INQ-000123',svcs:['Survey'],win:'30',lang:'te',parcel:'36/A'};return `${header()}<div class="wrap" style="max-width:760px;padding-top:36px"><div style="text-align:center"><div class="tick">${ic('check',38)}</div><h1 style="margin:0 0 4px;font-size:32px">Request received</h1><div class="hint">Inquiry <b>${o.num}</b></div></div>
+ <p style="text-align:center;font-size:17px;margin:14px 0">Our Customer Care team will call you within <b>30 minutes</b> during working hours, Monday to Saturday, 9:00 am to 6:00 pm.</p>
+ <div class="card" style="text-align:center;background:var(--gbg);border-color:#A7F3D0"><div class="hint">Callback due in</div><div id="cd" style="font-size:42px;font-weight:800;color:var(--g);font-variant-numeric:tabular-nums">30:00</div></div>
+ <div class="card"><div class="kv"><div><small>Services</small><b>${o.svcs.join(', ')}</b></div><div><small>Parcel</small><b>Survey ${ESC(o.parcel)}, ${ESC(vName())}</b></div><div><small>Call window</small><b>${winTxt[o.win]}</b></div><div><small>Language</small><b>${langTxt[o.lang]}</b></div></div></div>
+ <div class="card"><b>On the call we will</b><ul class="tl"><li>Confirm the plot, access road and boundary stones</li><li>Agree the scope and give you a fixed price</li><li>Send the payment link on WhatsApp only after you agree</li></ul><div class="hint">Submitted after 6:00 pm or on Sunday? We call at 9:00 am on the next working day and send a WhatsApp message now.</div></div>
+ <div class="card" style="display:flex;gap:14px;align-items:center"><span style="color:var(--g)">${ic('phone',30)}</span><div style="flex:1"><b>Track this request</b><div class="hint">In month 1, follow your order in the Land Gasti app (Orders tab) and by WhatsApp from your manager. A web dashboard comes later.</div></div></div>
+ <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><button class="btn" data-act="addsvc">Add another service</button><button class="btn sec" data-go="home" data-reset="1">Search another survey number</button><button class="btn ghost" data-act="cal">Add to calendar</button></div></div>${footer()}`};
+V.dash=()=>{const o=S.order||{num:'LG-ORD-000087',svcs:['Survey'],parcel:'36/A'};const st=S.dashStage==null?2:S.dashStage;
+ const D5=[['Request received',STAGES[1][1]],['Quote and payment',STAGES[3][1]],['Field work',STAGES[5][1]],['Quality check',STAGES[6][1]],['Delivered',STAGES[7][1]]];
+ return `${header()}<div class="wrap" style="padding-top:30px"><div class="prev" style="padding:22px"><span class="prevtag">MONTHS 3 TO 4 PREVIEW</span><div style="display:grid;grid-template-columns:35% 1fr;gap:22px" class="pg"><div><h3 style="margin:0 0 10px">Your properties</h3>${[['36/A','Gopanpally','Survey in progress','chip-flag'],['112','Kollur','Saved only','chip-na'],['8/2','Shamirpet','Documents ready','chip-none']].map(([k,v,s,c],i)=>`<div class="card" style="display:flex;gap:10px;align-items:center;padding:12px;${i===0?'border-color:var(--g);background:var(--gbg)':''}"><div style="width:48px;height:48px;border-radius:10px;overflow:hidden;flex:none">${mapSVG({sel:k==='36/A'?k:null})}</div><div style="flex:1"><b>Sy ${k}, ${v}</b></div><span class="chip ${c}">${s}</span></div>`).join('')}</div>
+ <div><div class="card"><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1"><b style="font-size:18px">Order ${o.num}</b><div class="hint">${o.svcs.join(', ')} · Survey ${ESC(o.parcel)}, Gopanpally</div></div><span class="chip chip-none">${D5[st][0]}</span></div>
+ <div style="display:flex;gap:10px;align-items:center;margin:14px 0;padding:12px;background:var(--soft);border-radius:12px"><div style="width:42px;height:42px;border-radius:50%;background:var(--gbg);color:var(--g);display:grid;place-items:center;font-weight:800">AR</div><div style="flex:1"><b>Anitha R.</b><div class="hint">Your Land Gasti manager</div></div><button class="btn sec sm" data-act="wam">${ic('chat',16)} Message my manager</button></div>
+ ${D5.map((s,i)=>`<div class="stp ${i<st?'done':i===st?'cur':'todo'}"><div class="dot">${i<st?ic('check',14):''}</div><div><b>${s[0]}</b><span>${i<=st?s[1]:''}</span></div></div>`).join('')}
+ ${st>=2?`<h4 class="s">Proof from your plot</h4><div class="photos"><div></div><div></div><div></div></div>`:''}${st>=4?`<h4 class="s">Vault downloads</h4>${['Findings note, PDF','Geo-tagged photos and video, ZIP','GST invoice, PDF'].map(f=>`<div style="display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)"><span style="color:var(--g)">${ic('doc',20)}</span><b style="flex:1;font-size:14px">${f}</b><button class="btn sm sec" data-act="dl">${ic('download',16)} Download</button></div>`).join('')}`:''}
+ ${st<4?`<button class="btn sec sm" style="margin-top:8px;border-style:dashed" data-act="dadv">Prototype: move order forward</button>`:''}</div></div></div></div></div>${footer()}`};
+/* ---------- render ---------- */
+function render(){
+ const y=window.scrollY;const same=document.body.dataset.v===S.view;
+ if(cd&&S.view!=='confirm'){clearInterval(cd);cd=null}
+ $('#app').innerHTML=(V[S.view]||V.home)()+(S.modal==='req'?requestModal():'')+(S.modal==='signin'?signinModal():'');
+ document.body.dataset.v=S.view;document.body.classList.toggle('opened',S.drawer&&S.view==='parcel'&&innerWidth>1100);
+ if(same)window.scrollTo(0,y);
+ if(S.view==='confirm'&&!cd){let t=1800;cd=setInterval(()=>{t--;const e=document.getElementById('cd');if(!e){clearInterval(cd);cd=null;return}e.textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')},1000)}
+ gbar();
+}
+function curKey(){if(S.modal==='req')return'request';if(S.view==='parcel'&&S.drawer)return'drawer';return S.view}
+function gbar(){const k=curKey();const n=NOTES[k];const gb=$('#gb');
+ gb.innerHTML=`<div class="r1"><span class="tagp">PROTOTYPE</span><span>Website · month 1 · sample data</span><span class="sepb"></span>${JUMP.map(([c,l])=>`<button data-jump="${c}" class="${c===k?'cur':''} ${c==='dash'?'later':''}">${l}</button>`).join('')}<span class="sepb"></span><button data-act2="restart">Restart</button><button data-act2="notes">${S.note?'Hide notes':'Show notes'}</button></div>
+ ${S.note?`<div class="r2"><b>${n[0]} · ${n[1]}</b><span class="tg ${n[5]?'':'later'}">${n[5]?'Month 1':'Months 3 to 4'}</span> <b>What you see:</b> ${n[2]} <b>Next:</b> ${n[3]} <b>Why:</b> ${n[4]}</div>`:''}`;
+ document.documentElement.style.setProperty('--rb',gb.offsetHeight+'px')}
+function jump(c){S.modal=null;S.drawer=false;S.dview='list';S.acc=-1;
+ const ok=S.village&&GEO[S.district]&&GEO[S.district][S.mandal]&&GEO[S.district][S.mandal][S.village]&&GEO[S.district][S.mandal][S.village].mapped;
+ if(['pick','parcel','drawer','request','confirm'].includes(c)&&!ok){S.district='Rangareddy';S.mandal='Serilingampally';S.village='Gopanpally';S.survey='36';S.parcel=null}
+ if(c==='pick'){S.parcel=null;S.list=['36','36/A','36/AA'];S.survey='36';S.view='pick'}
+ else if(c==='na'){S.district='Rangareddy';S.mandal='Serilingampally';S.village='Kollur';S.survey='112';S.view='na'}
+ else if(c==='parcel'){S.parcel=S.parcel||'36/A';S.view='parcel'}
+ else if(c==='drawer'){S.parcel=S.parcel||'36/A';S.view='parcel';S.drawer=true}
+ else if(c==='request'){S.parcel=S.parcel||'36/A';S.view='parcel';if(!selCount())S.sel.survey=true;S.modal='req';S.form.step=1;S.form.err={}}
+ else if(c==='confirm'){S.parcel=S.parcel||'36/A';if(!S.order)S.order=mkOrder();S.view='confirm'}
+ else S.view=c==='dash'?'dash':'home';
+ render();window.scrollTo(0,0)}
+function mkOrder(){const sv=selNames();return{num:'LG-INQ-000123',svcs:sv.length?sv:['Survey'],win:S.form.win,lang:S.form.lang,parcel:pk(),stage:1}}
+function go(v){S.view=v;S.drawer=false;S.dview='list';S.modal=null;S.acc=-1;render();window.scrollTo(0,0)}
+function find(){S.err='';if(!S.village||!S.survey){S.err='Choose a district, mandal, village and survey number.';render();return}
+ if(!GEO[S.district][S.mandal][S.village].mapped){go('na');return}
+ const k=S.survey;const base=k.split('/')[0];S.list=Object.keys(PARCELS).filter(x=>x.split('/')[0]===base).sort((a,b)=>a===k?-1:b===k?1:a.localeCompare(b));
+ if(k.includes('/')||S.list.length===1){S.parcel=k;go('parcel');return}S.parcel=null;go('pick')}
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const t=e.target;const el=s=>t.closest(s);let n;
+ if(n=el('[data-jump]')){jump(n.dataset.jump);return}
+ if(n=el('[data-act2]')){if(n.dataset.act2==='restart'){S=fresh();render();window.scrollTo(0,0)}else{S.note=!S.note;gbar()}return}
+ if(n=el('[data-reset]')){S.village='';S.survey='';S.district='';S.mandal=''}
+ if(n=el('[data-go]')){go(n.dataset.go);return}
+ if(n=el('[data-scroll]')){if(S.view!=='home'){S.view='home';render()}const x=document.getElementById(n.dataset.scroll);if(x)window.scrollTo({top:x.getBoundingClientRect().top+scrollY-(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--rb'))||0)-8,behavior:'smooth'});return}
+ if(n=el('[data-tabx]')){S.tab=n.dataset.tabx;S.err='';render();return}
+ if(n=el('[data-try]')){const k=n.dataset.try;S.tab='rec';S.district='Rangareddy';S.mandal='Serilingampally';S.village=k==='kol'?'Kollur':'Gopanpally';S.survey=k==='kol'?'112':k==='gopA'?'36/A':'36';find();return}
+ if(n=el('[data-pick]')){S.parcel=n.dataset.pick;go('parcel');return}
+ if(n=el('[data-mm]')){S.mapMode=n.dataset.mm;render();return}
+ if(n=el('.parcel.tap')){const k=n.dataset.parcel;if(S.view==='pick'){if(S.list.includes(k)){S.parcel=k;render()}}else if(S.view==='parcel'){S.parcel=k;render()}return}
+ if(n=el('[data-acc]')){const i=+n.dataset.acc;S.acc=S.acc===i?-1:i;render();return}
+ if(n=el('[data-sel]')){S.sel[n.dataset.sel]=n.checked;render();return}
+ if(n=el('[data-dv]')){S.dview=n.dataset.dv;S.acc=-1;render();return}
+ if(n=el('[data-dadd]')){const k=n.dataset.dadd;S.sel[k]=!S.sel[k];render();toast(S.sel[k]?'Added to your request':'Removed');return}
+ if(n=el('[data-dreq]')){S.sel[n.dataset.dreq]=true;openReq();return}
+ if(n=el('[data-doc]')){S.docs[n.dataset.doc]=n.checked;render();return}
+ if(n=el('[data-tier]')){S.tier=n.dataset.tier;render();return}
+ if(n=el('[data-c]')){S.form[n.dataset.c]=n.checked;if(S.form.err.cons){S.form.err.cons='';render()}return}
+ if(n=el('[data-act]')){act(n.dataset.act);return}
+});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.dataset.bind){const k=t.dataset.bind;if(k==='notify'){S.notify=t.checked;toast(t.checked?'We will message you when the village is added (sample)':'Notification off');return}
+  S[k]=t.value;if(k==='district'){S.mandal='';S.village='';S.survey=''}if(k==='mandal'){S.village='';S.survey=''}if(k==='village'){S.survey=''}S.err='';render()}
+ if(t.dataset.f){S.form[t.dataset.f]=t.value;if(t.type==='radio')render()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.f&&t.type!=='radio')S.form[t.dataset.f]=t.value;
+ const box=t.closest('#otp');if(box){const ins=[...box.querySelectorAll('input')];t.value=t.value.replace(/\D/g,'');const i=ins.indexOf(t);if(t.value&&ins[i+1])ins[i+1].focus();S.form.otp=ins.map(x=>x.value).join('')}
+ if(t.id==='ad')S.addr=t.value});
+document.addEventListener('keydown',e=>{const t=e.target;const box=t.closest&&t.closest('#otp');if(box&&e.key==='Backspace'&&!t.value){const ins=[...box.querySelectorAll('input')];const i=ins.indexOf(t);if(ins[i-1])ins[i-1].focus()}
+ if(e.key==='Escape'){if(S.modal){S.modal=null;render()}else if(S.drawer){S.drawer=false;S.dview='list';render()}}});
+document.addEventListener('submit',e=>{if(e.target.dataset.form==='addr'){e.preventDefault();const q=(S.addr||'').toLowerCase().trim();
+ if(!q){toast('Type an address, colony or paste a Maps link');return}
+ S.district='Rangareddy';S.mandal='Serilingampally';
+ if(q.includes('gopanpally')||q.includes('gachibowli')||q.includes('maps')){S.village='Gopanpally';S.survey='36';S.list=['36','36/A','36/AA'];S.parcel=null;go('pick')}
+ else{S.village=q.includes('kollur')?'Kollur':S.addr;S.survey=q.includes('kollur')?'112':'';go('na')}}});
+function openReq(){S.modal='req';S.form.step=1;S.form.err={};render()}
+function act(a){const f=S.form;
+ switch(a){
+  case'find':find();break;
+  case'opendrawer':S.drawer=true;S.dview='list';render();break;
+  case'closedrawer':S.drawer=false;S.dview='list';render();break;
+  case'dback':S.dview='list';S.acc=-1;render();break;
+  case'req':openReq();break;
+  case'identify':S.sel={identification:true};S.drawer=false;S.view=S.view==='na'||S.view==='pick'?S.view:'parcel';if(!S.parcel)S.parcel=S.list[0]||'36/A';openReq();break;
+  case'closemodal':S.modal=null;render();break;
+  case'addfile':f.file=true;render();break;
+  case'rmfile':f.file=false;f.c3=false;render();break;
+  case'fnext':f.err={};if(f.step===2&&!f.name.trim()){f.err.name='Enter your full name';render();return}f.step++;render();break;
+  case'fprev':f.step--;f.err={};render();break;
+  case'sendotp':{f.err={};const d=(f.mobile||'').replace(/\D/g,'');if(d.length<10){f.err.mobile='Enter a 10-digit mobile number';render();return}f.otpSent=true;render();toast('OTP sent by SMS (prototype: any six digits work)');break}
+  case'verify':if((f.otp||'').length<6){f.err.otp='Enter all six digits';render();return}f.verified=true;f.err={};render();break;
+  case'submit':f.err={};if(!f.verified){f.err.mobile='Verify your mobile number first';render();return}if(!f.c1||!f.c2||(f.file&&!f.c3)){f.err.cons='Please tick each box above so we can call you.';render();return}
+   S.order=mkOrder();S.modal=null;S.drawer=false;go('confirm');break;
+  case'addsvc':S.drawer=true;S.dview='list';S.view='parcel';render();window.scrollTo(0,0);break;
+  case'signin':S.modal='signin';render();break;
+  case'signsend':{const d=(f.mobile||'').replace(/\D/g,'');if(d.length<10){toast('Enter a 10-digit mobile number');return}S.signOtp=true;render();break}
+  case'signverify':if((f.otp||'').length<6){toast('Enter all six digits');return}S.signedIn=true;S.modal=null;S.signOtp=false;go('dash');break;
+  case'dadv':S.dashStage=Math.min(4,(S.dashStage==null?2:S.dashStage)+1);render();break;
+  case'share':toast('Link copied: landgasti.example/p/gopanpally-36a (sample)');break;
+  case'pdf':toast('A one-page PDF of this parcel would download (prototype)');break;
+  case'bhu':toast('Opens the official Bhu Bharati site in a new tab');break;
+  case'villages':toast('A list of villages covered, with dates, opens here (prototype)');break;
+  case'help':toast('Help and Customer Care page (prototype)');break;
+  case'terms':toast('Terms, privacy notice and data sources open here (prototype)');break;
+  case'griev':toast('Grievance officer contact opens here (prototype)');break;
+  case'cal':toast('Calendar entry created (prototype)');break;
+  case'wam':toast('Opens WhatsApp with your manager (prototype)');break;
+  case'dl':toast('Secure link created. It works for 15 minutes.');break;
+ }}
+window.addEventListener('resize',()=>{render()});
+render();
+</script></body></html>

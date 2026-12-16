@@ -1,0 +1,416 @@
+{
+  "$comment": "Inputs for scripts/build.mjs. Component styles follow landgasti.com, with the standards fixes in guidelines/components.md. Colour values come from tokens/ only. Colours listed under components become the DESIGN.md colour set.",
+  "name": "Land Gasti",
+  "description": "Property monitoring and security, Hyderabad. Midnight Indigo leads, Vivid Crimson is rationed to one moment per view, Poppins throughout. Light theme in the values below; dark theme in modes.dark and the Colors section. Generated from tokens/ (W3C DTCG 2025.10) by scripts/build.mjs; edit the tokens, not this file.",
+  "typography": [
+    "display-lg",
+    "display-md",
+    "display-sm",
+    "headline-lg",
+    "headline-md",
+    "headline-sm",
+    "title-lg",
+    "title-md",
+    "title-sm",
+    "body-lg",
+    "body-md",
+    "body-sm",
+    "label-lg",
+    "label-md",
+    "label-sm",
+    "label-xs"
+  ],
+  "rounded": {
+    "none": "none",
+    "xs": "xs",
+    "sm": "sm",
+    "md": "md",
+    "lg": "lg",
+    "xl": "xl",
+    "full": "full"
+  },
+  "spacing": {
+    "0": "0",
+    "2": "2",
+    "4": "4",
+    "8": "8",
+    "12": "12",
+    "16": "16",
+    "20": "20",
+    "24": "24",
+    "32": "32",
+    "40": "40",
+    "48": "48",
+    "64": "64",
+    "80": "80",
+    "96": "96"
+  },
+  "components": {
+    "page": {
+      "backgroundColor": "background",
+      "textColor": "heading"
+    },
+    "section-alt": {
+      "backgroundColor": "background-alt",
+      "textColor": "text"
+    },
+    "panel-nested": {
+      "backgroundColor": "surface-2",
+      "textColor": "text-muted"
+    },
+    "eyebrow": {
+      "backgroundColor": "background",
+      "textColor": "text-muted",
+      "typography": "body-lg"
+    },
+    "link": {
+      "backgroundColor": "background",
+      "textColor": "heading",
+      "typography": "title-lg"
+    },
+    "link-hover": {
+      "backgroundColor": "background",
+      "textColor": "cta-text"
+    },
+    "button-primary": {
+      "backgroundColor": "cta",
+      "textColor": "on-cta",
+      "typography": "label-lg",
+      "rounded": "sm",
+      "padding": "12px"
+    },
+    "button-primary-hover": {
+      "backgroundColor": "cta-hover",
+      "textColor": "on-cta"
+    },
+    "button-pill": {
+      "backgroundColor": "cta",
+      "textColor": "on-cta",
+      "typography": "label-lg",
+      "rounded": "full",
+      "padding": "8px"
+    },
+    "button-indigo": {
+      "backgroundColor": "primary",
+      "textColor": "on-primary",
+      "typography": "label-lg",
+      "rounded": "sm",
+      "padding": "12px"
+    },
+    "button-secondary": {
+      "backgroundColor": "surface",
+      "textColor": "heading",
+      "borderColor": "border-strong",
+      "typography": "label-lg",
+      "rounded": "sm",
+      "padding": "12px"
+    },
+    "button-disabled": {
+      "backgroundColor": "disabled-container",
+      "textColor": "disabled"
+    },
+    "input": {
+      "backgroundColor": "field",
+      "textColor": "heading",
+      "borderColor": "border-control",
+      "typography": "body-lg",
+      "rounded": "none",
+      "padding": "12px"
+    },
+    "input-focus": {
+      "backgroundColor": "field",
+      "textColor": "heading",
+      "borderColor": "primary"
+    },
+    "input-error-message": {
+      "backgroundColor": "background",
+      "textColor": "error",
+      "typography": "body-sm"
+    },
+    "label": {
+      "backgroundColor": "background",
+      "textColor": "heading",
+      "typography": "label-md"
+    },
+    "card-service": {
+      "backgroundColor": "surface",
+      "textColor": "text",
+      "rounded": "lg",
+      "padding": "32px"
+    },
+    "card-step": {
+      "backgroundColor": "surface",
+      "textColor": "text",
+      "rounded": "sm",
+      "padding": "20px"
+    },
+    "row-hover": {
+      "backgroundColor": "hover",
+      "textColor": "text"
+    },
+    "band": {
+      "backgroundColor": "band",
+      "textColor": "on-band"
+    },
+    "band-heading": {
+      "backgroundColor": "band",
+      "textColor": "on-band-strong",
+      "typography": "headline-sm"
+    },
+    "band-eyebrow": {
+      "backgroundColor": "band",
+      "textColor": "on-band-muted"
+    },
+    "badge-outline": {
+      "backgroundColor": "background",
+      "textColor": "heading",
+      "borderColor": "border-control",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "badge-alert": {
+      "backgroundColor": "cta",
+      "textColor": "on-cta",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "badge-success": {
+      "backgroundColor": "success-container",
+      "textColor": "success",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "badge-progress": {
+      "backgroundColor": "tint",
+      "textColor": "primary",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "badge-neutral": {
+      "backgroundColor": "neutral-container",
+      "textColor": "neutral",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "alert-error": {
+      "backgroundColor": "error-container",
+      "textColor": "text",
+      "rounded": "sm"
+    },
+    "logo": {
+      "backgroundColor": "background",
+      "textColor": "logo-wordmark"
+    },
+    "icon-disc": {
+      "backgroundColor": "logo-crimson",
+      "size": "64px",
+      "rounded": "full"
+    },
+    "divider": {
+      "backgroundColor": "border"
+    },
+    "focus-ring": {
+      "backgroundColor": "focus",
+      "width": "2px"
+    },
+    "focus-ring-on-band": {
+      "backgroundColor": "focus-on-band",
+      "width": "2px"
+    },
+    "select-menu": {
+      "backgroundColor": "surface-raised",
+      "textColor": "text",
+      "rounded": "xs"
+    },
+    "option-selected": {
+      "backgroundColor": "tint",
+      "textColor": "primary"
+    },
+    "checkbox-checked": {
+      "backgroundColor": "primary",
+      "textColor": "on-primary"
+    },
+    "switch-on": {
+      "backgroundColor": "primary",
+      "textColor": "on-primary"
+    },
+    "chip": {
+      "backgroundColor": "tint",
+      "textColor": "primary",
+      "rounded": "full"
+    },
+    "tab-selected": {
+      "backgroundColor": "background",
+      "textColor": "primary"
+    },
+    "sidebar": {
+      "backgroundColor": "surface",
+      "textColor": "text"
+    },
+    "sidebar-item-active": {
+      "backgroundColor": "tint",
+      "textColor": "primary"
+    },
+    "table-header": {
+      "backgroundColor": "surface-2",
+      "textColor": "heading"
+    },
+    "toast": {
+      "backgroundColor": "inverse-surface",
+      "textColor": "on-inverse-surface"
+    },
+    "toast-action": {
+      "backgroundColor": "inverse-surface",
+      "textColor": "inverse-primary"
+    },
+    "dialog": {
+      "backgroundColor": "surface",
+      "textColor": "text",
+      "rounded": "md",
+      "padding": "24px"
+    },
+    "alert-info": {
+      "backgroundColor": "info-container",
+      "textColor": "info",
+      "rounded": "sm"
+    },
+    "alert-success": {
+      "backgroundColor": "success-container",
+      "textColor": "success"
+    },
+    "skeleton": {
+      "backgroundColor": "skeleton",
+      "textColor": "heading"
+    },
+    "tab-bar": {
+      "backgroundColor": "surface",
+      "textColor": "text-muted"
+    },
+    "tab-bar-active": {
+      "backgroundColor": "tint",
+      "textColor": "primary"
+    },
+    "bottom-sheet": {
+      "backgroundColor": "surface",
+      "textColor": "text",
+      "rounded": "xl"
+    },
+    "fab": {
+      "backgroundColor": "cta",
+      "textColor": "on-cta",
+      "rounded": "lg"
+    },
+    "calendar-today": {
+      "backgroundColor": "primary",
+      "textColor": "on-primary"
+    },
+    "alert-warning": {
+      "backgroundColor": "warning-container",
+      "textColor": "warning",
+      "rounded": "sm"
+    },
+    "badge-warning": {
+      "backgroundColor": "warning-container",
+      "textColor": "warning",
+      "typography": "label-md",
+      "rounded": "full"
+    },
+    "row-pressed": {
+      "backgroundColor": "pressed",
+      "textColor": "text"
+    },
+    "row-selected": {
+      "backgroundColor": "selected",
+      "textColor": "heading"
+    },
+    "menu": {
+      "backgroundColor": "surface-raised",
+      "textColor": "text",
+      "rounded": "xs"
+    },
+    "tab-bar-label": {
+      "backgroundColor": "surface",
+      "textColor": "text-muted",
+      "typography": "label-sm"
+    }
+  },
+  "darkTable": [
+    [
+      "background / surface",
+      [
+        "background",
+        "surface"
+      ],
+      "Near-black, not pure black; depth from lighter greys"
+    ],
+    [
+      "heading / text / text-muted",
+      [
+        "heading",
+        "text",
+        "text-muted"
+      ],
+      "Off-white, not pure white"
+    ],
+    [
+      "primary",
+      [
+        "primary"
+      ],
+      "Midnight Indigo is only 1.2:1 on #121212"
+    ],
+    [
+      "cta-text / error / focus",
+      [
+        "cta-text",
+        "error",
+        "focus"
+      ],
+      "#DC1E21 is only 3.8:1 on #121212"
+    ],
+    [
+      "success / success-container",
+      [
+        "success",
+        "success-container"
+      ],
+      "Lighter teal-green on a dark green ground"
+    ],
+    [
+      "warning / warning-container",
+      [
+        "warning",
+        "warning-container"
+      ],
+      "Light amber text on a dark brown ground"
+    ],
+    [
+      "surface-raised",
+      [
+        "surface-raised"
+      ],
+      "Menus, dialogs and sheets sit on a lighter grey, because shadows barely show"
+    ],
+    [
+      "band",
+      [
+        "band"
+      ],
+      "Brand bands stay Midnight Indigo"
+    ],
+    [
+      "logo-wordmark (logo letters)",
+      [
+        "logo-wordmark"
+      ],
+      "Dark-mode logo: indigo letters would be 1.2:1; tile and G unchanged"
+    ],
+    [
+      "cta (button fill)",
+      [
+        "cta"
+      ],
+      "White label keeps 4.94:1"
+    ]
+  ]
+}

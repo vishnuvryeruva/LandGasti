@@ -1,0 +1,196 @@
+[
+  {
+    "name": "gallery-desktop",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "gallery",
+        "x": 80,
+        "y": 0,
+        "width": 1280,
+        "height": 2618.0625,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "scrollHeight": 2618,
+        "clientHeight": 2618
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "gallery-mobile",
+    "viewport": 390,
+    "documentWidth": 390,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "gallery",
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 3938.03125,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 3938,
+        "clientHeight": 3938
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "letterhead",
+    "viewport": 1280,
+    "documentWidth": 1280,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "paper",
+        "x": 243.15625,
+        "y": 68,
+        "width": 793.6875,
+        "height": 1122.515625,
+        "scrollWidth": 794,
+        "clientWidth": 794,
+        "scrollHeight": 1123,
+        "clientHeight": 1123
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "pdfPages": 1,
+    "errors": []
+  },
+  {
+    "name": "property-report",
+    "viewport": 1280,
+    "documentWidth": 1280,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "paper property-report",
+        "x": 243.15625,
+        "y": 68,
+        "width": 793.6875,
+        "height": 1122.515625,
+        "scrollWidth": 794,
+        "clientWidth": 794,
+        "scrollHeight": 1123,
+        "clientHeight": 1123
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "pdfPages": 1,
+    "errors": []
+  },
+  {
+    "name": "email-desktop",
+    "viewport": 900,
+    "documentWidth": 900,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "email-mobile",
+    "viewport": 320,
+    "documentWidth": 320,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "email-mobile-375",
+    "viewport": 375,
+    "documentWidth": 375,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "email-600",
+    "viewport": 600,
+    "documentWidth": 600,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "signature-mobile",
+    "viewport": 320,
+    "documentWidth": 320,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [],
+    "overflowing": [],
+    "clipped": [],
+    "errors": []
+  },
+  {
+    "name": "presentation",
+    "viewport": 1360,
+    "documentWidth": 1360,
+    "fonts": "loaded",
+    "unfilled": [],
+    "missingImages": [],
+    "roots": [
+      {
+        "name": "slide",
+        "x": 40,
+        "y": 68,
+        "width": 1280,
+        "height": 720,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "scrollHeight": 720,
+        "clientHeight": 720
+      },
+      {
+        "name": "slide",
+        "x": 40,
+        "y": 820,
+        "width": 1280,
+        "height": 720,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "scrollHeight": 720,
+        "clientHeight": 720
+      }
+    ],
+    "overflowing": [],
+    "clipped": [],
+    "pdfPages": 2,
+    "errors": []
+  }
+]

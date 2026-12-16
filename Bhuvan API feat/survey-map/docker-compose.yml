@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: landgasti
+      POSTGRES_PASSWORD: landgasti
+      POSTGRES_DB: survey_map
+    ports:
+      - "5433:5432"
+    volumes:
+      - survey_pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U landgasti -d survey_map"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./api
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgresql://landgasti:landgasti@db:5432/survey_map
+      DATA_DIR: /data
+      CORS_ORIGINS: "*"
+    volumes:
+      - ./data:/data:ro
+      - ./web:/web:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  survey_pgdata:

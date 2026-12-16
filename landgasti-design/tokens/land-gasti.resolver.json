@@ -1,0 +1,53 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "Land Gasti",
+  "version": "2025.10",
+  "description": "Primitives and print first, then one theme modifier (light or dark).",
+  "sets": {
+    "primitives": {
+      "description": "Theme-independent values",
+      "sources": [
+        {
+          "$ref": "primitives.tokens.json"
+        }
+      ]
+    },
+    "print": {
+      "description": "Print colours (CMYK in $extensions) and print type sizes",
+      "sources": [
+        {
+          "$ref": "print.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "theme": {
+      "description": "Colour theme",
+      "contexts": {
+        "light": [
+          {
+            "$ref": "semantic.light.tokens.json"
+          }
+        ],
+        "dark": [
+          {
+            "$ref": "semantic.dark.tokens.json"
+          }
+        ]
+      },
+      "default": "light"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/primitives"
+    },
+    {
+      "$ref": "#/sets/print"
+    },
+    {
+      "$ref": "#/modifiers/theme"
+    }
+  ]
+}

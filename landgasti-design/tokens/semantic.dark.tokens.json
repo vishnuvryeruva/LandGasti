@@ -1,0 +1,444 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Land Gasti semantic tokens, dark theme. Same names in both themes; only values change.",
+  "color": {
+    "$type": "color",
+    "primary": {
+      "$value": "{palette.indigo.300}",
+      "$description": "Brand ink: interface details, indigo button fill, field focus border. Not the call-to-action colour."
+    },
+    "on-primary": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Text and icons on primary."
+    },
+    "cta": {
+      "$value": "{palette.crimson.600}",
+      "$description": "Call to action: the red fill that carries text (primary button, alert badge, FAB). White on it 4.94:1. Named cta, not accent, because iOS AccentColor and shadcn/ui accent mean other things."
+    },
+    "cta-hover": {
+      "$value": "{palette.crimson.700}",
+      "$description": "Hover and pressed cta (white 5.98:1)."
+    },
+    "on-cta": {
+      "$value": "{palette.white}",
+      "$description": "Text and icons on cta."
+    },
+    "logo-wordmark": {
+      "$value": "{palette.white}",
+      "$description": "Logo letters \"Land\" and \"asti\": Midnight Indigo in light, white in dark (the dark-mode logo). The tile and the crimson G never change."
+    },
+    "logo-crimson": {
+      "$value": "{palette.crimson.500}",
+      "$description": "Logo red: logo, map pins, icon discs only. White on it is 4.33:1, so no small text."
+    },
+    "background": {
+      "$value": "{palette.grey.900}",
+      "$description": "Page."
+    },
+    "background-alt": {
+      "$value": "{palette.grey.850}",
+      "$description": "Alternate sections."
+    },
+    "surface": {
+      "$value": "{palette.grey.800}",
+      "$description": "Cards, menus, panels."
+    },
+    "surface-2": {
+      "$value": "{palette.grey.750}",
+      "$description": "Nested panels, table headers, menus."
+    },
+    "surface-raised": {
+      "$value": "{palette.grey.750}",
+      "$description": "Elevation 2 and 3: menus, dialogs, sheets, popovers. In dark it is lighter than surface, because shadows barely show on near-black."
+    },
+    "field": {
+      "$value": "{palette.grey.900}",
+      "$description": "Input fill."
+    },
+    "hover": {
+      "$value": "{palette.grey.750}",
+      "$description": "Hover fill for rows, list items, menu items and ghost buttons."
+    },
+    "pressed": {
+      "$value": "{palette.grey.700}",
+      "$description": "Pressed (active) fill for the same items; on touch screens this is the only feedback state."
+    },
+    "selected": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Selected rows, options, list items and calendar ranges (same value as tint)."
+    },
+    "band": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Brand bands and footer; Midnight Indigo in both themes."
+    },
+    "on-band-strong": {
+      "$value": "{palette.white}",
+      "$description": "Headings, icons and the white button on band (15.7:1)."
+    },
+    "on-band": {
+      "$value": "{palette.slate.200}",
+      "$description": "Body text on band (12.1:1)."
+    },
+    "on-band-muted": {
+      "$value": "{palette.slate.300}",
+      "$description": "Secondary text on band (9.6:1)."
+    },
+    "heading": {
+      "$value": "{palette.grey.100}",
+      "$description": "Headings."
+    },
+    "text": {
+      "$value": "{palette.grey.300}",
+      "$description": "Body text."
+    },
+    "text-muted": {
+      "$value": "{palette.grey.400}",
+      "$description": "Secondary text, eyebrows, captions, placeholders."
+    },
+    "tint": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Indigo wash: in-progress badges, selected rows, secondary hover."
+    },
+    "border": {
+      "$value": "{palette.grey.700}",
+      "$description": "Hairlines and dividers. Decorative; never the only edge of a control."
+    },
+    "border-control": {
+      "$value": "{palette.grey.500}",
+      "$description": "Input, checkbox, radio and outline-badge borders (3:1+)."
+    },
+    "border-strong": {
+      "$value": "{palette.grey.200}",
+      "$description": "Secondary (outline) button border."
+    },
+    "focus": {
+      "$value": "{palette.indigo.300}",
+      "$description": "Focus ring on buttons, links, cards and fields: 2px, 2px offset. Indigo, never red, so focus is never mistaken for an error."
+    },
+    "focus-on-band": {
+      "$value": "{palette.white}",
+      "$description": "Focus ring on indigo bands (15.7:1)."
+    },
+    "cta-text": {
+      "$value": "{palette.crimson.400}",
+      "$description": "Red words that echo the call to action: link hover and hovered card title. Selected navigation uses primary."
+    },
+    "error": {
+      "$value": "{palette.crimson.400}",
+      "$description": "Error messages and the error field border."
+    },
+    "error-container": {
+      "$value": "{palette.crimson.950}",
+      "$description": "Attention panel ground."
+    },
+    "success": {
+      "$value": "{palette.green.400}",
+      "$description": "Success text, icons and edges."
+    },
+    "success-container": {
+      "$value": "{palette.green.950}",
+      "$description": "Success badge fill."
+    },
+    "warning": {
+      "$value": "{palette.amber.300}",
+      "$description": "Warning text and icons: needs attention soon (visit overdue, document expiring). Always with an icon or word."
+    },
+    "warning-container": {
+      "$value": "{palette.amber.950}",
+      "$description": "Warning badge and alert fill."
+    },
+    "info": {
+      "$value": "{palette.indigo.300}",
+      "$description": "Information text and icons (scheduled, for your information)."
+    },
+    "info-container": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Information alert fill."
+    },
+    "neutral": {
+      "$value": "{palette.grey.300}",
+      "$description": "Neutral badge text."
+    },
+    "neutral-container": {
+      "$value": "{palette.grey.700}",
+      "$description": "Neutral badge fill."
+    },
+    "disabled": {
+      "$value": "{palette.grey.400}",
+      "$description": "Disabled labels (kept readable)."
+    },
+    "disabled-container": {
+      "$value": "{palette.grey.750}",
+      "$description": "Disabled control fill."
+    },
+    "disabled-border": {
+      "$value": "{palette.grey.700}",
+      "$description": "Disabled field and outline-button border."
+    },
+    "rating": {
+      "$value": "{palette.amber.400}",
+      "$description": "Rating stars only, always beside the numeric rating. Not a warning colour."
+    },
+    "inverse-surface": {
+      "$value": "{palette.grey.100}",
+      "$description": "Toasts and snackbars: a dark bar in light mode, a light bar in dark mode (Material inverse surface)."
+    },
+    "on-inverse-surface": {
+      "$value": "{palette.grey.900}",
+      "$description": "Text on inverse-surface (13.4:1 light, 16.7:1 dark)."
+    },
+    "inverse-primary": {
+      "$value": "{palette.indigo.950}",
+      "$description": "Action text on a toast, such as Undo (9.8:1 light, 14.1:1 dark)."
+    },
+    "skeleton": {
+      "$value": "{palette.grey.700}",
+      "$description": "Loading placeholders. Decorative."
+    },
+    "chart-1": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3882,
+          0.5412,
+          0.8588
+        ],
+        "hex": "#638adb"
+      },
+      "$description": "Chart series 1 (indigo-blue). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.102,
+          0.6353,
+          0.5686
+        ],
+        "hex": "#1aa291"
+      },
+      "$description": "Chart series 2 (teal). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-3": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7647,
+          0.5176,
+          0.0
+        ],
+        "hex": "#c38400"
+      },
+      "$description": "Chart series 3 (amber). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-4": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.702,
+          0.3412,
+          0.6784
+        ],
+        "hex": "#b357ad"
+      },
+      "$description": "Chart series 4 (magenta). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-5": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7569,
+          0.3333,
+          0.1725
+        ],
+        "hex": "#c1552c"
+      },
+      "$description": "Chart series 5 (orange). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "scrim": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hex": "#000000",
+        "alpha": 0.6
+      },
+      "$description": "Dimmed overlay behind dialogs, bottom sheets and drawers."
+    },
+    "focus-halo": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6235,
+          0.6941,
+          0.902
+        ],
+        "hex": "#9fb1e6",
+        "alpha": 0.28
+      },
+      "$description": "Soft 4px halo outside a focused field's 2px primary border. Decorative."
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "$description": "Elevation shadows. Levels 1-3 for components; header and service-card are landgasti.com's own. In dark, depth comes mainly from lighter surfaces (surface, then surface-raised); shadows stay subtle.",
+    "1": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.4
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 2,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 8,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Level 1: cards, tiles, raised buttons."
+    },
+    "2": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.45
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Level 2: menus, dropdowns, popovers, sticky bars."
+    },
+    "3": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.5
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 8,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 24,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Level 3: dialogs, sheets, toasts, FAB."
+    },
+    "header": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.45
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 0,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 18,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Website header (landgasti.com)."
+    },
+    "service-card": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hex": "#000000",
+          "alpha": 0.5
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 5,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 90,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Wide soft shadow under service cards (landgasti.com)."
+    }
+  }
+}

@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "HELP-01",
+    "segment": "10",
+    "kind": "help",
+    "title": "How can we help?",
+    "subtitle": "Find a guide, reach the team, or get help with your property.",
+    "eyebrow": "HELP CENTER",
+    "fields": [
+      {
+        "label": "Search Help",
+        "value": "Try “add a property”",
+        "type": "text"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Getting started",
+        "body": "Account setup, service coverage and your first property.",
+        "icon": "home",
+        "to": "HELP-02"
+      },
+      {
+        "title": "Visits & reports",
+        "body": "Find dated observations and understand report updates.",
+        "icon": "report",
+        "to": "REPORT-01"
+      },
+      {
+        "title": "Documents & records",
+        "body": "Get help preparing and uploading requested records.",
+        "icon": "document",
+        "to": "DOC-01"
+      },
+      {
+        "title": "Managing your service",
+        "body": "Review your service, renewal options and account settings.",
+        "icon": "settings",
+        "to": "LIFE-01"
+      }
+    ],
+    "action": {
+      "label": "Browse getting-started guides",
+      "to": "HELP-02"
+    },
+    "secondary": [
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      },
+      {
+        "label": "All contact options",
+        "to": "HELP-07"
+      }
+    ],
+    "side": {
+      "title": "Support that fits your timezone",
+      "body": "Choose the channel that works for you, wherever you live.",
+      "bullets": [
+        "Guides for property owners abroad",
+        "A clear next step for every request",
+        "Your preferred timezone stays visible"
+      ]
+    }
+  },
+  {
+    "id": "HELP-02",
+    "segment": "10",
+    "kind": "list",
+    "title": "Getting started",
+    "subtitle": "A clear path from first enquiry to a property review.",
+    "eyebrow": "HELP / GETTING STARTED",
+    "cards": [
+      {
+        "title": "I live overseas. Where do I begin?",
+        "body": "Tell us about your property and how you would like to be contacted.",
+        "meta": "Getting started",
+        "to": "HELP-03"
+      },
+      {
+        "title": "Check service availability",
+        "body": "Share the location before preparing detailed records.",
+        "meta": "Coverage enquiry",
+        "to": "PUB-08"
+      },
+      {
+        "title": "Already a customer?",
+        "body": "Request access to your existing service records.",
+        "meta": "Account access",
+        "to": "AUTH-08"
+      }
+    ],
+    "action": {
+      "label": "Read the getting-started guide",
+      "to": "HELP-03"
+    },
+    "secondary": [
+      {
+        "label": "Ask the team",
+        "to": "HELP-04"
+      }
+    ],
+    "back": "HELP-01"
+  },
+  {
+    "id": "HELP-03",
+    "segment": "10",
+    "kind": "detail",
+    "title": "Getting started from overseas",
+    "subtitle": "Share the property location, then discuss the right scope with the team.",
+    "eyebrow": "GETTING STARTED · GUIDE",
+    "steps": [
+      {
+        "title": "Tell us where the property is",
+        "body": "Share the state, district and plot or survey reference if available."
+      },
+      {
+        "title": "Discuss property-specific support",
+        "body": "Packages depend on the property and the services required."
+      },
+      {
+        "title": "Prepare requested records",
+        "body": "The team can explain which registration or reference details are needed."
+      }
+    ],
+    "cards": [
+      {
+        "title": "Source: Land Gasti FAQ",
+        "body": "Public guidance on registration details and property-specific service packages.",
+        "meta": "Official service information",
+        "to": "https://www.landgasti.com/FAQ"
+      }
+    ],
+    "action": {
+      "label": "Enquire about my property",
+      "to": "PUB-08"
+    },
+    "secondary": [
+      {
+        "label": "I still need help",
+        "to": "HELP-04"
+      },
+      {
+        "label": "Back to Help",
+        "to": "HELP-01"
+      }
+    ],
+    "back": "HELP-02"
+  },
+  {
+    "id": "HELP-04",
+    "segment": "10",
+    "kind": "form",
+    "title": "Contact support",
+    "subtitle": "Describe what you need. Review your details before submitting.",
+    "eyebrow": "HELP / SUPPORT REQUEST",
+    "fields": [
+      {
+        "label": "Your name",
+        "value": "Ananya Rao",
+        "type": "text"
+      },
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com",
+        "type": "text"
+      },
+      {
+        "label": "Topic",
+        "value": "General service enquiry",
+        "type": "select"
+      },
+      {
+        "label": "Related property",
+        "value": "No property selected",
+        "type": "select"
+      },
+      {
+        "label": "How can we help?",
+        "value": "I would like to understand which services are available for my property.",
+        "type": "textarea"
+      }
+    ],
+    "action": {
+      "label": "Submit support request",
+      "to": "HELP-10"
+    },
+    "secondary": [
+      {
+        "label": "Request a callback instead",
+        "to": "HELP-05"
+      }
+    ],
+    "notice": "Demo account · No message is sent by this prototype.",
+    "side": {
+      "title": "Support that fits your timezone",
+      "body": "Choose the channel that works for you, wherever you live.",
+      "bullets": [
+        "Guides for property owners abroad",
+        "A clear next step for every request",
+        "Your preferred timezone stays visible"
+      ]
+    },
+    "back": "HELP-07"
+  },
+  {
+    "id": "HELP-05",
+    "segment": "10",
+    "kind": "form",
+    "title": "Request a callback",
+    "subtitle": "Tell us when and how you would prefer to be contacted.",
+    "eyebrow": "HELP / CALLBACK",
+    "fields": [
+      {
+        "label": "Topic",
+        "value": "Discuss a property review",
+        "type": "select"
+      },
+      {
+        "label": "International phone number",
+        "value": "+1 212 555 0148",
+        "type": "text",
+        "hint": "Include your country code."
+      },
+      {
+        "label": "Your timezone",
+        "value": "America/New_York · Eastern Time",
+        "type": "select"
+      },
+      {
+        "label": "Preferred date",
+        "value": "13 October 2026",
+        "type": "text"
+      },
+      {
+        "label": "Preferred time window",
+        "value": "9:00 AM–12:00 PM Eastern Time",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Request callback",
+      "to": "HELP-06"
+    },
+    "secondary": [
+      {
+        "label": "Contact support instead",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "The team will confirm availability. Your preference is not a booked appointment.",
+    "back": "HELP-07"
+  },
+  {
+    "id": "HELP-06",
+    "segment": "10",
+    "kind": "success",
+    "title": "Callback request received",
+    "subtitle": "Your preferred time has been shared for confirmation.",
+    "eyebrow": "CALLBACK REQUEST · CB-1042",
+    "rows": [
+      {
+        "label": "Topic",
+        "value": "Discuss a property review"
+      },
+      {
+        "label": "Phone",
+        "value": "+1 212 555 0148"
+      },
+      {
+        "label": "Preferred window",
+        "value": "13 Oct 2026 · 9 AM–12 PM Eastern Time"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting confirmation",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to Help",
+      "to": "HELP-01"
+    },
+    "secondary": [
+      {
+        "label": "Update preferences",
+        "to": "HELP-05"
+      }
+    ],
+    "notice": "Demo request · A callback is confirmed only when the team accepts a time."
+  },
+  {
+    "id": "HELP-07",
+    "segment": "10",
+    "kind": "help",
+    "title": "A little help, your way",
+    "subtitle": "Choose a guide or a contact option.",
+    "eyebrow": "LAND GASTI HELP",
+    "cards": [
+      {
+        "title": "Search Help",
+        "body": "Find answers about accounts, properties and reports.",
+        "icon": "search",
+        "to": "HELP-01"
+      },
+      {
+        "title": "Chat on WhatsApp",
+        "body": "Continue in WhatsApp with the Land Gasti business number.",
+        "icon": "chat",
+        "meta": "External app",
+        "to": "HELP-08"
+      },
+      {
+        "title": "Request a callback",
+        "body": "Share an international number and preferred local time.",
+        "icon": "phone",
+        "to": "HELP-05"
+      },
+      {
+        "title": "Contact support",
+        "body": "Send a request and follow the conversation.",
+        "icon": "support",
+        "to": "HELP-04"
+      },
+      {
+        "title": "Ask the assistant",
+        "body": "Explore service FAQs with a clearly labeled automated guide.",
+        "icon": "spark",
+        "meta": "Phase 2 concept",
+        "to": "HELP-09"
+      }
+    ],
+    "action": {
+      "label": "Search Help",
+      "to": "HELP-01"
+    },
+    "secondary": [
+      {
+        "label": "Return to overview",
+        "to": "HOME-01"
+      }
+    ]
+  },
+  {
+    "id": "HELP-08",
+    "segment": "10",
+    "kind": "detail",
+    "title": "Continue in WhatsApp",
+    "subtitle": "You choose when to send the message.",
+    "eyebrow": "EXTERNAL CHAT",
+    "rows": [
+      {
+        "label": "Business number",
+        "value": "+91 89777 82303"
+      },
+      {
+        "label": "Opens in",
+        "value": "WhatsApp"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Your editable greeting",
+        "body": "Hello, I would like help with Land Gasti services."
+      },
+      {
+        "title": "Need to share a document?",
+        "body": "Use the document area or ask the team for the appropriate next step.",
+        "to": "DOC-01"
+      }
+    ],
+    "action": {
+      "label": "Open WhatsApp",
+      "to": "https://wa.me/918977782303?text=Hello%2C%20I%20would%20like%20help%20with%20Land%20Gasti%20services."
+    },
+    "secondary": [
+      {
+        "label": "Stay here & contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Opens an external app or website. Opening the link does not send a message.",
+    "back": "HELP-07"
+  },
+  {
+    "id": "HELP-09",
+    "segment": "10",
+    "kind": "chat",
+    "title": "Land Gasti assistant",
+    "subtitle": "Automated service guidance · Phase 2 concept",
+    "eyebrow": "AI ASSISTANT · DEMO",
+    "messages": [
+      {
+        "role": "assistant",
+        "text": "Hi Ananya. I can help with public service FAQs and finding the right page. What would you like to know?"
+      },
+      {
+        "role": "user",
+        "text": "I live in New York. How do I get started?"
+      },
+      {
+        "role": "assistant",
+        "text": "Share your property location and available registration references. Services are discussed for each property. Source: Land Gasti FAQ."
+      },
+      {
+        "role": "user",
+        "text": "Can you confirm who owns my land?"
+      },
+      {
+        "role": "assistant",
+        "text": "I cannot confirm ownership or make a legal determination. You can submit a support request for the team to review your question."
+      }
+    ],
+    "cards": [
+      {
+        "title": "Source: Land Gasti FAQ",
+        "body": "Property-specific services and registration references.",
+        "meta": "Official website",
+        "to": "https://www.landgasti.com/FAQ"
+      }
+    ],
+    "action": {
+      "label": "Contact the team",
+      "to": "HELP-04"
+    },
+    "secondary": [
+      {
+        "label": "Read the getting-started guide",
+        "to": "HELP-03"
+      },
+      {
+        "label": "Choose another channel",
+        "to": "HELP-07"
+      }
+    ],
+    "notice": "Concept only · No live AI, property access or automated action. You review a separate support request before sending.",
+    "back": "HELP-07"
+  },
+  {
+    "id": "HELP-10",
+    "segment": "10",
+    "kind": "success",
+    "title": "Support request received",
+    "subtitle": "You can follow the request and add more information.",
+    "eyebrow": "SUPPORT REQUEST · SUP-1043",
+    "rows": [
+      {
+        "label": "Topic",
+        "value": "General service enquiry"
+      },
+      {
+        "label": "Related property",
+        "value": "Not linked"
+      },
+      {
+        "label": "Contact",
+        "value": "ananya.rao@example.com"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting team review",
+        "status": "Received"
+      }
+    ],
+    "action": {
+      "label": "View support request",
+      "to": "HELP-11"
+    },
+    "secondary": [
+      {
+        "label": "Return to Help",
+        "to": "HELP-01"
+      }
+    ],
+    "notice": "Demo request · No message is sent by this prototype."
+  },
+  {
+    "id": "HELP-11",
+    "segment": "10",
+    "kind": "detail",
+    "title": "General service enquiry",
+    "subtitle": "SUP-1043 · Awaiting team review",
+    "eyebrow": "HELP / SUPPORT REQUEST",
+    "cards": [
+      {
+        "title": "Your question",
+        "body": "I would like to understand which services are available for my property.",
+        "meta": "Ananya Rao · Sample request"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Request received",
+        "body": "Your question is available for the support team.",
+        "status": "Complete"
+      },
+      {
+        "title": "Team review",
+        "body": "The team will respond here or through your chosen contact channel.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to Help",
+      "to": "HELP-01"
+    },
+    "secondary": [
+      {
+        "label": "Request a callback",
+        "to": "HELP-05"
+      }
+    ],
+    "notice": "Demo account",
+    "back": "HELP-01"
+  },
+  {
+    "id": "ACC-01",
+    "segment": "11",
+    "kind": "form",
+    "title": "Your profile",
+    "subtitle": "Keep your contact details and timezone up to date.",
+    "eyebrow": "ACCOUNT / PROFILE",
+    "fields": [
+      {
+        "label": "Full name",
+        "value": "Ananya Rao",
+        "type": "text"
+      },
+      {
+        "label": "Email",
+        "value": "ananya.rao@example.com",
+        "type": "text",
+        "hint": "Email changes require a separate verification step."
+      },
+      {
+        "label": "Phone",
+        "value": "+1 212 555 0148",
+        "type": "text"
+      },
+      {
+        "label": "Country of residence",
+        "value": "United States",
+        "type": "select"
+      },
+      {
+        "label": "Timezone",
+        "value": "America/New_York · Eastern Time",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Save profile",
+      "to": "ACC-05"
+    },
+    "secondary": [
+      {
+        "label": "Security",
+        "to": "ACC-02"
+      },
+      {
+        "label": "Notification preferences",
+        "to": "ACC-03"
+      },
+      {
+        "label": "Service & records",
+        "to": "LIFE-01"
+      }
+    ],
+    "notice": "Demo account",
+    "back": "HOME-01"
+  },
+  {
+    "id": "ACC-02",
+    "segment": "11",
+    "kind": "list",
+    "title": "Security & access",
+    "subtitle": "Manage your password and account access.",
+    "eyebrow": "ACCOUNT / SECURITY",
+    "cards": [
+      {
+        "title": "Password",
+        "body": "Change your password using your current password.",
+        "icon": "lock",
+        "to": "ACC-06"
+      },
+      {
+        "title": "Forgot your password?",
+        "body": "Request a reset link through the account recovery flow.",
+        "icon": "key",
+        "to": "AUTH-05"
+      },
+      {
+        "title": "Account deletion",
+        "body": "Review a separate request to delete your account.",
+        "icon": "account",
+        "to": "LIFE-06"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Account email",
+        "value": "ananya.rao@example.com"
+      },
+      {
+        "label": "Current session",
+        "value": "This device · Sample session"
+      }
+    ],
+    "action": {
+      "label": "Change password",
+      "to": "ACC-06"
+    },
+    "secondary": [
+      {
+        "label": "Sign out",
+        "to": "AUTH-01"
+      },
+      {
+        "label": "Back to profile",
+        "to": "ACC-01"
+      }
+    ],
+    "notice": "Demo account",
+    "back": "ACC-01"
+  },
+  {
+    "id": "ACC-03",
+    "segment": "11",
+    "kind": "form",
+    "title": "Notification preferences",
+    "subtitle": "Choose how you hear about service updates.",
+    "eyebrow": "ACCOUNT / PREFERENCES",
+    "fields": [
+      {
+        "label": "Email updates",
+        "value": "Enabled · reports and request replies",
+        "type": "select"
+      },
+      {
+        "label": "App notifications",
+        "value": "Enabled · pending device permission",
+        "type": "select"
+      },
+      {
+        "label": "WhatsApp service updates",
+        "value": "Off · enable only with your agreement",
+        "type": "select"
+      },
+      {
+        "label": "Preferred contact channel",
+        "value": "Email",
+        "type": "select"
+      },
+      {
+        "label": "Timezone",
+        "value": "America/New_York · Eastern Time",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Save preferences",
+      "to": "ACC-08"
+    },
+    "secondary": [
+      {
+        "label": "View notifications",
+        "to": "ACC-04"
+      }
+    ],
+    "notice": "Security and account notices are managed separately from optional service updates.",
+    "back": "ACC-01"
+  },
+  {
+    "id": "ACC-04",
+    "segment": "11",
+    "kind": "list",
+    "title": "Your updates",
+    "subtitle": "Reports, requests and account activity in one place.",
+    "eyebrow": "ACCOUNT / NOTIFICATIONS",
+    "cards": [
+      {
+        "title": "New report available",
+        "body": "Green Meadows · Plot 12 · View the latest dated observations.",
+        "meta": "Visit report",
+        "status": "Unread",
+        "to": "REPORT-02"
+      },
+      {
+        "title": "A request needs your attention",
+        "body": "Review the latest reply on your property concern.",
+        "meta": "Request update",
+        "status": "Unread",
+        "to": "REQ-04"
+      },
+      {
+        "title": "Document review update",
+        "body": "Open the document to see its review status.",
+        "meta": "Document update",
+        "to": "DOC-02"
+      }
+    ],
+    "action": {
+      "label": "View latest report",
+      "to": "REPORT-02"
+    },
+    "secondary": [
+      {
+        "label": "Notification preferences",
+        "to": "ACC-03"
+      }
+    ],
+    "notice": "Demo account · Sample notifications",
+    "back": "HOME-01"
+  },
+  {
+    "id": "ACC-05",
+    "segment": "11",
+    "kind": "success",
+    "title": "Profile updated",
+    "subtitle": "Your saved preferences are shown below.",
+    "eyebrow": "ACCOUNT / SAVED",
+    "rows": [
+      {
+        "label": "Name",
+        "value": "Ananya Rao"
+      },
+      {
+        "label": "Country",
+        "value": "United States"
+      },
+      {
+        "label": "Timezone",
+        "value": "America/New_York · Eastern Time"
+      }
+    ],
+    "action": {
+      "label": "Return to profile",
+      "to": "ACC-01"
+    },
+    "secondary": [
+      {
+        "label": "Go to overview",
+        "to": "HOME-01"
+      }
+    ],
+    "notice": "Demo confirmation"
+  },
+  {
+    "id": "ACC-06",
+    "segment": "11",
+    "kind": "form",
+    "title": "Change your password",
+    "subtitle": "Use a password you do not use for other accounts.",
+    "eyebrow": "ACCOUNT / SECURITY",
+    "fields": [
+      {
+        "label": "Current password",
+        "value": "••••••••••••",
+        "type": "password"
+      },
+      {
+        "label": "New password",
+        "value": "••••••••••••••",
+        "type": "password",
+        "hint": "Password requirements appear here in the implemented service."
+      },
+      {
+        "label": "Confirm new password",
+        "value": "••••••••••••••",
+        "type": "password"
+      }
+    ],
+    "action": {
+      "label": "Update password",
+      "to": "ACC-07"
+    },
+    "secondary": [
+      {
+        "label": "Forgot current password",
+        "to": "AUTH-05"
+      },
+      {
+        "label": "Cancel",
+        "to": "ACC-02"
+      }
+    ],
+    "notice": "Demo account · Password fields are not saved by this prototype.",
+    "back": "ACC-02"
+  },
+  {
+    "id": "ACC-07",
+    "segment": "11",
+    "kind": "success",
+    "title": "Password updated",
+    "subtitle": "Use your new password the next time you sign in.",
+    "eyebrow": "ACCOUNT / SECURITY",
+    "action": {
+      "label": "Return to security",
+      "to": "ACC-02"
+    },
+    "secondary": [
+      {
+        "label": "Go to overview",
+        "to": "HOME-01"
+      }
+    ],
+    "notice": "Demo confirmation · No actual password was changed."
+  },
+  {
+    "id": "ACC-08",
+    "segment": "11",
+    "kind": "success",
+    "title": "Preferences saved",
+    "subtitle": "Your contact and service-update choices are ready.",
+    "eyebrow": "ACCOUNT / PREFERENCES",
+    "rows": [
+      {
+        "label": "Preferred contact",
+        "value": "Email"
+      },
+      {
+        "label": "Service email",
+        "value": "Enabled"
+      },
+      {
+        "label": "WhatsApp updates",
+        "value": "Off"
+      }
+    ],
+    "action": {
+      "label": "Return to preferences",
+      "to": "ACC-03"
+    },
+    "secondary": [
+      {
+        "label": "View notifications",
+        "to": "ACC-04"
+      }
+    ],
+    "notice": "Demo confirmation"
+  },
+  {
+    "id": "LIFE-01",
+    "segment": "11",
+    "kind": "detail",
+    "title": "Your property service",
+    "subtitle": "Green Meadows · Plot 12 · Medchal, Hyderabad",
+    "eyebrow": "SERVICE / CURRENT PLAN",
+    "rows": [
+      {
+        "label": "Status",
+        "value": "Active",
+        "status": "Active"
+      },
+      {
+        "label": "Scope",
+        "value": "Visits, photo reports and agreed follow-up"
+      },
+      {
+        "label": "Visit cadence",
+        "value": "See the agreed scope",
+        "to": "QUOTE-01"
+      },
+      {
+        "label": "Next visit",
+        "value": "View the current schedule",
+        "to": "VISIT-01"
+      },
+      {
+        "label": "Invoices",
+        "value": "View billing history",
+        "to": "BILL-01"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Plan your renewal",
+        "body": "Request an updated scope and quote for the next service term.",
+        "to": "LIFE-02"
+      },
+      {
+        "title": "Your records",
+        "body": "View export options and access status.",
+        "to": "LIFE-05"
+      },
+      {
+        "title": "Previous service closure",
+        "body": "Review an archived service term and remaining next steps.",
+        "to": "LIFE-04"
+      }
+    ],
+    "action": {
+      "label": "Explore renewal",
+      "to": "LIFE-02"
+    },
+    "secondary": [
+      {
+        "label": "Request service cancellation",
+        "to": "LIFE-03"
+      },
+      {
+        "label": "Back to property",
+        "to": "HOME-03"
+      }
+    ],
+    "notice": "Demo account · Scope, dates and fees follow the approved agreement.",
+    "back": "HOME-03"
+  },
+  {
+    "id": "LIFE-02",
+    "segment": "11",
+    "kind": "form",
+    "title": "Plan your renewal",
+    "subtitle": "Review your needs before requesting an updated quote.",
+    "eyebrow": "SERVICE / RENEWAL",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Current service",
+        "value": "Property monitoring"
+      },
+      {
+        "label": "Renewal quote",
+        "value": "Not issued yet",
+        "status": "Pending"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Requested scope",
+        "value": "Continue monitoring; discuss visit frequency",
+        "type": "select"
+      },
+      {
+        "label": "Anything to change?",
+        "value": "Please confirm the scope, dates and fee for the next term.",
+        "type": "textarea"
+      }
+    ],
+    "action": {
+      "label": "Request renewal quote",
+      "to": "LIFE-10"
+    },
+    "secondary": [
+      {
+        "label": "Ask a question",
+        "to": "HELP-04"
+      },
+      {
+        "label": "Return to service",
+        "to": "LIFE-01"
+      }
+    ],
+    "notice": "A renewal begins after its scope, terms and any required payment are confirmed.",
+    "back": "LIFE-01"
+  },
+  {
+    "id": "LIFE-03",
+    "segment": "11",
+    "kind": "form",
+    "title": "Request service cancellation",
+    "subtitle": "Review the service and what happens next.",
+    "eyebrow": "SERVICE / CANCELLATION",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Service",
+        "value": "Property monitoring"
+      },
+      {
+        "label": "Effective date",
+        "value": "To be confirmed after review"
+      },
+      {
+        "label": "Open requests",
+        "value": "Review before closure",
+        "to": "REQ-01"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Reason",
+        "value": "My requirements have changed",
+        "type": "select"
+      },
+      {
+        "label": "Additional details",
+        "value": "Please explain the next steps and any final account items.",
+        "type": "textarea"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Cancellation review",
+        "body": "The team will confirm the effective date and any applicable fees or refunds."
+      },
+      {
+        "title": "Your account and records",
+        "body": "Account deletion is a separate request. Review record access before closure.",
+        "to": "LIFE-05"
+      }
+    ],
+    "action": {
+      "label": "Confirm cancellation request",
+      "to": "LIFE-08"
+    },
+    "secondary": [
+      {
+        "label": "Keep my service",
+        "to": "LIFE-01"
+      }
+    ],
+    "notice": "Submitting this request does not immediately stop the service.",
+    "back": "LIFE-01"
+  },
+  {
+    "id": "LIFE-04",
+    "segment": "11",
+    "kind": "detail",
+    "title": "Service closure summary",
+    "subtitle": "Previous service term · Green Meadows · Plot 12",
+    "eyebrow": "SERVICE / ARCHIVED TERM",
+    "rows": [
+      {
+        "label": "Term status",
+        "value": "Closed",
+        "status": "Closed"
+      },
+      {
+        "label": "Closure reference",
+        "value": "CLS-1040 · Sample record"
+      },
+      {
+        "label": "Open service matters",
+        "value": "None listed in this sample"
+      },
+      {
+        "label": "Final account status",
+        "value": "See the confirmed closure record"
+      },
+      {
+        "label": "Record access",
+        "value": "Check available records",
+        "to": "LIFE-05"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Obtain your reports and records",
+        "body": "Review the export options and request the records available to your account.",
+        "to": "LIFE-05"
+      },
+      {
+        "title": "Need help with closure?",
+        "body": "Ask about the closure record or any unresolved account item.",
+        "to": "HELP-04"
+      }
+    ],
+    "action": {
+      "label": "Review record access",
+      "to": "LIFE-05"
+    },
+    "secondary": [
+      {
+        "label": "View current service",
+        "to": "LIFE-01"
+      },
+      {
+        "label": "Discuss a new service",
+        "to": "PUB-08"
+      }
+    ],
+    "notice": "Demo account · Archived closure state; cancellation requests require separate confirmation.",
+    "back": "LIFE-01"
+  },
+  {
+    "id": "LIFE-05",
+    "segment": "11",
+    "kind": "detail",
+    "title": "Your records & exports",
+    "subtitle": "Choose records you are allowed to access.",
+    "eyebrow": "SERVICE / RECORDS",
+    "cards": [
+      {
+        "title": "Inspection reports",
+        "body": "Review dated reports and their supporting media.",
+        "meta": "Reports",
+        "to": "REPORT-01"
+      },
+      {
+        "title": "Property documents",
+        "body": "View document review status and permitted records.",
+        "meta": "Documents",
+        "to": "DOC-01"
+      },
+      {
+        "title": "Service & invoice history",
+        "body": "Review agreement and billing references.",
+        "meta": "Service records",
+        "to": "BILL-01"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Export scope",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Export status",
+        "value": "No export request pending"
+      }
+    ],
+    "action": {
+      "label": "Request records export",
+      "to": "LIFE-11"
+    },
+    "secondary": [
+      {
+        "label": "Ask about record access",
+        "to": "HELP-04"
+      },
+      {
+        "label": "Return to service",
+        "to": "LIFE-01"
+      }
+    ],
+    "notice": "Available records and access after closure follow the confirmed service and retention policy.",
+    "back": "LIFE-01"
+  },
+  {
+    "id": "LIFE-06",
+    "segment": "11",
+    "kind": "form",
+    "title": "Request account deletion",
+    "subtitle": "Review this separately from cancelling a property service.",
+    "eyebrow": "ACCOUNT / DELETE ACCOUNT",
+    "rows": [
+      {
+        "label": "Account",
+        "value": "ananya.rao@example.com"
+      },
+      {
+        "label": "Linked property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Service cancellation",
+        "value": "Manage as a separate request",
+        "to": "LIFE-03"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Before you continue",
+        "body": "Review your records and any open service or billing items.",
+        "to": "LIFE-05"
+      },
+      {
+        "title": "What happens next",
+        "body": "The team will explain verification, applicable retention and the deletion process."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Reason (optional)",
+        "value": "I no longer need this account.",
+        "type": "textarea"
+      },
+      {
+        "label": "Confirm request",
+        "value": "I understand this is an account deletion request.",
+        "type": "select"
+      }
+    ],
+    "action": {
+      "label": "Confirm deletion request",
+      "to": "LIFE-09"
+    },
+    "secondary": [
+      {
+        "label": "Keep my account",
+        "to": "ACC-02"
+      }
+    ],
+    "notice": "No account or records are immediately removed when this request is submitted.",
+    "back": "ACC-02"
+  },
+  {
+    "id": "LIFE-07",
+    "segment": "11",
+    "kind": "detail",
+    "title": "This service term has ended",
+    "subtitle": "Green Meadows · Plot 12 · Previous term",
+    "eyebrow": "SERVICE / EXPIRED",
+    "rows": [
+      {
+        "label": "Service status",
+        "value": "Expired",
+        "status": "Expired"
+      },
+      {
+        "label": "New visits",
+        "value": "Require a confirmed active service"
+      },
+      {
+        "label": "Reactivation",
+        "value": "Updated scope and availability review"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Discuss restarting support",
+        "body": "Share your current requirements and ask for an updated quote.",
+        "to": "LIFE-02"
+      },
+      {
+        "title": "Access previous records",
+        "body": "Check which reports and documents are available to your account.",
+        "to": "LIFE-05"
+      }
+    ],
+    "action": {
+      "label": "Request reactivation quote",
+      "to": "LIFE-02"
+    },
+    "secondary": [
+      {
+        "label": "View records",
+        "to": "LIFE-05"
+      },
+      {
+        "label": "Contact the team",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo account · Sample expired-service state.",
+    "back": "HOME-03"
+  },
+  {
+    "id": "LIFE-08",
+    "segment": "11",
+    "kind": "success",
+    "title": "Cancellation request received",
+    "subtitle": "The team must confirm the service end date.",
+    "eyebrow": "SERVICE / REQUEST CAN-1044",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting review",
+        "status": "Pending"
+      },
+      {
+        "label": "Effective end date",
+        "value": "Not confirmed yet"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Request received",
+        "body": "Your cancellation preference has been recorded.",
+        "status": "Complete"
+      },
+      {
+        "title": "Review and confirmation",
+        "body": "The team will confirm dates, open matters and any applicable account adjustments.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to service",
+      "to": "LIFE-01"
+    },
+    "secondary": [
+      {
+        "label": "Review record access",
+        "to": "LIFE-05"
+      },
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo request · Your account has not been deleted."
+  },
+  {
+    "id": "LIFE-09",
+    "segment": "11",
+    "kind": "success",
+    "title": "Deletion request received",
+    "subtitle": "Verification and review are the next steps.",
+    "eyebrow": "ACCOUNT / REQUEST DEL-1045",
+    "rows": [
+      {
+        "label": "Account",
+        "value": "ananya.rao@example.com"
+      },
+      {
+        "label": "Request status",
+        "value": "Awaiting review",
+        "status": "Pending"
+      },
+      {
+        "label": "Account access",
+        "value": "No immediate change in this sample"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Request received",
+        "body": "Your request is ready for account review.",
+        "status": "Complete"
+      },
+      {
+        "title": "Confirm next steps",
+        "body": "The team will explain verification, service dependencies and applicable retention.",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to account",
+      "to": "ACC-01"
+    },
+    "secondary": [
+      {
+        "label": "Review records",
+        "to": "LIFE-05"
+      },
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo request · Account deletion and service cancellation remain separate."
+  },
+  {
+    "id": "LIFE-10",
+    "segment": "11",
+    "kind": "success",
+    "title": "Renewal enquiry received",
+    "subtitle": "You will be able to review the updated scope before approval.",
+    "eyebrow": "SERVICE / REQUEST REN-1046",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Requested scope",
+        "value": "Continue property monitoring"
+      },
+      {
+        "label": "Next step",
+        "value": "Team prepares an updated quote",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to service",
+      "to": "LIFE-01"
+    },
+    "secondary": [
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo request · No renewal has been activated or paid."
+  },
+  {
+    "id": "LIFE-11",
+    "segment": "11",
+    "kind": "success",
+    "title": "Export request received",
+    "subtitle": "The team will confirm which records can be provided.",
+    "eyebrow": "RECORDS / REQUEST EXP-1047",
+    "rows": [
+      {
+        "label": "Property",
+        "value": "Green Meadows · Plot 12"
+      },
+      {
+        "label": "Requested records",
+        "value": "Available reports, documents & service records"
+      },
+      {
+        "label": "Status",
+        "value": "Awaiting access review",
+        "status": "Pending"
+      }
+    ],
+    "action": {
+      "label": "Return to records",
+      "to": "LIFE-05"
+    },
+    "secondary": [
+      {
+        "label": "Contact support",
+        "to": "HELP-04"
+      }
+    ],
+    "notice": "Demo request · No download has been generated."
+  }
+]

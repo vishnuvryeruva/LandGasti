@@ -1,0 +1,74 @@
+segment,screen_id,screen_template,surfaces,release,design_status,existing_figma_node_ids,next_action_or_branch
+01 Public,PUB-01,Homepage,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,4:36;88:5884,Enquire or create account
+01 Public,PUB-02,Services overview,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:170;85:322,Choose service
+01 Public,PUB-03,Service detail template,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:171;85:323,Monitoring / boundary support / document coordination
+01 Public,PUB-04,How it works,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:172;85:324,Start enquiry
+01 Public,PUB-05,For NRIs,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:173;85:325,Start registration or enquiry
+01 Public,PUB-06,About and team,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:174;85:326,Trust information and contact
+01 Public,PUB-07,Sample report detail,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:175;85:327,Return to service or enquire
+01 Public,PUB-08,Coverage enquiry and contact,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:176;85:328,Request callback / coverage enquiry
+01 Public,PUB-09,Enquiry confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:177;85:329,Next step and return home
+01 Public,PUB-10,Policy content template,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:178;85:330,Privacy / terms / disclaimer / cancellation with approved copy
+02 Access,AUTH-01,Sign in,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:180;85:332,Restore allowed intended destination
+02 Access,AUTH-02,Create account,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:181;85:333,Email verification
+02 Access,AUTH-03,Verify email,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:182;85:334,Success / resend / expired state
+02 Access,AUTH-04,Verification success,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:183;85:335,Continue setup
+02 Access,AUTH-05,Forgot password and sent confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:184;85:336,Reset link and neutral confirmation
+02 Access,AUTH-06,Reset password,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:185;85:337,Reset success or expired-link recovery
+02 Access,AUTH-07,Password reset success,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:186;85:338,Sign in
+02 Access,AUTH-08,Existing customer account claim,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:187;85:339,Verified account-to-property linkage
+03 Customer setup,SETUP-01,Profile and contact preferences,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:191;85:343,Country / international phone / timezone / channel
+03 Customer setup,SETUP-02,Welcome and first property checklist,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:192;85:344,Add property or resume draft
+04 Property onboarding,PROP-01,Property location and type,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:194;85:346,Check availability; text alternative to map
+04 Property onboarding,PROP-02,Availability result,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:195;85:347,Continue / manual enquiry / unsupported location
+04 Property onboarding,PROP-03,Identifiers and relationship,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:196;85:348,Continue with known references or request help
+04 Property onboarding,PROP-04,Requested records upload,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:197;85:349,Review intake; resume failed upload
+04 Property onboarding,PROP-05,Review and submit intake,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:198;85:350,Edit / save draft / submit
+04 Property onboarding,PROP-06,Property submission confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:199;85:351,View review status
+04 Property onboarding,PROP-07,Property review timeline,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:200;85:352,Provide information / quote / unavailable support
+05 Quote and activation,QUOTE-01,Scope and quote detail,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:202;85:354,Accept / clarify / decline; expired variant
+05 Quote and activation,QUOTE-02,Quote approval confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:203;85:355,Activation or required payment branch
+05 Quote and activation,QUOTE-03,Activation status and confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:204;85:356,View active service; no unsupported immediate activation
+05 Quote and activation,BILL-01,Invoice list and invoice detail,Web desktop; companion app,Conditional,Saved in Figma; prototype navigation applied,85:205;85:357,Use confirmed payment process; no invented fees
+05 Quote and activation,BILL-02,Online checkout,Web desktop; companion app,Later or conditional,Saved in Figma; prototype navigation applied,85:206;85:358,Gateway handoff if enabled
+05 Quote and activation,BILL-03,Payment status and receipt,Web desktop; companion app,Conditional,Saved in Figma; prototype navigation applied,85:207;85:359,Pending / paid / failed / cancelled verified states
+06 Dashboard and properties,HOME-01,Portfolio dashboard,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:209;85:361,Priority actions / property / report; empty variant
+06 Dashboard and properties,HOME-02,Property list and search,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:210;85:362,Property detail / add / no results
+06 Dashboard and properties,HOME-03,Property detail,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:211;85:363,Reports / documents / requests / service
+06 Dashboard and properties,HOME-04,Edit property and references,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:212;85:364,Save with any required review status
+07 Visits and reports,VISIT-01,Visit schedule and visit detail,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:214;85:366,View visit status / request reschedule
+07 Visits and reports,VISIT-02,Reschedule request and confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:215;85:367,Pending approval then confirmed schedule
+07 Visits and reports,REPORT-01,Reports list,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:217;85:369,Filter property/date and open report
+07 Visits and reports,REPORT-02,Report detail,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:218;85:370,Evidence / comparison / contextual request
+07 Visits and reports,REPORT-03,Media viewer,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:219;85:371,Capture date / previous-next / unavailable media
+07 Visits and reports,REPORT-04,Previous and current comparison,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:220;85:372,Select available dates; first-report state
+08 Documents and coordination,DOC-01,Document list,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:223;85:375,Open / upload / request support
+08 Documents and coordination,DOC-02,Document detail and review status,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:224;85:376,View permitted record / replace / respond
+08 Documents and coordination,DOC-03,Upload or replace record,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:225;85:377,Progress / retry / submitted state
+08 Documents and coordination,DOC-04,Legal-support coordination case,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:227;85:379,Requested records / appointment / next action; shared timeline
+09 Requests and resolution,REQ-01,Requests list,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:231;85:383,Filter / open / new request
+09 Requests and resolution,REQ-02,Create concern or service request,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:232;85:384,Correct property/category/evidence prefill
+09 Requests and resolution,REQ-03,Request submission confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:233;85:385,Request ID and timeline; preserve context
+09 Requests and resolution,REQ-04,Request detail and conversation timeline,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:234;85:386,Reply / attach / await team / resolution
+09 Requests and resolution,REQ-05,Resolution review and reopen,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:235;85:387,Acknowledge / reopen / return to property
+10 Help and contact,HELP-01,Help center and search,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:240;85:392,Topic / results / no results / contact
+10 Help and contact,HELP-02,Help category,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:241;85:393,Article or contact support
+10 Help and contact,HELP-03,Help article,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:242;85:394,Related guide / still need help
+10 Help and contact,HELP-04,Contact support,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:243;85:395,Public enquiry or signed-in request
+10 Help and contact,HELP-05,Callback preferences,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:244;85:396,International number / timezone / preferred time
+10 Help and contact,HELP-06,Callback request confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:245;85:397,Await confirmation without promised response SLA
+10 Help and contact,HELP-07,Help launcher and support panel,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:246;85:398,Help search / WhatsApp / callback / support
+10 Help and contact,HELP-08,WhatsApp handoff,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:247;85:399,Explicit external destination; editable generic greeting
+10 Help and contact,HELP-09,Assistant conversation and handoff,Web desktop; companion app,Later or conditional,Saved in Figma; prototype navigation applied,85:248;85:400,Labeled automation / answer source / cannot-answer / human handoff
+11 Account and lifecycle,ACC-01,Profile and contact settings,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:252;85:404,Edit details with relevant verification
+11 Account and lifecycle,ACC-02,Security and account recovery,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:253;85:405,Password / session controls / sign out; extra verification as defined
+11 Account and lifecycle,ACC-03,Notification and channel preferences,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:254;85:406,Email / app / optional WhatsApp preferences
+11 Account and lifecycle,ACC-04,Notifications inbox,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:255;85:407,Authorized deep link to report/request; unavailable-resource state
+11 Account and lifecycle,LIFE-01,Current service details,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:260;85:412,Scope / dates / agreed cadence / renewal / cancellation
+11 Account and lifecycle,LIFE-02,Renewal quote and confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:261;85:413,Approve / decline / clarify; payment if applicable
+11 Account and lifecycle,LIFE-03,Cancellation request and acknowledgement,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:262;85:414,Effective date and review under confirmed policy
+11 Account and lifecycle,LIFE-04,Service closure summary,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:263;85:415,Open matters / records / invoice-refund if applicable
+11 Account and lifecycle,LIFE-05,Records export and access status,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:264;85:416,Download permitted records / request support
+11 Account and lifecycle,LIFE-06,Account deletion request and confirmation,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:265;85:417,Separate from cancelling property service
+11 Account and lifecycle,LIFE-07,Expired service and reactivation enquiry,Web desktop; companion app,Initial,Saved in Figma; prototype navigation applied,85:266;85:418,New scope review / contact / permitted records
+12 Shared states,STATE-SET,Reusable exception and feedback states,Web; app,Initial,35 feedback variants saved in Figma; 16 full-page state screens per platform,88:4697,See STATE-CATALOG.md: not an extra business screen

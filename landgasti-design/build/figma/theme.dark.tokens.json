@@ -1,0 +1,668 @@
+{
+  "$description": "Land Gasti colour roles, dark mode. Import as the Dark mode of a \"Theme\" collection. Values are resolved (no aliases), so the file imports on its own.",
+  "color": {
+    "$type": "color",
+    "primary": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6235,
+          0.6941,
+          0.902
+        ],
+        "hex": "#9fb1e6"
+      },
+      "$description": "Brand ink: interface details, indigo button fill, field focus border. Not the call-to-action colour."
+    },
+    "on-primary": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Text and icons on primary."
+    },
+    "cta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8627,
+          0.1176,
+          0.1294
+        ],
+        "hex": "#dc1e21"
+      },
+      "$description": "Call to action: the red fill that carries text (primary button, alert badge, FAB). White on it 4.94:1. Named cta, not accent, because iOS AccentColor and shadcn/ui accent mean other things."
+    },
+    "cta-hover": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7686,
+          0.102,
+          0.1137
+        ],
+        "hex": "#c41a1d"
+      },
+      "$description": "Hover and pressed cta (white 5.98:1)."
+    },
+    "on-cta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Text and icons on cta."
+    },
+    "logo-wordmark": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Logo letters \"Land\" and \"asti\": Midnight Indigo in light, white in dark (the dark-mode logo). The tile and the crimson G never change."
+    },
+    "logo-crimson": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9294,
+          0.1333,
+          0.1412
+        ],
+        "hex": "#ed2224"
+      },
+      "$description": "Logo red: logo, map pins, icon discs only. White on it is 4.33:1, so no small text."
+    },
+    "background": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.0706,
+          0.0706
+        ],
+        "hex": "#121212"
+      },
+      "$description": "Page."
+    },
+    "background-alt": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941,
+          0.0941,
+          0.0941
+        ],
+        "hex": "#181818"
+      },
+      "$description": "Alternate sections."
+    },
+    "surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1176,
+          0.1176,
+          0.1176
+        ],
+        "hex": "#1e1e1e"
+      },
+      "$description": "Cards, menus, panels."
+    },
+    "surface-2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1412,
+          0.1412,
+          0.1412
+        ],
+        "hex": "#242424"
+      },
+      "$description": "Nested panels, table headers, menus."
+    },
+    "surface-raised": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1412,
+          0.1412,
+          0.1412
+        ],
+        "hex": "#242424"
+      },
+      "$description": "Elevation 2 and 3: menus, dialogs, sheets, popovers. In dark it is lighter than surface, because shadows barely show on near-black."
+    },
+    "field": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.0706,
+          0.0706
+        ],
+        "hex": "#121212"
+      },
+      "$description": "Input fill."
+    },
+    "hover": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1412,
+          0.1412,
+          0.1412
+        ],
+        "hex": "#242424"
+      },
+      "$description": "Hover fill for rows, list items, menu items and ghost buttons."
+    },
+    "pressed": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1804,
+          0.1804,
+          0.1804
+        ],
+        "hex": "#2e2e2e"
+      },
+      "$description": "Pressed (active) fill for the same items; on touch screens this is the only feedback state."
+    },
+    "selected": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Selected rows, options, list items and calendar ranges (same value as tint)."
+    },
+    "band": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Brand bands and footer; Midnight Indigo in both themes."
+    },
+    "on-band-strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Headings, icons and the white button on band (15.7:1)."
+    },
+    "on-band": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8627,
+          0.8863,
+          0.9216
+        ],
+        "hex": "#dce2eb"
+      },
+      "$description": "Body text on band (12.1:1)."
+    },
+    "on-band-muted": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7647,
+          0.7922,
+          0.8549
+        ],
+        "hex": "#c3cada"
+      },
+      "$description": "Secondary text on band (9.6:1)."
+    },
+    "heading": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.949,
+          0.949,
+          0.949
+        ],
+        "hex": "#f2f2f2"
+      },
+      "$description": "Headings."
+    },
+    "text": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8314,
+          0.8314,
+          0.8314
+        ],
+        "hex": "#d4d4d4"
+      },
+      "$description": "Body text."
+    },
+    "text-muted": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6392,
+          0.6392,
+          0.6392
+        ],
+        "hex": "#a3a3a3"
+      },
+      "$description": "Secondary text, eyebrows, captions, placeholders."
+    },
+    "tint": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Indigo wash: in-progress badges, selected rows, secondary hover."
+    },
+    "border": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1804,
+          0.1804,
+          0.1804
+        ],
+        "hex": "#2e2e2e"
+      },
+      "$description": "Hairlines and dividers. Decorative; never the only edge of a control."
+    },
+    "border-control": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.451,
+          0.451,
+          0.451
+        ],
+        "hex": "#737373"
+      },
+      "$description": "Input, checkbox, radio and outline-badge borders (3:1+)."
+    },
+    "border-strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.902,
+          0.902,
+          0.902
+        ],
+        "hex": "#e6e6e6"
+      },
+      "$description": "Secondary (outline) button border."
+    },
+    "focus": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6235,
+          0.6941,
+          0.902
+        ],
+        "hex": "#9fb1e6"
+      },
+      "$description": "Focus ring on buttons, links, cards and fields: 2px, 2px offset. Indigo, never red, so focus is never mistaken for an error."
+    },
+    "focus-on-band": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Focus ring on indigo bands (15.7:1)."
+    },
+    "cta-text": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.4196,
+          0.4275
+        ],
+        "hex": "#ff6b6d"
+      },
+      "$description": "Red words that echo the call to action: link hover and hovered card title. Selected navigation uses primary."
+    },
+    "error": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.4196,
+          0.4275
+        ],
+        "hex": "#ff6b6d"
+      },
+      "$description": "Error messages and the error field border."
+    },
+    "error-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1922,
+          0.1176,
+          0.1176
+        ],
+        "hex": "#311e1e"
+      },
+      "$description": "Attention panel ground."
+    },
+    "success": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3922,
+          0.851,
+          0.7725
+        ],
+        "hex": "#64d9c5"
+      },
+      "$description": "Success text, icons and edges."
+    },
+    "success-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0314,
+          0.1882,
+          0.1647
+        ],
+        "hex": "#08302a"
+      },
+      "$description": "Success badge fill."
+    },
+    "warning": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.8235,
+          0.2157
+        ],
+        "hex": "#ffd237"
+      },
+      "$description": "Warning text and icons: needs attention soon (visit overdue, document expiring). Always with an icon or word."
+    },
+    "warning-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2745,
+          0.098,
+          0.0039
+        ],
+        "hex": "#461901"
+      },
+      "$description": "Warning badge and alert fill."
+    },
+    "info": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6235,
+          0.6941,
+          0.902
+        ],
+        "hex": "#9fb1e6"
+      },
+      "$description": "Information text and icons (scheduled, for your information)."
+    },
+    "info-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Information alert fill."
+    },
+    "neutral": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8314,
+          0.8314,
+          0.8314
+        ],
+        "hex": "#d4d4d4"
+      },
+      "$description": "Neutral badge text."
+    },
+    "neutral-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1804,
+          0.1804,
+          0.1804
+        ],
+        "hex": "#2e2e2e"
+      },
+      "$description": "Neutral badge fill."
+    },
+    "disabled": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6392,
+          0.6392,
+          0.6392
+        ],
+        "hex": "#a3a3a3"
+      },
+      "$description": "Disabled labels (kept readable)."
+    },
+    "disabled-container": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1412,
+          0.1412,
+          0.1412
+        ],
+        "hex": "#242424"
+      },
+      "$description": "Disabled control fill."
+    },
+    "disabled-border": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1804,
+          0.1804,
+          0.1804
+        ],
+        "hex": "#2e2e2e"
+      },
+      "$description": "Disabled field and outline-button border."
+    },
+    "rating": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.7569,
+          0.0275
+        ],
+        "hex": "#ffc107"
+      },
+      "$description": "Rating stars only, always beside the numeric rating. Not a warning colour."
+    },
+    "inverse-surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.949,
+          0.949,
+          0.949
+        ],
+        "hex": "#f2f2f2"
+      },
+      "$description": "Toasts and snackbars: a dark bar in light mode, a light bar in dark mode (Material inverse surface)."
+    },
+    "on-inverse-surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.0706,
+          0.0706
+        ],
+        "hex": "#121212"
+      },
+      "$description": "Text on inverse-surface (13.4:1 light, 16.7:1 dark)."
+    },
+    "inverse-primary": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.1294,
+          0.2824
+        ],
+        "hex": "#112148"
+      },
+      "$description": "Action text on a toast, such as Undo (9.8:1 light, 14.1:1 dark)."
+    },
+    "skeleton": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1804,
+          0.1804,
+          0.1804
+        ],
+        "hex": "#2e2e2e"
+      },
+      "$description": "Loading placeholders. Decorative."
+    },
+    "chart-1": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3882,
+          0.5412,
+          0.8588
+        ],
+        "hex": "#638adb"
+      },
+      "$description": "Chart series 1 (indigo-blue). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.102,
+          0.6353,
+          0.5686
+        ],
+        "hex": "#1aa291"
+      },
+      "$description": "Chart series 2 (teal). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-3": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7647,
+          0.5176,
+          0
+        ],
+        "hex": "#c38400"
+      },
+      "$description": "Chart series 3 (amber). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-4": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.702,
+          0.3412,
+          0.6784
+        ],
+        "hex": "#b357ad"
+      },
+      "$description": "Chart series 4 (magenta). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "chart-5": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7569,
+          0.3333,
+          0.1725
+        ],
+        "hex": "#c1552c"
+      },
+      "$description": "Chart series 5 (orange). Categorical order is fixed. Validate contrast and colour-vision separation in the actual chart; use readable labels and distinct shapes or patterns. Red is not a series colour."
+    },
+    "scrim": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.6,
+        "hex": "#000000"
+      },
+      "$description": "Dimmed overlay behind dialogs, bottom sheets and drawers."
+    },
+    "focus-halo": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6235,
+          0.6941,
+          0.902
+        ],
+        "alpha": 0.28,
+        "hex": "#9fb1e6"
+      },
+      "$description": "Soft 4px halo outside a focused field's 2px primary border. Decorative."
+    }
+  }
+}
