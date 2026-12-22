@@ -35,6 +35,8 @@
     .muted { opacity: 0.7; font-size: 0.8rem; margin-top: 8px; }
     .toggles { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.85rem; margin-bottom: 8px; }
     label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    select { border: 1px solid var(--line); background: #fff; padding: 4px 6px; font: inherit; }
+    input[type=range] { width: 110px; }
   </style>
 </head>
 <body>
@@ -45,6 +47,16 @@
     <div class="toggles">
       <label><input type="checkbox" id="toggleParcels" checked /> Survey parcels</label>
       <label><input type="checkbox" id="toggleBhuvan" /> Bhuvan WMS overlay</label>
+    </div>
+    <div class="toggles">
+      <label>Map
+        <select id="basemap">
+          <option value="esri">Satellite</option>
+          <option value="mapbox">Mapbox satellite</option>
+          <option value="osm">Streets</option>
+        </select>
+      </label>
+      <label>Fill <input type="range" id="fillOpacity" min="0" max="0.6" step="0.05" value="0.1" /></label>
     </div>
     <div class="row">
       <input id="q" type="search" placeholder="Search survey / village" />
@@ -61,23 +73,85 @@
     const API = "";
     const CENTER = [78.9, 22.5];
 
+    const urlToken = new URLSearchParams(location.search).get("mapbox_token");
+    if (urlToken) localStorage.setItem("mapbox_token", urlToken);
+    let mapboxToken = localStorage.getItem("mapbox_token") || "";
+
     const map = new maplibregl.Map({
       container: "map",
       style: {
         version: 8,
+        glyphs: "https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf",
         sources: {
           osm: {
             type: "raster",
             tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
             tileSize: 256,
+            maxzoom: 19,
             attribution: "© OpenStreetMap"
+          },
+          esri: {
+            type: "raster",
+            tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"],
+            tileSize: 256,
+            maxzoom: 19,
+            attribution: "Imagery © Esri, Maxar, Earthstar Geographics"
           }
         },
-        layers: [{ id: "osm", type: "raster", source: "osm" }]
+        layers: [
+          { id: "osm", type: "raster", source: "osm", layout: { visibility: "none" } },
+          { id: "esri", type: "raster", source: "esri" }
+        ]
       },
       center: CENTER,
-      zoom: 4.6
+      zoom: 4.6,
+      maxZoom: 20
     });
+
+    function ensureMapbox() {
+      if (map.getSource("mapbox")) return true;
+      if (!mapboxToken) {
+        mapboxToken = (prompt("Mapbox public token (pk.…)") || "").trim();
+        if (!mapboxToken) return false;
+        localStorage.setItem("mapbox_token", mapboxToken);
+      }
+      map.addSource("mapbox", {
+        type: "raster",
+        tiles: [`https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg90?access_token=${mapboxToken}`],
+        tileSize: 256,
+        maxzoom: 19,
+        attribution: "© Mapbox © Maxar"
+      });
+      map.addLayer({ id: "mapbox", type: "raster", source: "mapbox" }, "osm");
+      return true;
+    }
+
+    function setBasemap(name) {
+      if (name === "mapbox" && !ensureMapbox()) {
+        name = "esri";
+        document.getElementById("basemap").value = "esri";
+      }
+      for (const id of ["osm", "esri", "mapbox"]) {
+        if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", id === name ? "visible" : "none");
+      }
+      const onImagery = name !== "osm";
+      if (map.getLayer("parcels-line")) {
+        map.setPaintProperty("parcels-line", "line-color", onImagery ? "#ffd400" : "#5c2e14");
+        map.setPaintProperty("parcels-fill", "fill-color", onImagery ? "#ffd400" : "#c45c26");
+        map.setPaintProperty("parcels-label", "text-color", onImagery ? "#fff" : "#1a2e1f");
+        map.setPaintProperty("parcels-label", "text-halo-color", onImagery ? "#000" : "#fff");
+        map.setPaintProperty("highlight-line", "line-color", onImagery ? "#00e5ff" : "#1a2e1f");
+      }
+    }
+
+    function formatArea(sqm) {
+      if (!sqm) return "";
+      const sqyd = sqm * 1.19599;
+      const totalGuntas = sqm / 101.1714;
+      const acres = Math.floor(totalGuntas / 40);
+      const guntas = totalGuntas - acres * 40;
+      return `${Math.round(sqm).toLocaleString("en-IN")} m² · ${Math.round(sqyd).toLocaleString("en-IN")} sq yd · ${acres} ac ${guntas.toFixed(1)} gunta`;
+    }
     map.addControl(new maplibregl.NavigationControl(), "bottom-right");
 
     const resultEl = document.getElementById("result");
@@ -93,6 +167,7 @@
         <div>Survey number</div>
         <strong>${data.survey_number}</strong>
         <div>${[data.village, data.mandal, data.district, data.state].filter(Boolean).join(" · ")}</div>
+        <div>${formatArea(data.area_sqm)}</div>
         <div class="muted">${data.attribution || data.disclaimer || ""}</div>
         <div class="muted">source: ${data.source || "—"} · ${lngLat.lng.toFixed(5)}, ${lngLat.lat.toFixed(5)}</div>`;
     }
@@ -110,9 +185,10 @@
     }
 
     map.on("load", async () => {
-      const meta = await fetch(`${API}/meta`).then((r) => r.json());
-      const nStates = (meta.states || []).length;
-      metaLine.textContent = `${meta.parcel_count.toLocaleString("en-IN")} parcels · ${nStates} states · ${meta.coverage}`;
+      fetch(`${API}/meta`).then((r) => r.json()).then((meta) => {
+        const nStates = (meta.states || []).length;
+        metaLine.textContent = `${meta.parcel_count.toLocaleString("en-IN")} parcels · ${nStates} states · ${meta.coverage}`;
+      });
 
       map.addSource("parcels", {
         type: "geojson",
@@ -123,14 +199,26 @@
         type: "fill",
         source: "parcels",
         minzoom: 14,
-        paint: { "fill-color": "#c45c26", "fill-opacity": 0.28 }
+        paint: { "fill-color": "#c45c26", "fill-opacity": 0.1 }
       });
       map.addLayer({
         id: "parcels-line",
         type: "line",
         source: "parcels",
         minzoom: 14,
-        paint: { "line-color": "#5c2e14", "line-width": 1.2 }
+        paint: { "line-color": "#5c2e14", "line-width": 1.5 }
+      });
+      map.addLayer({
+        id: "parcels-label",
+        type: "symbol",
+        source: "parcels",
+        minzoom: 16,
+        layout: {
+          "text-field": ["get", "survey_number"],
+          "text-font": ["Open Sans Semibold"],
+          "text-size": 13
+        },
+        paint: { "text-color": "#1a2e1f", "text-halo-color": "#fff", "text-halo-width": 1.5 }
       });
 
       let parcelTimer = null;
@@ -182,7 +270,13 @@
         const v = e.target.checked ? "visible" : "none";
         map.setLayoutProperty("parcels-fill", "visibility", v);
         map.setLayoutProperty("parcels-line", "visibility", v);
+        map.setLayoutProperty("parcels-label", "visibility", v);
       });
+      document.getElementById("fillOpacity").addEventListener("input", (e) => {
+        map.setPaintProperty("parcels-fill", "fill-opacity", Number(e.target.value));
+      });
+      document.getElementById("basemap").addEventListener("change", (e) => setBasemap(e.target.value));
+      setBasemap(document.getElementById("basemap").value);
       document.getElementById("toggleBhuvan").addEventListener("change", (e) => {
         map.setLayoutProperty("bhuvan-cad", "visibility", e.target.checked ? "visible" : "none");
       });

@@ -135,6 +135,8 @@ class PgStore:
 
         self.dsn = dsn
         self._conn = psycopg.connect(dsn, autocommit=True)
+        self._count: int | None = None
+        self._state_counts: list[dict[str, Any]] | None = None
 
     def identify(self, lng: float, lat: float) -> dict[str, Any] | None:
         with self._conn.cursor() as cur:
@@ -212,11 +214,21 @@ class PgStore:
         return out
 
     def count(self) -> int:
+        if self._count:
+            return self._count
         with self._conn.cursor() as cur:
             cur.execute("SELECT COUNT(*) FROM parcels")
-            return int(cur.fetchone()[0])
+            n = int(cur.fetchone()[0])
+        if n:
+            self._count = n
+        return n
 
     def state_counts(self) -> list[dict[str, Any]]:
+        if self._state_counts is None:
+            self._state_counts = self._query_state_counts()
+        return self._state_counts
+
+    def _query_state_counts(self) -> list[dict[str, Any]]:
         with self._conn.cursor() as cur:
             cur.execute(
                 """
